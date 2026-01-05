@@ -1,0 +1,1553 @@
+{
+	"title": "titleTe",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"sections_title": "*in"
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": ["sections_title", "sections_avg"],
+			"ORDER": "sections_title"
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_title": "adv rdng cl chin",
+			"sections_avg": 73
+		},
+		{
+			"sections_title": "adv rdng cl chin",
+			"sections_avg": 73
+		},
+		{
+			"sections_title": "adv rdng cl chin",
+			"sections_avg": 69.76
+		},
+		{
+			"sections_title": "adv rdng cl chin",
+			"sections_avg": 69.76
+		},
+		{
+			"sections_title": "aesthcs&sustain",
+			"sections_avg": 83.92
+		},
+		{
+			"sections_title": "aesthcs&sustain",
+			"sections_avg": 83.92
+		},
+		{
+			"sections_title": "aesthcs&sustain",
+			"sections_avg": 81.2
+		},
+		{
+			"sections_title": "aesthcs&sustain",
+			"sections_avg": 81.2
+		},
+		{
+			"sections_title": "aesthcs&sustain",
+			"sections_avg": 84.13
+		},
+		{
+			"sections_title": "aesthcs&sustain",
+			"sections_avg": 84.13
+		},
+		{
+			"sections_title": "aesthcs&sustain",
+			"sections_avg": 83.15
+		},
+		{
+			"sections_title": "aesthcs&sustain",
+			"sections_avg": 83.15
+		},
+		{
+			"sections_title": "aesthcs&sustain",
+			"sections_avg": 85.75
+		},
+		{
+			"sections_title": "aesthcs&sustain",
+			"sections_avg": 85.75
+		},
+		{
+			"sections_title": "aesthcs&sustain",
+			"sections_avg": 83
+		},
+		{
+			"sections_title": "aesthcs&sustain",
+			"sections_avg": 83
+		},
+		{
+			"sections_title": "alg in bioin",
+			"sections_avg": 81.28
+		},
+		{
+			"sections_title": "alg in bioin",
+			"sections_avg": 81.28
+		},
+		{
+			"sections_title": "alg in bioin",
+			"sections_avg": 73.88
+		},
+		{
+			"sections_title": "alg in bioin",
+			"sections_avg": 73.88
+		},
+		{
+			"sections_title": "alg in bioin",
+			"sections_avg": 78.95
+		},
+		{
+			"sections_title": "alg in bioin",
+			"sections_avg": 78.95
+		},
+		{
+			"sections_title": "alg in bioin",
+			"sections_avg": 83.59
+		},
+		{
+			"sections_title": "alg in bioin",
+			"sections_avg": 83.59
+		},
+		{
+			"sections_title": "alg in bioin",
+			"sections_avg": 91.25
+		},
+		{
+			"sections_title": "alg in bioin",
+			"sections_avg": 91.25
+		},
+		{
+			"sections_title": "alg in bioin",
+			"sections_avg": 73.18
+		},
+		{
+			"sections_title": "alg in bioin",
+			"sections_avg": 73.18
+		},
+		{
+			"sections_title": "alg in bioin",
+			"sections_avg": 83.32
+		},
+		{
+			"sections_title": "alg in bioin",
+			"sections_avg": 83.32
+		},
+		{
+			"sections_title": "alg in bioin",
+			"sections_avg": 79.78
+		},
+		{
+			"sections_title": "alg in bioin",
+			"sections_avg": 79.78
+		},
+		{
+			"sections_title": "alg in bioin",
+			"sections_avg": 82.5
+		},
+		{
+			"sections_title": "alg in bioin",
+			"sections_avg": 82.5
+		},
+		{
+			"sections_title": "asian & aust cin",
+			"sections_avg": 78.29
+		},
+		{
+			"sections_title": "asian & aust cin",
+			"sections_avg": 78.29
+		},
+		{
+			"sections_title": "asian & aust cin",
+			"sections_avg": 78.29
+		},
+		{
+			"sections_title": "asian & aust cin",
+			"sections_avg": 78.29
+		},
+		{
+			"sections_title": "asian & aust cin",
+			"sections_avg": 80.06
+		},
+		{
+			"sections_title": "asian & aust cin",
+			"sections_avg": 80.06
+		},
+		{
+			"sections_title": "asian & aust cin",
+			"sections_avg": 77.52
+		},
+		{
+			"sections_title": "asian & aust cin",
+			"sections_avg": 77.52
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 69.14
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 72.6
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 65.75
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 69.78
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 69.78
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 72.65
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 74.94
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 71.04
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 66.76
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 66.76
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 67.5
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 66.98
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 68.05
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 66.89
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 66.89
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 72.09
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 72.09
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 68.83
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 70.33
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 64.56
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 68.83
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 68.65
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 69.03
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 71.83
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 72.22
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 71.46
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 71.73
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 71.73
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 69.97
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 69.9
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 70.05
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 71.69
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 71.69
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 65.16
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 64.08
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 66.55
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 68.75
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 67.26
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 70.21
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 72.79
+		},
+		{
+			"sections_title": "assess admin",
+			"sections_avg": 72.79
+		},
+		{
+			"sections_title": "cls hnd,bud&jain",
+			"sections_avg": 80.36
+		},
+		{
+			"sections_title": "cls hnd,bud&jain",
+			"sections_avg": 80.36
+		},
+		{
+			"sections_title": "cls hnd,bud&jain",
+			"sections_avg": 84.46
+		},
+		{
+			"sections_title": "cls hnd,bud&jain",
+			"sections_avg": 84.46
+		},
+		{
+			"sections_title": "compar endocrin",
+			"sections_avg": 78.08
+		},
+		{
+			"sections_title": "compar endocrin",
+			"sections_avg": 78.08
+		},
+		{
+			"sections_title": "compar endocrin",
+			"sections_avg": 84.85
+		},
+		{
+			"sections_title": "compar endocrin",
+			"sections_avg": 84.85
+		},
+		{
+			"sections_title": "compar endocrin",
+			"sections_avg": 76.6
+		},
+		{
+			"sections_title": "compar endocrin",
+			"sections_avg": 76.6
+		},
+		{
+			"sections_title": "compar endocrin",
+			"sections_avg": 78.58
+		},
+		{
+			"sections_title": "compar endocrin",
+			"sections_avg": 78.58
+		},
+		{
+			"sections_title": "compar endocrin",
+			"sections_avg": 78.87
+		},
+		{
+			"sections_title": "compar endocrin",
+			"sections_avg": 78.87
+		},
+		{
+			"sections_title": "compar endocrin",
+			"sections_avg": 82.34
+		},
+		{
+			"sections_title": "compar endocrin",
+			"sections_avg": 82.34
+		},
+		{
+			"sections_title": "compar endocrin",
+			"sections_avg": 84.27
+		},
+		{
+			"sections_title": "compar endocrin",
+			"sections_avg": 84.27
+		},
+		{
+			"sections_title": "compar endocrin",
+			"sections_avg": 76.33
+		},
+		{
+			"sections_title": "compar endocrin",
+			"sections_avg": 76.33
+		},
+		{
+			"sections_title": "compar endocrin",
+			"sections_avg": 83.21
+		},
+		{
+			"sections_title": "compar endocrin",
+			"sections_avg": 86.12
+		},
+		{
+			"sections_title": "compar endocrin",
+			"sections_avg": 77.92
+		},
+		{
+			"sections_title": "darwin, evolutin",
+			"sections_avg": 82.7
+		},
+		{
+			"sections_title": "darwin, evolutin",
+			"sections_avg": 82.7
+		},
+		{
+			"sections_title": "darwin, evolutin",
+			"sections_avg": 80.25
+		},
+		{
+			"sections_title": "darwin, evolutin",
+			"sections_avg": 80.25
+		},
+		{
+			"sections_title": "darwin, evolutin",
+			"sections_avg": 77.62
+		},
+		{
+			"sections_title": "darwin, evolutin",
+			"sections_avg": 77.62
+		},
+		{
+			"sections_title": "env eng&sustain",
+			"sections_avg": 79.67
+		},
+		{
+			"sections_title": "env eng&sustain",
+			"sections_avg": 79.67
+		},
+		{
+			"sections_title": "env eng&sustain",
+			"sections_avg": 85.33
+		},
+		{
+			"sections_title": "env eng&sustain",
+			"sections_avg": 85.33
+		},
+		{
+			"sections_title": "env eng&sustain",
+			"sections_avg": 86.92
+		},
+		{
+			"sections_title": "env eng&sustain",
+			"sections_avg": 86.92
+		},
+		{
+			"sections_title": "env eng&sustain",
+			"sections_avg": 82.81
+		},
+		{
+			"sections_title": "env eng&sustain",
+			"sections_avg": 82.81
+		},
+		{
+			"sections_title": "env eng&sustain",
+			"sections_avg": 86.24
+		},
+		{
+			"sections_title": "env eng&sustain",
+			"sections_avg": 86.24
+		},
+		{
+			"sections_title": "eth & prof clin",
+			"sections_avg": 91.38
+		},
+		{
+			"sections_title": "eth & prof clin",
+			"sections_avg": 91.38
+		},
+		{
+			"sections_title": "eth & prof clin",
+			"sections_avg": 91.83
+		},
+		{
+			"sections_title": "eth & prof clin",
+			"sections_avg": 91.83
+		},
+		{
+			"sections_title": "eth & prof clin",
+			"sections_avg": 93.75
+		},
+		{
+			"sections_title": "eth & prof clin",
+			"sections_avg": 93.75
+		},
+		{
+			"sections_title": "eth & prof clin",
+			"sections_avg": 95.75
+		},
+		{
+			"sections_title": "eth & prof clin",
+			"sections_avg": 95.75
+		},
+		{
+			"sections_title": "eth & prof clin",
+			"sections_avg": 89.17
+		},
+		{
+			"sections_title": "eth & prof clin",
+			"sections_avg": 89.17
+		},
+		{
+			"sections_title": "eth & prof clin",
+			"sections_avg": 89.2
+		},
+		{
+			"sections_title": "eth & prof clin",
+			"sections_avg": 89.2
+		},
+		{
+			"sections_title": "eth & prof clin",
+			"sections_avg": 94.75
+		},
+		{
+			"sections_title": "eth & prof clin",
+			"sections_avg": 94.75
+		},
+		{
+			"sections_title": "int rom lang cin",
+			"sections_avg": 77.33
+		},
+		{
+			"sections_title": "int rom lang cin",
+			"sections_avg": 77.33
+		},
+		{
+			"sections_title": "int rom lang cin",
+			"sections_avg": 70
+		},
+		{
+			"sections_title": "int rom lang cin",
+			"sections_avg": 70
+		},
+		{
+			"sections_title": "int rom lang cin",
+			"sections_avg": 79
+		},
+		{
+			"sections_title": "int rom lang cin",
+			"sections_avg": 79
+		},
+		{
+			"sections_title": "intr stats kin",
+			"sections_avg": 74.22
+		},
+		{
+			"sections_title": "intr stats kin",
+			"sections_avg": 70.84
+		},
+		{
+			"sections_title": "intr stats kin",
+			"sections_avg": 77.92
+		},
+		{
+			"sections_title": "intr stats kin",
+			"sections_avg": 78.72
+		},
+		{
+			"sections_title": "intr stats kin",
+			"sections_avg": 77.94
+		},
+		{
+			"sections_title": "intr stats kin",
+			"sections_avg": 79.38
+		},
+		{
+			"sections_title": "intr stats kin",
+			"sections_avg": 77.64
+		},
+		{
+			"sections_title": "intr stats kin",
+			"sections_avg": 83.03
+		},
+		{
+			"sections_title": "intr stats kin",
+			"sections_avg": 71.84
+		},
+		{
+			"sections_title": "intr stats kin",
+			"sections_avg": 71.68
+		},
+		{
+			"sections_title": "intr stats kin",
+			"sections_avg": 72.33
+		},
+		{
+			"sections_title": "intr stats kin",
+			"sections_avg": 71.1
+		},
+		{
+			"sections_title": "intr writ fictin",
+			"sections_avg": 76.6
+		},
+		{
+			"sections_title": "intr writ fictin",
+			"sections_avg": 75.25
+		},
+		{
+			"sections_title": "intr writ fictin",
+			"sections_avg": 78.27
+		},
+		{
+			"sections_title": "intr writ fictin",
+			"sections_avg": 77.75
+		},
+		{
+			"sections_title": "intr writ fictin",
+			"sections_avg": 77.75
+		},
+		{
+			"sections_title": "intr writ fictin",
+			"sections_avg": 80.46
+		},
+		{
+			"sections_title": "intr writ fictin",
+			"sections_avg": 75.14
+		},
+		{
+			"sections_title": "intr writ fictin",
+			"sections_avg": 83.08
+		},
+		{
+			"sections_title": "intr writ fictin",
+			"sections_avg": 78.19
+		},
+		{
+			"sections_title": "intr writ fictin",
+			"sections_avg": 79.32
+		},
+		{
+			"sections_title": "intr writ fictin",
+			"sections_avg": 76.48
+		},
+		{
+			"sections_title": "intro can cin",
+			"sections_avg": 69.72
+		},
+		{
+			"sections_title": "intro can cin",
+			"sections_avg": 69.72
+		},
+		{
+			"sections_title": "intro can cin",
+			"sections_avg": 82.71
+		},
+		{
+			"sections_title": "intro can cin",
+			"sections_avg": 82.71
+		},
+		{
+			"sections_title": "intro can cin",
+			"sections_avg": 75.33
+		},
+		{
+			"sections_title": "intro can cin",
+			"sections_avg": 75.33
+		},
+		{
+			"sections_title": "intro can cin",
+			"sections_avg": 74.22
+		},
+		{
+			"sections_title": "intro can cin",
+			"sections_avg": 74.22
+		},
+		{
+			"sections_title": "intro can cin",
+			"sections_avg": 78.65
+		},
+		{
+			"sections_title": "intro can cin",
+			"sections_avg": 78.65
+		},
+		{
+			"sections_title": "intro can cin",
+			"sections_avg": 72.58
+		},
+		{
+			"sections_title": "intro can cin",
+			"sections_avg": 72.58
+		},
+		{
+			"sections_title": "intro can cin",
+			"sections_avg": 69.75
+		},
+		{
+			"sections_title": "intro can cin",
+			"sections_avg": 69.75
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 72.86
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 69.44
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 77.78
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 70.62
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 74.6
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 74.6
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 77.49
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 77.49
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 74.81
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 69.84
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 78
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 77.84
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 71.42
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 73.69
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 75.21
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 75.23
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 73.77
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 71
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 74.15
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 71.71
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 75.42
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 74.91
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 72.34
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 71.05
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 73.56
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 71.29
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 76.4
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 73.32
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 75.37
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 78.28
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 77.16
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 74.93
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 74.93
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 74.05
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 72.68
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 75.04
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 73.22
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 74.61
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 76.07
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 73.9
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 78.93
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 75.2
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 74.91
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 74.91
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 74.04
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 74.04
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 74.43
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 71.21
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 76.69
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 73.85
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 75.25
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 73.96
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 73.96
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 74.17
+		},
+		{
+			"sections_title": "intro int fin",
+			"sections_avg": 74.17
+		},
+		{
+			"sections_title": "lab admin",
+			"sections_avg": 83.53
+		},
+		{
+			"sections_title": "lab admin",
+			"sections_avg": 83.53
+		},
+		{
+			"sections_title": "lab admin",
+			"sections_avg": 81.05
+		},
+		{
+			"sections_title": "lab admin",
+			"sections_avg": 81.05
+		},
+		{
+			"sections_title": "lab admin",
+			"sections_avg": 85.83
+		},
+		{
+			"sections_title": "lab admin",
+			"sections_avg": 85.83
+		},
+		{
+			"sections_title": "lab admin",
+			"sections_avg": 83.74
+		},
+		{
+			"sections_title": "lab admin",
+			"sections_avg": 83.74
+		},
+		{
+			"sections_title": "lab admin",
+			"sections_avg": 86.6
+		},
+		{
+			"sections_title": "lab admin",
+			"sections_avg": 86.6
+		},
+		{
+			"sections_title": "lab admin",
+			"sections_avg": 82
+		},
+		{
+			"sections_title": "lab admin",
+			"sections_avg": 82
+		},
+		{
+			"sections_title": "lab admin",
+			"sections_avg": 82.52
+		},
+		{
+			"sections_title": "lab admin",
+			"sections_avg": 82.52
+		},
+		{
+			"sections_title": "lab admin",
+			"sections_avg": 81
+		},
+		{
+			"sections_title": "lab admin",
+			"sections_avg": 81
+		},
+		{
+			"sections_title": "lab admin",
+			"sections_avg": 82
+		},
+		{
+			"sections_title": "lab admin",
+			"sections_avg": 82
+		},
+		{
+			"sections_title": "maj & hon semin",
+			"sections_avg": 83.38
+		},
+		{
+			"sections_title": "maj & hon semin",
+			"sections_avg": 83.38
+		},
+		{
+			"sections_title": "maj & hon semin",
+			"sections_avg": 83.64
+		},
+		{
+			"sections_title": "maj & hon semin",
+			"sections_avg": 83.64
+		},
+		{
+			"sections_title": "maj & hon semin",
+			"sections_avg": 84.86
+		},
+		{
+			"sections_title": "maj & hon semin",
+			"sections_avg": 84.86
+		},
+		{
+			"sections_title": "maj & hon semin",
+			"sections_avg": 84.86
+		},
+		{
+			"sections_title": "maj & hon semin",
+			"sections_avg": 84.86
+		},
+		{
+			"sections_title": "maj & hon semin",
+			"sections_avg": 80
+		},
+		{
+			"sections_title": "maj & hon semin",
+			"sections_avg": 80
+		},
+		{
+			"sections_title": "maj & hon semin",
+			"sections_avg": 84.72
+		},
+		{
+			"sections_title": "maj & hon semin",
+			"sections_avg": 84.72
+		},
+		{
+			"sections_title": "min eco fin",
+			"sections_avg": 84.83
+		},
+		{
+			"sections_title": "min eco fin",
+			"sections_avg": 84.83
+		},
+		{
+			"sections_title": "min eco fin",
+			"sections_avg": 81.5
+		},
+		{
+			"sections_title": "min eco fin",
+			"sections_avg": 81.5
+		},
+		{
+			"sections_title": "min eco fin",
+			"sections_avg": 84.16
+		},
+		{
+			"sections_title": "min eco fin",
+			"sections_avg": 84.16
+		},
+		{
+			"sections_title": "min eco fin",
+			"sections_avg": 80.88
+		},
+		{
+			"sections_title": "min eco fin",
+			"sections_avg": 80.88
+		},
+		{
+			"sections_title": "min eco fin",
+			"sections_avg": 79.53
+		},
+		{
+			"sections_title": "min eco fin",
+			"sections_avg": 79.53
+		},
+		{
+			"sections_title": "min eco fin",
+			"sections_avg": 78.5
+		},
+		{
+			"sections_title": "min eco fin",
+			"sections_avg": 78.5
+		},
+		{
+			"sections_title": "min eco fin",
+			"sections_avg": 90.52
+		},
+		{
+			"sections_title": "min eco fin",
+			"sections_avg": 90.52
+		},
+		{
+			"sections_title": "min eco fin",
+			"sections_avg": 86.93
+		},
+		{
+			"sections_title": "min eco fin",
+			"sections_avg": 86.93
+		},
+		{
+			"sections_title": "mod cont engin",
+			"sections_avg": 78.21
+		},
+		{
+			"sections_title": "mod cont engin",
+			"sections_avg": 78.21
+		},
+		{
+			"sections_title": "mod cont engin",
+			"sections_avg": 76.79
+		},
+		{
+			"sections_title": "mod cont engin",
+			"sections_avg": 76.79
+		},
+		{
+			"sections_title": "mod cont engin",
+			"sections_avg": 76.29
+		},
+		{
+			"sections_title": "mod cont engin",
+			"sections_avg": 76.29
+		},
+		{
+			"sections_title": "mod cont engin",
+			"sections_avg": 78.67
+		},
+		{
+			"sections_title": "mod cont engin",
+			"sections_avg": 78.67
+		},
+		{
+			"sections_title": "mod cont engin",
+			"sections_avg": 81.18
+		},
+		{
+			"sections_title": "mod cont engin",
+			"sections_avg": 81.18
+		},
+		{
+			"sections_title": "mod cont engin",
+			"sections_avg": 74.2
+		},
+		{
+			"sections_title": "mod cont engin",
+			"sections_avg": 74.2
+		},
+		{
+			"sections_title": "psyc & litigatin",
+			"sections_avg": 77.64
+		},
+		{
+			"sections_title": "psyc & litigatin",
+			"sections_avg": 77.64
+		},
+		{
+			"sections_title": "res mthds kin",
+			"sections_avg": 85.68
+		},
+		{
+			"sections_title": "res mthds kin",
+			"sections_avg": 85.68
+		},
+		{
+			"sections_title": "res mthds kin",
+			"sections_avg": 87.94
+		},
+		{
+			"sections_title": "res mthds kin",
+			"sections_avg": 87.94
+		},
+		{
+			"sections_title": "res mthds kin",
+			"sections_avg": 84.8
+		},
+		{
+			"sections_title": "res mthds kin",
+			"sections_avg": 84.8
+		},
+		{
+			"sections_title": "res mthds kin",
+			"sections_avg": 90.29
+		},
+		{
+			"sections_title": "res mthds kin",
+			"sections_avg": 90.29
+		},
+		{
+			"sections_title": "resrch meth kin",
+			"sections_avg": 81.51
+		},
+		{
+			"sections_title": "resrch meth kin",
+			"sections_avg": 78.57
+		},
+		{
+			"sections_title": "resrch meth kin",
+			"sections_avg": 83.58
+		},
+		{
+			"sections_title": "resrch meth kin",
+			"sections_avg": 82.11
+		},
+		{
+			"sections_title": "resrch meth kin",
+			"sections_avg": 81.73
+		},
+		{
+			"sections_title": "resrch meth kin",
+			"sections_avg": 82.46
+		},
+		{
+			"sections_title": "resrch meth kin",
+			"sections_avg": 79.58
+		},
+		{
+			"sections_title": "resrch meth kin",
+			"sections_avg": 79.83
+		},
+		{
+			"sections_title": "resrch meth kin",
+			"sections_avg": 79.41
+		},
+		{
+			"sections_title": "resrch meth kin",
+			"sections_avg": 80.07
+		},
+		{
+			"sections_title": "resrch meth kin",
+			"sections_avg": 82.75
+		},
+		{
+			"sections_title": "resrch meth kin",
+			"sections_avg": 78.62
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 67.2
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 67.98
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 67.45
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 66.49
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 67.94
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 67.96
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 68.98
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 67.37
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 68.73
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 68.88
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 69.36
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 70.2
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 66.02
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 68.97
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 67.33
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 69.68
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 68.3
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 67.86
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 67.67
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 68.91
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 68.9
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 69.54
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 68.17
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 68.16
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 68.16
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 68.05
+		},
+		{
+			"sections_title": "soc, dev, clin",
+			"sections_avg": 68.2
+		},
+		{
+			"sections_title": "spec tpcs kin",
+			"sections_avg": 91.15
+		},
+		{
+			"sections_title": "spec tpcs kin",
+			"sections_avg": 89.44
+		},
+		{
+			"sections_title": "spec tpcs kin",
+			"sections_avg": 95
+		},
+		{
+			"sections_title": "spec tpcs kin",
+			"sections_avg": 92.44
+		},
+		{
+			"sections_title": "spec tpcs kin",
+			"sections_avg": 91.25
+		},
+		{
+			"sections_title": "spec tpcs kin",
+			"sections_avg": 89.5
+		},
+		{
+			"sections_title": "spec tpcs kin",
+			"sections_avg": 95
+		},
+		{
+			"sections_title": "spec tpcs kin",
+			"sections_avg": 85.67
+		},
+		{
+			"sections_title": "spec tpcs kin",
+			"sections_avg": 85.67
+		},
+		{
+			"sections_title": "spec tpcs kin",
+			"sections_avg": 90.5
+		},
+		{
+			"sections_title": "spec tpcs kin",
+			"sections_avg": 87
+		},
+		{
+			"sections_title": "tech ent engin",
+			"sections_avg": 83.5
+		},
+		{
+			"sections_title": "tech ent engin",
+			"sections_avg": 83.5
+		},
+		{
+			"sections_title": "tech ent engin",
+			"sections_avg": 81.08
+		},
+		{
+			"sections_title": "tech ent engin",
+			"sections_avg": 81.08
+		},
+		{
+			"sections_title": "tech ent engin",
+			"sections_avg": 82.52
+		},
+		{
+			"sections_title": "tech ent engin",
+			"sections_avg": 82.52
+		},
+		{
+			"sections_title": "tech ent engin",
+			"sections_avg": 83
+		},
+		{
+			"sections_title": "tech ent engin",
+			"sections_avg": 83
+		},
+		{
+			"sections_title": "tech ent engin",
+			"sections_avg": 82.59
+		},
+		{
+			"sections_title": "tech ent engin",
+			"sections_avg": 82.59
+		},
+		{
+			"sections_title": "tech ent engin",
+			"sections_avg": 83.92
+		},
+		{
+			"sections_title": "tech ent engin",
+			"sections_avg": 83.92
+		},
+		{
+			"sections_title": "tech ent engin",
+			"sections_avg": 78.33
+		},
+		{
+			"sections_title": "tech ent engin",
+			"sections_avg": 78.33
+		},
+		{
+			"sections_title": "tech ent engin",
+			"sections_avg": 84.35
+		},
+		{
+			"sections_title": "tech ent engin",
+			"sections_avg": 84.35
+		},
+		{
+			"sections_title": "tech ent engin",
+			"sections_avg": 83.24
+		},
+		{
+			"sections_title": "tech ent engin",
+			"sections_avg": 83.24
+		},
+		{
+			"sections_title": "tops public fin",
+			"sections_avg": 70.67
+		},
+		{
+			"sections_title": "tops public fin",
+			"sections_avg": 70.67
+		},
+		{
+			"sections_title": "tops public fin",
+			"sections_avg": 71.59
+		},
+		{
+			"sections_title": "tops public fin",
+			"sections_avg": 71.59
+		},
+		{
+			"sections_title": "tops public fin",
+			"sections_avg": 68.74
+		},
+		{
+			"sections_title": "tops public fin",
+			"sections_avg": 68.74
+		},
+		{
+			"sections_title": "tops public fin",
+			"sections_avg": 69
+		},
+		{
+			"sections_title": "tops public fin",
+			"sections_avg": 69
+		},
+		{
+			"sections_title": "vent cptl fin&in",
+			"sections_avg": 82.04
+		},
+		{
+			"sections_title": "vent cptl fin&in",
+			"sections_avg": 82.04
+		},
+		{
+			"sections_title": "vent cptl fin&in",
+			"sections_avg": 86
+		},
+		{
+			"sections_title": "vent cptl fin&in",
+			"sections_avg": 86
+		},
+		{
+			"sections_title": "vent cptl fin&in",
+			"sections_avg": 85.87
+		},
+		{
+			"sections_title": "vent cptl fin&in",
+			"sections_avg": 85.87
+		}
+	]
+}

@@ -1,0 +1,782 @@
+{
+	"title": "No Title Specified",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": ["sections_dept", "avgCount"],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": ["avgCount"]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": ["sections_dept"],
+			"APPLY": [
+				{
+					"avgCount": {
+						"COUNT": "sections_avg"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "math",
+			"avgCount": 1379
+		},
+		{
+			"sections_dept": "comm",
+			"avgCount": 1281
+		},
+		{
+			"sections_dept": "engl",
+			"avgCount": 1110
+		},
+		{
+			"sections_dept": "econ",
+			"avgCount": 1102
+		},
+		{
+			"sections_dept": "busi",
+			"avgCount": 1072
+		},
+		{
+			"sections_dept": "biol",
+			"avgCount": 999
+		},
+		{
+			"sections_dept": "eosc",
+			"avgCount": 795
+		},
+		{
+			"sections_dept": "chem",
+			"avgCount": 751
+		},
+		{
+			"sections_dept": "psyc",
+			"avgCount": 695
+		},
+		{
+			"sections_dept": "phys",
+			"avgCount": 626
+		},
+		{
+			"sections_dept": "cpsc",
+			"avgCount": 621
+		},
+		{
+			"sections_dept": "fren",
+			"avgCount": 591
+		},
+		{
+			"sections_dept": "mech",
+			"avgCount": 589
+		},
+		{
+			"sections_dept": "civl",
+			"avgCount": 586
+		},
+		{
+			"sections_dept": "japn",
+			"avgCount": 583
+		},
+		{
+			"sections_dept": "epse",
+			"avgCount": 567
+		},
+		{
+			"sections_dept": "germ",
+			"avgCount": 556
+		},
+		{
+			"sections_dept": "apsc",
+			"avgCount": 528
+		},
+		{
+			"sections_dept": "hist",
+			"avgCount": 507
+		},
+		{
+			"sections_dept": "chin",
+			"avgCount": 499
+		},
+		{
+			"sections_dept": "kin",
+			"avgCount": 496
+		},
+		{
+			"sections_dept": "span",
+			"avgCount": 490
+		},
+		{
+			"sections_dept": "nurs",
+			"avgCount": 482
+		},
+		{
+			"sections_dept": "phar",
+			"avgCount": 472
+		},
+		{
+			"sections_dept": "cnps",
+			"avgCount": 470
+		},
+		{
+			"sections_dept": "geog",
+			"avgCount": 470
+		},
+		{
+			"sections_dept": "frst",
+			"avgCount": 461
+		},
+		{
+			"sections_dept": "fnh",
+			"avgCount": 460
+		},
+		{
+			"sections_dept": "law",
+			"avgCount": 451
+		},
+		{
+			"sections_dept": "musc",
+			"avgCount": 450
+		},
+		{
+			"sections_dept": "lled",
+			"avgCount": 439
+		},
+		{
+			"sections_dept": "visa",
+			"avgCount": 385
+		},
+		{
+			"sections_dept": "chbe",
+			"avgCount": 384
+		},
+		{
+			"sections_dept": "mtrl",
+			"avgCount": 345
+		},
+		{
+			"sections_dept": "poli",
+			"avgCount": 341
+		},
+		{
+			"sections_dept": "spph",
+			"avgCount": 333
+		},
+		{
+			"sections_dept": "arch",
+			"avgCount": 329
+		},
+		{
+			"sections_dept": "etec",
+			"avgCount": 325
+		},
+		{
+			"sections_dept": "sowk",
+			"avgCount": 299
+		},
+		{
+			"sections_dept": "asia",
+			"avgCount": 298
+		},
+		{
+			"sections_dept": "mine",
+			"avgCount": 279
+		},
+		{
+			"sections_dept": "audi",
+			"avgCount": 273
+		},
+		{
+			"sections_dept": "apbi",
+			"avgCount": 268
+		},
+		{
+			"sections_dept": "phil",
+			"avgCount": 265
+		},
+		{
+			"sections_dept": "stat",
+			"avgCount": 261
+		},
+		{
+			"sections_dept": "micb",
+			"avgCount": 255
+		},
+		{
+			"sections_dept": "ital",
+			"avgCount": 244
+		},
+		{
+			"sections_dept": "bafi",
+			"avgCount": 243
+		},
+		{
+			"sections_dept": "dhyg",
+			"avgCount": 240
+		},
+		{
+			"sections_dept": "ling",
+			"avgCount": 240
+		},
+		{
+			"sections_dept": "libr",
+			"avgCount": 237
+		},
+		{
+			"sections_dept": "fmst",
+			"avgCount": 227
+		},
+		{
+			"sections_dept": "arth",
+			"avgCount": 224
+		},
+		{
+			"sections_dept": "eece",
+			"avgCount": 223
+		},
+		{
+			"sections_dept": "path",
+			"avgCount": 217
+		},
+		{
+			"sections_dept": "soci",
+			"avgCount": 215
+		},
+		{
+			"sections_dept": "clst",
+			"avgCount": 212
+		},
+		{
+			"sections_dept": "edst",
+			"avgCount": 204
+		},
+		{
+			"sections_dept": "adhe",
+			"avgCount": 203
+		},
+		{
+			"sections_dept": "thtr",
+			"avgCount": 201
+		},
+		{
+			"sections_dept": "geob",
+			"avgCount": 196
+		},
+		{
+			"sections_dept": "bioc",
+			"avgCount": 184
+		},
+		{
+			"sections_dept": "wood",
+			"avgCount": 179
+		},
+		{
+			"sections_dept": "edcp",
+			"avgCount": 165
+		},
+		{
+			"sections_dept": "larc",
+			"avgCount": 153
+		},
+		{
+			"sections_dept": "dent",
+			"avgCount": 152
+		},
+		{
+			"sections_dept": "anth",
+			"avgCount": 150
+		},
+		{
+			"sections_dept": "crwr",
+			"avgCount": 146
+		},
+		{
+			"sections_dept": "educ",
+			"avgCount": 143
+		},
+		{
+			"sections_dept": "fre",
+			"avgCount": 143
+		},
+		{
+			"sections_dept": "spha",
+			"avgCount": 142
+		},
+		{
+			"sections_dept": "bama",
+			"avgCount": 139
+		},
+		{
+			"sections_dept": "rhsc",
+			"avgCount": 138
+		},
+		{
+			"sections_dept": "bahr",
+			"avgCount": 134
+		},
+		{
+			"sections_dept": "wrds",
+			"avgCount": 132
+		},
+		{
+			"sections_dept": "cogs",
+			"avgCount": 128
+		},
+		{
+			"sections_dept": "scie",
+			"avgCount": 126
+		},
+		{
+			"sections_dept": "arst",
+			"avgCount": 124
+		},
+		{
+			"sections_dept": "ba",
+			"avgCount": 124
+		},
+		{
+			"sections_dept": "fist",
+			"avgCount": 120
+		},
+		{
+			"sections_dept": "baac",
+			"avgCount": 117
+		},
+		{
+			"sections_dept": "medg",
+			"avgCount": 115
+		},
+		{
+			"sections_dept": "cons",
+			"avgCount": 112
+		},
+		{
+			"sections_dept": "astr",
+			"avgCount": 109
+		},
+		{
+			"sections_dept": "lfs",
+			"avgCount": 109
+		},
+		{
+			"sections_dept": "basm",
+			"avgCount": 105
+		},
+		{
+			"sections_dept": "grsj",
+			"avgCount": 104
+		},
+		{
+			"sections_dept": "bams",
+			"avgCount": 98
+		},
+		{
+			"sections_dept": "eced",
+			"avgCount": 95
+		},
+		{
+			"sections_dept": "fipr",
+			"avgCount": 95
+		},
+		{
+			"sections_dept": "elec",
+			"avgCount": 88
+		},
+		{
+			"sections_dept": "pcth",
+			"avgCount": 88
+		},
+		{
+			"sections_dept": "midw",
+			"avgCount": 82
+		},
+		{
+			"sections_dept": "russ",
+			"avgCount": 82
+		},
+		{
+			"sections_dept": "rsot",
+			"avgCount": 79
+		},
+		{
+			"sections_dept": "cohr",
+			"avgCount": 78
+		},
+		{
+			"sections_dept": "food",
+			"avgCount": 75
+		},
+		{
+			"sections_dept": "plan",
+			"avgCount": 74
+		},
+		{
+			"sections_dept": "rmes",
+			"avgCount": 74
+		},
+		{
+			"sections_dept": "libe",
+			"avgCount": 72
+		},
+		{
+			"sections_dept": "basc",
+			"avgCount": 70
+		},
+		{
+			"sections_dept": "cens",
+			"avgCount": 70
+		},
+		{
+			"sections_dept": "ends",
+			"avgCount": 70
+		},
+		{
+			"sections_dept": "medi",
+			"avgCount": 70
+		},
+		{
+			"sections_dept": "fopr",
+			"avgCount": 68
+		},
+		{
+			"sections_dept": "cell",
+			"avgCount": 66
+		},
+		{
+			"sections_dept": "korn",
+			"avgCount": 64
+		},
+		{
+			"sections_dept": "bait",
+			"avgCount": 61
+		},
+		{
+			"sections_dept": "phth",
+			"avgCount": 60
+		},
+		{
+			"sections_dept": "relg",
+			"avgCount": 56
+		},
+		{
+			"sections_dept": "bmeg",
+			"avgCount": 53
+		},
+		{
+			"sections_dept": "baen",
+			"avgCount": 51
+		},
+		{
+			"sections_dept": "nest",
+			"avgCount": 50
+		},
+		{
+			"sections_dept": "nrsc",
+			"avgCount": 50
+		},
+		{
+			"sections_dept": "envr",
+			"avgCount": 47
+		},
+		{
+			"sections_dept": "itst",
+			"avgCount": 47
+		},
+		{
+			"sections_dept": "punj",
+			"avgCount": 46
+		},
+		{
+			"sections_dept": "caps",
+			"avgCount": 45
+		},
+		{
+			"sections_dept": "latn",
+			"avgCount": 40
+		},
+		{
+			"sections_dept": "atsc",
+			"avgCount": 39
+		},
+		{
+			"sections_dept": "enph",
+			"avgCount": 38
+		},
+		{
+			"sections_dept": "ceen",
+			"avgCount": 36
+		},
+		{
+			"sections_dept": "obst",
+			"avgCount": 36
+		},
+		{
+			"sections_dept": "isci",
+			"avgCount": 35
+		},
+		{
+			"sections_dept": "hgse",
+			"avgCount": 34
+		},
+		{
+			"sections_dept": "babs",
+			"avgCount": 33
+		},
+		{
+			"sections_dept": "bapa",
+			"avgCount": 32
+		},
+		{
+			"sections_dept": "soil",
+			"avgCount": 32
+		},
+		{
+			"sections_dept": "astu",
+			"avgCount": 31
+		},
+		{
+			"sections_dept": "cpen",
+			"avgCount": 30
+		},
+		{
+			"sections_dept": "pers",
+			"avgCount": 29
+		},
+		{
+			"sections_dept": "arcl",
+			"avgCount": 28
+		},
+		{
+			"sections_dept": "igen",
+			"avgCount": 27
+		},
+		{
+			"sections_dept": "surg",
+			"avgCount": 26
+		},
+		{
+			"sections_dept": "zool",
+			"avgCount": 26
+		},
+		{
+			"sections_dept": "ccst",
+			"avgCount": 25
+		},
+		{
+			"sections_dept": "port",
+			"avgCount": 25
+		},
+		{
+			"sections_dept": "jrnl",
+			"avgCount": 24
+		},
+		{
+			"sections_dept": "fish",
+			"avgCount": 22
+		},
+		{
+			"sections_dept": "name",
+			"avgCount": 21
+		},
+		{
+			"sections_dept": "mrne",
+			"avgCount": 20
+		},
+		{
+			"sections_dept": "scan",
+			"avgCount": 19
+		},
+		{
+			"sections_dept": "vant",
+			"avgCount": 19
+		},
+		{
+			"sections_dept": "swed",
+			"avgCount": 18
+		},
+		{
+			"sections_dept": "chil",
+			"avgCount": 16
+		},
+		{
+			"sections_dept": "cnrs",
+			"avgCount": 16
+		},
+		{
+			"sections_dept": "coec",
+			"avgCount": 16
+		},
+		{
+			"sections_dept": "last",
+			"avgCount": 16
+		},
+		{
+			"sections_dept": "urst",
+			"avgCount": 16
+		},
+		{
+			"sections_dept": "anat",
+			"avgCount": 15
+		},
+		{
+			"sections_dept": "bota",
+			"avgCount": 15
+		},
+		{
+			"sections_dept": "cics",
+			"avgCount": 14
+		},
+		{
+			"sections_dept": "grek",
+			"avgCount": 14
+		},
+		{
+			"sections_dept": "gsat",
+			"avgCount": 14
+		},
+		{
+			"sections_dept": "dani",
+			"avgCount": 13
+		},
+		{
+			"sections_dept": "hunu",
+			"avgCount": 13
+		},
+		{
+			"sections_dept": "fnis",
+			"avgCount": 12
+		},
+		{
+			"sections_dept": "gpp",
+			"avgCount": 12
+		},
+		{
+			"sections_dept": "biof",
+			"avgCount": 11
+		},
+		{
+			"sections_dept": "fnel",
+			"avgCount": 11
+		},
+		{
+			"sections_dept": "hinu",
+			"avgCount": 11
+		},
+		{
+			"sections_dept": "pols",
+			"avgCount": 11
+		},
+		{
+			"sections_dept": "asic",
+			"avgCount": 10
+		},
+		{
+			"sections_dept": "bala",
+			"avgCount": 10
+		},
+		{
+			"sections_dept": "mdvl",
+			"avgCount": 10
+		},
+		{
+			"sections_dept": "rmst",
+			"avgCount": 10
+		},
+		{
+			"sections_dept": "sans",
+			"avgCount": 10
+		},
+		{
+			"sections_dept": "baul",
+			"avgCount": 9
+		},
+		{
+			"sections_dept": "hebr",
+			"avgCount": 9
+		},
+		{
+			"sections_dept": "onco",
+			"avgCount": 9
+		},
+		{
+			"sections_dept": "arbc",
+			"avgCount": 8
+		},
+		{
+			"sections_dept": "rgla",
+			"avgCount": 8
+		},
+		{
+			"sections_dept": "udes",
+			"avgCount": 8
+		},
+		{
+			"sections_dept": "clch",
+			"avgCount": 7
+		},
+		{
+			"sections_dept": "laso",
+			"avgCount": 7
+		},
+		{
+			"sections_dept": "phrm",
+			"avgCount": 7
+		},
+		{
+			"sections_dept": "sts",
+			"avgCount": 6
+		},
+		{
+			"sections_dept": "cnto",
+			"avgCount": 5
+		},
+		{
+			"sections_dept": "iar",
+			"avgCount": 5
+		},
+		{
+			"sections_dept": "appp",
+			"avgCount": 4
+		},
+		{
+			"sections_dept": "ufor",
+			"avgCount": 3
+		},
+		{
+			"sections_dept": "aanb",
+			"avgCount": 2
+		},
+		{
+			"sections_dept": "fhis",
+			"avgCount": 2
+		},
+		{
+			"sections_dept": "gbpr",
+			"avgCount": 2
+		},
+		{
+			"sections_dept": "lais",
+			"avgCount": 2
+		},
+		{
+			"sections_dept": "ursy",
+			"avgCount": 2
+		},
+		{
+			"sections_dept": "info",
+			"avgCount": 1
+		},
+		{
+			"sections_dept": "iwme",
+			"avgCount": 1
+		},
+		{
+			"sections_dept": "test",
+			"avgCount": 1
+		}
+	]
+}

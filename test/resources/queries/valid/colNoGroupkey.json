@@ -1,0 +1,593 @@
+{
+	"title": "No Title Specified",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": ["maxAvg"],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": ["maxAvg"]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": ["sections_dept"],
+			"APPLY": [
+				{
+					"maxAvg": {
+						"MAX": "sections_avg"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"maxAvg": 99.78
+		},
+		{
+			"maxAvg": 99.19
+		},
+		{
+			"maxAvg": 98.98
+		},
+		{
+			"maxAvg": 98.8
+		},
+		{
+			"maxAvg": 98.75
+		},
+		{
+			"maxAvg": 98.71
+		},
+		{
+			"maxAvg": 98
+		},
+		{
+			"maxAvg": 97.5
+		},
+		{
+			"maxAvg": 97
+		},
+		{
+			"maxAvg": 96.94
+		},
+		{
+			"maxAvg": 96.9
+		},
+		{
+			"maxAvg": 96.59
+		},
+		{
+			"maxAvg": 96.5
+		},
+		{
+			"maxAvg": 96.5
+		},
+		{
+			"maxAvg": 96.47
+		},
+		{
+			"maxAvg": 96.47
+		},
+		{
+			"maxAvg": 96.46
+		},
+		{
+			"maxAvg": 96.4
+		},
+		{
+			"maxAvg": 96.36
+		},
+		{
+			"maxAvg": 96.27
+		},
+		{
+			"maxAvg": 96.25
+		},
+		{
+			"maxAvg": 96.15
+		},
+		{
+			"maxAvg": 96.11
+		},
+		{
+			"maxAvg": 96.1
+		},
+		{
+			"maxAvg": 96.06
+		},
+		{
+			"maxAvg": 96
+		},
+		{
+			"maxAvg": 96
+		},
+		{
+			"maxAvg": 96
+		},
+		{
+			"maxAvg": 95.58
+		},
+		{
+			"maxAvg": 95.54
+		},
+		{
+			"maxAvg": 95.43
+		},
+		{
+			"maxAvg": 95.37
+		},
+		{
+			"maxAvg": 95.29
+		},
+		{
+			"maxAvg": 95.2
+		},
+		{
+			"maxAvg": 95.15
+		},
+		{
+			"maxAvg": 95.07
+		},
+		{
+			"maxAvg": 95
+		},
+		{
+			"maxAvg": 95
+		},
+		{
+			"maxAvg": 95
+		},
+		{
+			"maxAvg": 95
+		},
+		{
+			"maxAvg": 94.75
+		},
+		{
+			"maxAvg": 94.7
+		},
+		{
+			"maxAvg": 94.7
+		},
+		{
+			"maxAvg": 94.44
+		},
+		{
+			"maxAvg": 94.4
+		},
+		{
+			"maxAvg": 94.33
+		},
+		{
+			"maxAvg": 94.33
+		},
+		{
+			"maxAvg": 94.27
+		},
+		{
+			"maxAvg": 94.25
+		},
+		{
+			"maxAvg": 94.23
+		},
+		{
+			"maxAvg": 94.17
+		},
+		{
+			"maxAvg": 94
+		},
+		{
+			"maxAvg": 93.93
+		},
+		{
+			"maxAvg": 93.72
+		},
+		{
+			"maxAvg": 93.72
+		},
+		{
+			"maxAvg": 93.67
+		},
+		{
+			"maxAvg": 93.5
+		},
+		{
+			"maxAvg": 93.5
+		},
+		{
+			"maxAvg": 93.5
+		},
+		{
+			"maxAvg": 93.47
+		},
+		{
+			"maxAvg": 93.45
+		},
+		{
+			"maxAvg": 93.25
+		},
+		{
+			"maxAvg": 93.22
+		},
+		{
+			"maxAvg": 93.2
+		},
+		{
+			"maxAvg": 93.07
+		},
+		{
+			"maxAvg": 93.05
+		},
+		{
+			"maxAvg": 93.04
+		},
+		{
+			"maxAvg": 93
+		},
+		{
+			"maxAvg": 93
+		},
+		{
+			"maxAvg": 93
+		},
+		{
+			"maxAvg": 92.8
+		},
+		{
+			"maxAvg": 92.71
+		},
+		{
+			"maxAvg": 92.57
+		},
+		{
+			"maxAvg": 92.5
+		},
+		{
+			"maxAvg": 92.3
+		},
+		{
+			"maxAvg": 92.29
+		},
+		{
+			"maxAvg": 92.26
+		},
+		{
+			"maxAvg": 92.25
+		},
+		{
+			"maxAvg": 92.25
+		},
+		{
+			"maxAvg": 92
+		},
+		{
+			"maxAvg": 92
+		},
+		{
+			"maxAvg": 92
+		},
+		{
+			"maxAvg": 92
+		},
+		{
+			"maxAvg": 91.86
+		},
+		{
+			"maxAvg": 91.7
+		},
+		{
+			"maxAvg": 91.57
+		},
+		{
+			"maxAvg": 91.5
+		},
+		{
+			"maxAvg": 91.47
+		},
+		{
+			"maxAvg": 91.43
+		},
+		{
+			"maxAvg": 91.4
+		},
+		{
+			"maxAvg": 91.38
+		},
+		{
+			"maxAvg": 91.33
+		},
+		{
+			"maxAvg": 91
+		},
+		{
+			"maxAvg": 90.83
+		},
+		{
+			"maxAvg": 90.68
+		},
+		{
+			"maxAvg": 90.67
+		},
+		{
+			"maxAvg": 90.57
+		},
+		{
+			"maxAvg": 90.46
+		},
+		{
+			"maxAvg": 90.44
+		},
+		{
+			"maxAvg": 90.39
+		},
+		{
+			"maxAvg": 90.29
+		},
+		{
+			"maxAvg": 90
+		},
+		{
+			"maxAvg": 90
+		},
+		{
+			"maxAvg": 90
+		},
+		{
+			"maxAvg": 90
+		},
+		{
+			"maxAvg": 90
+		},
+		{
+			"maxAvg": 89.93
+		},
+		{
+			"maxAvg": 89.8
+		},
+		{
+			"maxAvg": 89.76
+		},
+		{
+			"maxAvg": 89.68
+		},
+		{
+			"maxAvg": 89.68
+		},
+		{
+			"maxAvg": 89.5
+		},
+		{
+			"maxAvg": 89.43
+		},
+		{
+			"maxAvg": 89.42
+		},
+		{
+			"maxAvg": 89.4
+		},
+		{
+			"maxAvg": 89.33
+		},
+		{
+			"maxAvg": 89.27
+		},
+		{
+			"maxAvg": 89.25
+		},
+		{
+			"maxAvg": 89.25
+		},
+		{
+			"maxAvg": 89.17
+		},
+		{
+			"maxAvg": 89.13
+		},
+		{
+			"maxAvg": 89.08
+		},
+		{
+			"maxAvg": 89.06
+		},
+		{
+			"maxAvg": 89
+		},
+		{
+			"maxAvg": 89
+		},
+		{
+			"maxAvg": 88.88
+		},
+		{
+			"maxAvg": 88.71
+		},
+		{
+			"maxAvg": 88.5
+		},
+		{
+			"maxAvg": 88.47
+		},
+		{
+			"maxAvg": 88.4
+		},
+		{
+			"maxAvg": 88.3
+		},
+		{
+			"maxAvg": 88.17
+		},
+		{
+			"maxAvg": 87.87
+		},
+		{
+			"maxAvg": 87.7
+		},
+		{
+			"maxAvg": 87.56
+		},
+		{
+			"maxAvg": 87.5
+		},
+		{
+			"maxAvg": 87.5
+		},
+		{
+			"maxAvg": 87.5
+		},
+		{
+			"maxAvg": 87.24
+		},
+		{
+			"maxAvg": 87.17
+		},
+		{
+			"maxAvg": 87.13
+		},
+		{
+			"maxAvg": 86.95
+		},
+		{
+			"maxAvg": 86.9
+		},
+		{
+			"maxAvg": 86.83
+		},
+		{
+			"maxAvg": 86.81
+		},
+		{
+			"maxAvg": 86.81
+		},
+		{
+			"maxAvg": 86.71
+		},
+		{
+			"maxAvg": 86.7
+		},
+		{
+			"maxAvg": 86.6
+		},
+		{
+			"maxAvg": 86.35
+		},
+		{
+			"maxAvg": 86.24
+		},
+		{
+			"maxAvg": 86.13
+		},
+		{
+			"maxAvg": 86.04
+		},
+		{
+			"maxAvg": 86
+		},
+		{
+			"maxAvg": 86
+		},
+		{
+			"maxAvg": 85.69
+		},
+		{
+			"maxAvg": 85.62
+		},
+		{
+			"maxAvg": 85.4
+		},
+		{
+			"maxAvg": 85.4
+		},
+		{
+			"maxAvg": 85.38
+		},
+		{
+			"maxAvg": 85.16
+		},
+		{
+			"maxAvg": 85
+		},
+		{
+			"maxAvg": 84.92
+		},
+		{
+			"maxAvg": 84.78
+		},
+		{
+			"maxAvg": 84.6
+		},
+		{
+			"maxAvg": 84.58
+		},
+		{
+			"maxAvg": 84.43
+		},
+		{
+			"maxAvg": 84.29
+		},
+		{
+			"maxAvg": 84.08
+		},
+		{
+			"maxAvg": 84
+		},
+		{
+			"maxAvg": 84
+		},
+		{
+			"maxAvg": 83.57
+		},
+		{
+			"maxAvg": 83.2
+		},
+		{
+			"maxAvg": 83.14
+		},
+		{
+			"maxAvg": 83.13
+		},
+		{
+			"maxAvg": 82.83
+		},
+		{
+			"maxAvg": 82.77
+		},
+		{
+			"maxAvg": 82.16
+		},
+		{
+			"maxAvg": 80.82
+		},
+		{
+			"maxAvg": 80.79
+		},
+		{
+			"maxAvg": 80.58
+		},
+		{
+			"maxAvg": 79.89
+		},
+		{
+			"maxAvg": 79.5
+		},
+		{
+			"maxAvg": 79.12
+		},
+		{
+			"maxAvg": 79
+		},
+		{
+			"maxAvg": 78.72
+		},
+		{
+			"maxAvg": 77.39
+		},
+		{
+			"maxAvg": 76.03
+		},
+		{
+			"maxAvg": 60
+		}
+	]
+}

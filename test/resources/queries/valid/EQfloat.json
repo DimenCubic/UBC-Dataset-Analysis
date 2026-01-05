@@ -1,0 +1,25 @@
+{
+	"title": "GT",
+	"input": {
+		"WHERE": {
+			"EQ": {
+				"sections_avg": 95.7
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": ["sections_dept", "sections_avg"],
+			"ORDER": "sections_avg"
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "crwr",
+			"sections_avg": 95.7
+		},
+		{
+			"sections_dept": "crwr",
+			"sections_avg": 95.7
+		}
+	]
+}

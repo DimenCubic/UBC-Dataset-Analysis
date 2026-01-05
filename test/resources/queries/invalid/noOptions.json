@@ -1,0 +1,12 @@
+{
+	"title": "Perform Query with no Option",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"sections_avg": 97
+			}
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

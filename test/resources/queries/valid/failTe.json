@@ -1,0 +1,5989 @@
+{
+	"title": "failTe",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"sections_fail": 20
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": ["sections_dept", "sections_fail"],
+			"ORDER": "sections_fail"
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "span",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "poli",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "poli",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "poli",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "poli",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "geog",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "geog",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "geog",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "geob",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "frst",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "fren",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "fren",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "engl",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "elec",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "clst",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "chbe",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "chbe",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "bioc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "apbi",
+			"sections_fail": 21
+		},
+		{
+			"sections_dept": "stat",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "poli",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "hist",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "geob",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "geob",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "fist",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "clst",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "chbe",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "chbe",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "caps",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "caps",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "bioc",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "apbi",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "apbi",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "apbi",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "apbi",
+			"sections_fail": 22
+		},
+		{
+			"sections_dept": "span",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "poli",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "micb",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "japn",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "geob",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "frst",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "fren",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "fmst",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "engl",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "chbe",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "chbe",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "caps",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "apbi",
+			"sections_fail": 23
+		},
+		{
+			"sections_dept": "stat",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "stat",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "poli",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "micb",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "japn",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "geog",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "fren",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "crwr",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "cons",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "civl",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "civl",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "bioc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "bioc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 24
+		},
+		{
+			"sections_dept": "scie",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "micb",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "micb",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "ling",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "geog",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "geob",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "geob",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "engl",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "engl",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "elec",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "elec",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "clst",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "clst",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "bioc",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "apbi",
+			"sections_fail": 25
+		},
+		{
+			"sections_dept": "stat",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "stat",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "stat",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "poli",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "micb",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "micb",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "micb",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "micb",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "micb",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "micb",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "hist",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "apbi",
+			"sections_fail": 26
+		},
+		{
+			"sections_dept": "stat",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "geog",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "fren",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "fmst",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "fmst",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "engl",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "clst",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "clst",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "caps",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "caps",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "caps",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 27
+		},
+		{
+			"sections_dept": "stat",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "span",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "micb",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "micb",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "micb",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "geog",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "geog",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "geob",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "civl",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "caps",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 28
+		},
+		{
+			"sections_dept": "stat",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "geog",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "fren",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "fmst",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "engl",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "caps",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "caps",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "caps",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "caps",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 29
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "poli",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "micb",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "micb",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "geob",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 30
+		},
+		{
+			"sections_dept": "stat",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "span",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "poli",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "geob",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "geob",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "elec",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "clst",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "clst",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "clst",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "bioc",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 31
+		},
+		{
+			"sections_dept": "stat",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "geog",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "geob",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "engl",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 32
+		},
+		{
+			"sections_dept": "stat",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "poli",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "ling",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "engl",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "engl",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "elec",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "apbi",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "apbi",
+			"sections_fail": 33
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "poli",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "lled",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "japn",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "geob",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "engl",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "educ",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "educ",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "bioc",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 34
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "micb",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "elec",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "bioc",
+			"sections_fail": 35
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "poli",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "mech",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "lled",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "geob",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "fmst",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "bioc",
+			"sections_fail": 36
+		},
+		{
+			"sections_dept": "stat",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "japn",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "geog",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "clst",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 37
+		},
+		{
+			"sections_dept": "span",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "geog",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 38
+		},
+		{
+			"sections_dept": "span",
+			"sections_fail": 39
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 39
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 39
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 39
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 39
+		},
+		{
+			"sections_dept": "micb",
+			"sections_fail": 39
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 39
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 39
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 39
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 39
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 39
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 39
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 39
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 39
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 39
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 39
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 39
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 39
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 39
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 40
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 40
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 40
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 40
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 40
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 40
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 40
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 40
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 40
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 40
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 40
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 40
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 40
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 40
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 40
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 40
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 40
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 40
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 41
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 41
+		},
+		{
+			"sections_dept": "geob",
+			"sections_fail": 41
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 41
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 41
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 41
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 41
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 41
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 41
+		},
+		{
+			"sections_dept": "chbe",
+			"sections_fail": 41
+		},
+		{
+			"sections_dept": "chbe",
+			"sections_fail": 41
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 41
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 41
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 42
+		},
+		{
+			"sections_dept": "poli",
+			"sections_fail": 42
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 42
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 42
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 42
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 42
+		},
+		{
+			"sections_dept": "geob",
+			"sections_fail": 42
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 42
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 42
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 42
+		},
+		{
+			"sections_dept": "clst",
+			"sections_fail": 42
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 42
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 42
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 42
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 42
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 42
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 43
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 43
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 43
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 43
+		},
+		{
+			"sections_dept": "micb",
+			"sections_fail": 43
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 43
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 43
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 43
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 43
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 43
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 43
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 43
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 43
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 43
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 43
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 43
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 43
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 44
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 44
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 44
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 44
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 44
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 44
+		},
+		{
+			"sections_dept": "geob",
+			"sections_fail": 44
+		},
+		{
+			"sections_dept": "fmst",
+			"sections_fail": 44
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 44
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 44
+		},
+		{
+			"sections_dept": "clst",
+			"sections_fail": 44
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 44
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 44
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 44
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 44
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 45
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 45
+		},
+		{
+			"sections_dept": "geob",
+			"sections_fail": 45
+		},
+		{
+			"sections_dept": "engl",
+			"sections_fail": 45
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 45
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 45
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 45
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 45
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 45
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 46
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 46
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 46
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 46
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 46
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 46
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 46
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 46
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 46
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 46
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 46
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 47
+		},
+		{
+			"sections_dept": "poli",
+			"sections_fail": 47
+		},
+		{
+			"sections_dept": "poli",
+			"sections_fail": 47
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 47
+		},
+		{
+			"sections_dept": "micb",
+			"sections_fail": 47
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 47
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 47
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 47
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 47
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 47
+		},
+		{
+			"sections_dept": "clst",
+			"sections_fail": 47
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 47
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 47
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 47
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 47
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 47
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 47
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 47
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 48
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 48
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 48
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 48
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 48
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 48
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 48
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 48
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 48
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 48
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 48
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 48
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 48
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 48
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 48
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 49
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 49
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 49
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 49
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 49
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 49
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 49
+		},
+		{
+			"sections_dept": "japn",
+			"sections_fail": 49
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 49
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 49
+		},
+		{
+			"sections_dept": "bioc",
+			"sections_fail": 49
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 50
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 50
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 50
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 50
+		},
+		{
+			"sections_dept": "japn",
+			"sections_fail": 50
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 50
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 50
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 50
+		},
+		{
+			"sections_dept": "bioc",
+			"sections_fail": 50
+		},
+		{
+			"sections_dept": "bioc",
+			"sections_fail": 50
+		},
+		{
+			"sections_dept": "span",
+			"sections_fail": 51
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 51
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 51
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 51
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 51
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 51
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 51
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 51
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 51
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 52
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 52
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 52
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 52
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 52
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 52
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 52
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 52
+		},
+		{
+			"sections_dept": "engl",
+			"sections_fail": 52
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 52
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 52
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 52
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 52
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 52
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 53
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 53
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 53
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 53
+		},
+		{
+			"sections_dept": "clst",
+			"sections_fail": 53
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 53
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 54
+		},
+		{
+			"sections_dept": "elec",
+			"sections_fail": 54
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 54
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 54
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 55
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 55
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 55
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 55
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 55
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 55
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 55
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 56
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 56
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 56
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 56
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 56
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 56
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 56
+		},
+		{
+			"sections_dept": "geob",
+			"sections_fail": 56
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 56
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 56
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 56
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 56
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 56
+		},
+		{
+			"sections_dept": "engl",
+			"sections_fail": 57
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 57
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 57
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 57
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 57
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 57
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 58
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 58
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 58
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 58
+		},
+		{
+			"sections_dept": "lled",
+			"sections_fail": 58
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 58
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 58
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 59
+		},
+		{
+			"sections_dept": "engl",
+			"sections_fail": 59
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 59
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 59
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 59
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 59
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 59
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 59
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 60
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 60
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 60
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 60
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 60
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 60
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 60
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 60
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 61
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 61
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 61
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 61
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 61
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 61
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 62
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 62
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 62
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 62
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 62
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 62
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 62
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 63
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 63
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 63
+		},
+		{
+			"sections_dept": "engl",
+			"sections_fail": 63
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 63
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 64
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 64
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 64
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 64
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 64
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 65
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 65
+		},
+		{
+			"sections_dept": "engl",
+			"sections_fail": 65
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 65
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 66
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 66
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 66
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 66
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 67
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 67
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 67
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 67
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 67
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 67
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 68
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 68
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 68
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 69
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 69
+		},
+		{
+			"sections_dept": "engl",
+			"sections_fail": 69
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 69
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 70
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 70
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 70
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 71
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 71
+		},
+		{
+			"sections_dept": "wrds",
+			"sections_fail": 72
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 72
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 72
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 72
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 73
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 73
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 73
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 73
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 73
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 74
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 75
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 75
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 75
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 75
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 76
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 77
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 78
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 78
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 78
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 78
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 78
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 78
+		},
+		{
+			"sections_dept": "engl",
+			"sections_fail": 79
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 79
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 80
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 80
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 80
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 81
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 81
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 81
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 81
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 81
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 81
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 81
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 81
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 82
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 82
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 82
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 83
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 83
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 83
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 84
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 84
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 84
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 84
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 84
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 85
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 85
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_fail": 85
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 86
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 86
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 86
+		},
+		{
+			"sections_dept": "wrds",
+			"sections_fail": 87
+		},
+		{
+			"sections_dept": "phil",
+			"sections_fail": 87
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 87
+		},
+		{
+			"sections_dept": "busi",
+			"sections_fail": 88
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 90
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 90
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 90
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 91
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 91
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 91
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 91
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 93
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 93
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 94
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 94
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 95
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 95
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 95
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 95
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 96
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 96
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 96
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 96
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 97
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 97
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 97
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 98
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 98
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 98
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 99
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 99
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 99
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 100
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 100
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 100
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 100
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 100
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 101
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 102
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 102
+		},
+		{
+			"sections_dept": "comm",
+			"sections_fail": 102
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 103
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 106
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 106
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 107
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 107
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 107
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 107
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 107
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 107
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 108
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 108
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 109
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 110
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 110
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 110
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 111
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 111
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 112
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 112
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 112
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 113
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 113
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 114
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 114
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 115
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 115
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 116
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 116
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 118
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 118
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 118
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 119
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 120
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 120
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 121
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 122
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 122
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 123
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 123
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 125
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 126
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 128
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 129
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 131
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 132
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 133
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 134
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 135
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 135
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 135
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 135
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 136
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 137
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_fail": 141
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 142
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 142
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 142
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 143
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 144
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 145
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 145
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 145
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 146
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 147
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 147
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 147
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 149
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 150
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 150
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 157
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 157
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 162
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 162
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 162
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 166
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 168
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 169
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 170
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 171
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 171
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 172
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 172
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_fail": 175
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 175
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 177
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 180
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 181
+		},
+		{
+			"sections_dept": "phys",
+			"sections_fail": 184
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 186
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 186
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 187
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 187
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 188
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 190
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 190
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_fail": 190
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 190
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 192
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 193
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 196
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 203
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 204
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 205
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 213
+		},
+		{
+			"sections_dept": "econ",
+			"sections_fail": 221
+		},
+		{
+			"sections_dept": "math",
+			"sections_fail": 222
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 226
+		},
+		{
+			"sections_dept": "biol",
+			"sections_fail": 230
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 235
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 250
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 251
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 260
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 264
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 266
+		},
+		{
+			"sections_dept": "chem",
+			"sections_fail": 287
+		}
+	]
+}

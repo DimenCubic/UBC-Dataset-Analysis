@@ -1,0 +1,7153 @@
+{
+	"title": "insTe",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"sections_instructor": "*s"
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": ["sections_instructor", "sections_avg"],
+			"ORDER": "sections_instructor"
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_instructor": "abadi, shirin s.a.;barr, alasdair;godin, david;horne, andrew;leung, joanne y t;pang, catherine c;schwarz, stephan;wright, james",
+			"sections_avg": 74.44
+		},
+		{
+			"sections_instructor": "abadi, shirin s.a.;barr, alasdair;godin, david;horne, andrew;leung, joanne y t;pang, catherine c;schwarz, stephan;wright, james",
+			"sections_avg": 86.32
+		},
+		{
+			"sections_instructor": "abadi, shirin s.a.;barr, alasdair;horne, andrew;karim, sultan;kurata, harley;pang, catherine c;schwarz, stephan;walker, michael j a;wright, james",
+			"sections_avg": 76.42
+		},
+		{
+			"sections_instructor": "abadi, shirin s.a.;barr, alasdair;horne, andrew;karim, sultan;kurata, harley;pang, catherine c;schwarz, stephan;walker, michael j a;wright, james",
+			"sections_avg": 84.08
+		},
+		{
+			"sections_instructor": "abadi, shirin s.a.;hackett, tillie-louise;horne, andrew;laher, ismail;leung, joanne y t;pang, catherine c;shabbits, jennifer anne;warriner, charles brian;wright, james",
+			"sections_avg": 84.06
+		},
+		{
+			"sections_instructor": "adler, james douglas",
+			"sections_avg": 91.22
+		},
+		{
+			"sections_instructor": "adler, james douglas",
+			"sections_avg": 90.14
+		},
+		{
+			"sections_instructor": "adler, james douglas",
+			"sections_avg": 89.83
+		},
+		{
+			"sections_instructor": "adler, james douglas",
+			"sections_avg": 93.2
+		},
+		{
+			"sections_instructor": "agurto, marcos",
+			"sections_avg": 75.13
+		},
+		{
+			"sections_instructor": "agurto, marcos",
+			"sections_avg": 71
+		},
+		{
+			"sections_instructor": "agurto, marcos",
+			"sections_avg": 73.78
+		},
+		{
+			"sections_instructor": "agurto, marcos",
+			"sections_avg": 71.41
+		},
+		{
+			"sections_instructor": "agurto, marcos",
+			"sections_avg": 71.92
+		},
+		{
+			"sections_instructor": "agurto, marcos",
+			"sections_avg": 73.59
+		},
+		{
+			"sections_instructor": "alba, kamran;wetton, brian thomas",
+			"sections_avg": 66
+		},
+		{
+			"sections_instructor": "alila, younes",
+			"sections_avg": 91.17
+		},
+		{
+			"sections_instructor": "alila, younes",
+			"sections_avg": 85.2
+		},
+		{
+			"sections_instructor": "alila, younes",
+			"sections_avg": 76.66
+		},
+		{
+			"sections_instructor": "alila, younes",
+			"sections_avg": 71.08
+		},
+		{
+			"sections_instructor": "alila, younes",
+			"sections_avg": 64.79
+		},
+		{
+			"sections_instructor": "alila, younes",
+			"sections_avg": 64.74
+		},
+		{
+			"sections_instructor": "alila, younes",
+			"sections_avg": 71.64
+		},
+		{
+			"sections_instructor": "alila, younes",
+			"sections_avg": 71.7
+		},
+		{
+			"sections_instructor": "alila, younes",
+			"sections_avg": 62.64
+		},
+		{
+			"sections_instructor": "alila, younes",
+			"sections_avg": 66.1
+		},
+		{
+			"sections_instructor": "alila, younes",
+			"sections_avg": 66.82
+		},
+		{
+			"sections_instructor": "alila, younes",
+			"sections_avg": 66.67
+		},
+		{
+			"sections_instructor": "alila, younes",
+			"sections_avg": 65.93
+		},
+		{
+			"sections_instructor": "alila, younes",
+			"sections_avg": 64.57
+		},
+		{
+			"sections_instructor": "alila, younes",
+			"sections_avg": 70.14
+		},
+		{
+			"sections_instructor": "alila, younes",
+			"sections_avg": 64.8
+		},
+		{
+			"sections_instructor": "alila, younes",
+			"sections_avg": 61.53
+		},
+		{
+			"sections_instructor": "alila, younes",
+			"sections_avg": 68
+		},
+		{
+			"sections_instructor": "allan, douglas",
+			"sections_avg": 86.91
+		},
+		{
+			"sections_instructor": "allard, thomas",
+			"sections_avg": 77.83
+		},
+		{
+			"sections_instructor": "altman, jonas;cubbon, paul;hodgson, antony;kruchten, philippe;simonite, james",
+			"sections_avg": 82.6
+		},
+		{
+			"sections_instructor": "altman, jonas;cubbon, paul;hodgson, antony;kruchten, philippe;simonite, james",
+			"sections_avg": 82.66
+		},
+		{
+			"sections_instructor": "altshuler, douglas",
+			"sections_avg": 77.09
+		},
+		{
+			"sections_instructor": "altshuler, douglas",
+			"sections_avg": 77.65
+		},
+		{
+			"sections_instructor": "altshuler, douglas",
+			"sections_avg": 76.49
+		},
+		{
+			"sections_instructor": "altshuler, douglas",
+			"sections_avg": 80.32
+		},
+		{
+			"sections_instructor": "ansermino, john mark;barr, alasdair;bernatchez, pascal;bhagavatula, sastry;choi, peter tsz lung;etminan, mahyar;fedida, david;griesdale, donald e;hackett, tillie-louise;horne, andrew;kurata, harley;laher, ismail;preston, roanne;schwarz, stephan;walker, michael j a;warriner, charles brian;wright, james",
+			"sections_avg": 82.76
+		},
+		{
+			"sections_instructor": "ansermino, john mark;barr, alasdair;bernatchez, pascal;bhagavatula, sastry;choi, peter tsz lung;etminan, mahyar;griesdale, donald e;hackett, tillie-louise;horne, andrew;laher, ismail;preston, roanne;schwarz, stephan;warriner, charles brian;wright, james",
+			"sections_avg": 83.85
+		},
+		{
+			"sections_instructor": "asselin, edouard;barr, peter;dixon, david;militzer, matthias",
+			"sections_avg": 75.93
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 79
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 78.38
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 76.44
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 80.42
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 79.64
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 80.85
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 81
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 83.92
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 82.5
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 78.5
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 77.8
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 79.91
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 78.33
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 83.11
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 84.71
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 79.67
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 76.77
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 79.87
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 82.56
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 80.92
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 79.31
+		},
+		{
+			"sections_instructor": "atwater, james",
+			"sections_avg": 80.38
+		},
+		{
+			"sections_instructor": "av-gay, yossef;manges, amee;mohn, william;thompson, charles",
+			"sections_avg": 89.18
+		},
+		{
+			"sections_instructor": "avramidis, stavros",
+			"sections_avg": 75.5
+		},
+		{
+			"sections_instructor": "avramidis, stavros",
+			"sections_avg": 73.33
+		},
+		{
+			"sections_instructor": "avramidis, stavros",
+			"sections_avg": 73.64
+		},
+		{
+			"sections_instructor": "avramidis, stavros",
+			"sections_avg": 68.78
+		},
+		{
+			"sections_instructor": "avramidis, stavros",
+			"sections_avg": 67.04
+		},
+		{
+			"sections_instructor": "avramidis, stavros",
+			"sections_avg": 69.86
+		},
+		{
+			"sections_instructor": "avramidis, stavros",
+			"sections_avg": 60.56
+		},
+		{
+			"sections_instructor": "avramidis, stavros",
+			"sections_avg": 83.13
+		},
+		{
+			"sections_instructor": "avramidis, stavros",
+			"sections_avg": 76.17
+		},
+		{
+			"sections_instructor": "avramidis, stavros",
+			"sections_avg": 89
+		},
+		{
+			"sections_instructor": "avramidis, stavros",
+			"sections_avg": 84.38
+		},
+		{
+			"sections_instructor": "avramidis, stavros",
+			"sections_avg": 86.14
+		},
+		{
+			"sections_instructor": "avramidis, stavros",
+			"sections_avg": 76
+		},
+		{
+			"sections_instructor": "avramidis, stavros",
+			"sections_avg": 75.15
+		},
+		{
+			"sections_instructor": "avramidis, stavros;tannert, thomas",
+			"sections_avg": 79.17
+		},
+		{
+			"sections_instructor": "avramidis, stavros;tannert, thomas",
+			"sections_avg": 77.89
+		},
+		{
+			"sections_instructor": "avramidis, stavros;tannert, thomas",
+			"sections_avg": 57.04
+		},
+		{
+			"sections_instructor": "baldauf, markus",
+			"sections_avg": 79.39
+		},
+		{
+			"sections_instructor": "baldauf, markus",
+			"sections_avg": 84.02
+		},
+		{
+			"sections_instructor": "baldauf, markus",
+			"sections_avg": 79.63
+		},
+		{
+			"sections_instructor": "baldauf, markus",
+			"sections_avg": 81.24
+		},
+		{
+			"sections_instructor": "baldauf, markus",
+			"sections_avg": 79.54
+		},
+		{
+			"sections_instructor": "baldauf, markus",
+			"sections_avg": 77.78
+		},
+		{
+			"sections_instructor": "baltruschat, doris",
+			"sections_avg": 71.23
+		},
+		{
+			"sections_instructor": "baltruschat, doris",
+			"sections_avg": 72.82
+		},
+		{
+			"sections_instructor": "bansback, nicholas",
+			"sections_avg": 89.13
+		},
+		{
+			"sections_instructor": "bansback, nicholas",
+			"sections_avg": 88
+		},
+		{
+			"sections_instructor": "bansback, nicholas",
+			"sections_avg": 89.7
+		},
+		{
+			"sections_instructor": "bansback, nicholas",
+			"sections_avg": 84.45
+		},
+		{
+			"sections_instructor": "bansback, nicholas",
+			"sections_avg": 86.57
+		},
+		{
+			"sections_instructor": "bansback, nicholas",
+			"sections_avg": 84.12
+		},
+		{
+			"sections_instructor": "bansback, nicholas",
+			"sections_avg": 85.92
+		},
+		{
+			"sections_instructor": "barer, morris",
+			"sections_avg": 82.62
+		},
+		{
+			"sections_instructor": "barer, morris",
+			"sections_avg": 74.57
+		},
+		{
+			"sections_instructor": "barnes, trevor;glassman, james francis",
+			"sections_avg": 87.27
+		},
+		{
+			"sections_instructor": "bartlett, karen hastings",
+			"sections_avg": 83.27
+		},
+		{
+			"sections_instructor": "bartlett, karen hastings",
+			"sections_avg": 83
+		},
+		{
+			"sections_instructor": "bartlett, karen hastings",
+			"sections_avg": 84.45
+		},
+		{
+			"sections_instructor": "bartlett, karen hastings",
+			"sections_avg": 85.9
+		},
+		{
+			"sections_instructor": "bartlett, karen hastings",
+			"sections_avg": 82.2
+		},
+		{
+			"sections_instructor": "bartlett, karen hastings",
+			"sections_avg": 86.5
+		},
+		{
+			"sections_instructor": "bartlett, karen hastings",
+			"sections_avg": 85.36
+		},
+		{
+			"sections_instructor": "bartlett, karen hastings",
+			"sections_avg": 87.44
+		},
+		{
+			"sections_instructor": "bates, frances",
+			"sections_avg": 71.66
+		},
+		{
+			"sections_instructor": "bates, frances",
+			"sections_avg": 69.54
+		},
+		{
+			"sections_instructor": "bates, frances",
+			"sections_avg": 73.34
+		},
+		{
+			"sections_instructor": "bates, frances",
+			"sections_avg": 69.78
+		},
+		{
+			"sections_instructor": "bates, frances",
+			"sections_avg": 70.22
+		},
+		{
+			"sections_instructor": "bates, frances",
+			"sections_avg": 72.97
+		},
+		{
+			"sections_instructor": "bates, frances",
+			"sections_avg": 74.22
+		},
+		{
+			"sections_instructor": "bates, frances",
+			"sections_avg": 70.48
+		},
+		{
+			"sections_instructor": "bates, frances",
+			"sections_avg": 73.06
+		},
+		{
+			"sections_instructor": "bates, frances",
+			"sections_avg": 73.55
+		},
+		{
+			"sections_instructor": "bates, frances",
+			"sections_avg": 72.33
+		},
+		{
+			"sections_instructor": "beattie, william james",
+			"sections_avg": 73.92
+		},
+		{
+			"sections_instructor": "beca, bryan;mcdonald, ian ross",
+			"sections_avg": 81.05
+		},
+		{
+			"sections_instructor": "beinlich, andreas",
+			"sections_avg": 71.8
+		},
+		{
+			"sections_instructor": "bekkering, denis",
+			"sections_avg": 72.26
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 85.6
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 88.56
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 80.71
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 86.5
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 86.67
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 90.44
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 85.5
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 4.5
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 72.48
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 81.13
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 75.64
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 80.39
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 59.67
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 68.69
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 82.36
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 87
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 81.25
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 70.56
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 70.76
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 73.15
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 76.31
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 79.9
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 63
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 91
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 70.76
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 66.82
+		},
+		{
+			"sections_instructor": "bendickson, dennis",
+			"sections_avg": 72.98
+		},
+		{
+			"sections_instructor": "bendickson, dennis;carroll, allan;mitchell, stephen jarvis",
+			"sections_avg": 84.64
+		},
+		{
+			"sections_instructor": "bendickson, dennis;carroll, allan;mitchell, stephen jarvis",
+			"sections_avg": 86.8
+		},
+		{
+			"sections_instructor": "berezowsky, craig m s",
+			"sections_avg": 84.88
+		},
+		{
+			"sections_instructor": "berezowsky, craig m s",
+			"sections_avg": 82.6
+		},
+		{
+			"sections_instructor": "berezowsky, craig m s",
+			"sections_avg": 81.53
+		},
+		{
+			"sections_instructor": "berezowsky, craig m s",
+			"sections_avg": 83.31
+		},
+		{
+			"sections_instructor": "berezowsky, craig m s",
+			"sections_avg": 80.49
+		},
+		{
+			"sections_instructor": "berezowsky, craig m s",
+			"sections_avg": 79.27
+		},
+		{
+			"sections_instructor": "berezowsky, craig m s",
+			"sections_avg": 82.28
+		},
+		{
+			"sections_instructor": "berezowsky, craig m s",
+			"sections_avg": 84.36
+		},
+		{
+			"sections_instructor": "berezowsky, craig m s",
+			"sections_avg": 78
+		},
+		{
+			"sections_instructor": "berezowsky, craig m s",
+			"sections_avg": 69.04
+		},
+		{
+			"sections_instructor": "berezowsky, craig m s",
+			"sections_avg": 64.57
+		},
+		{
+			"sections_instructor": "berezowsky, craig m s",
+			"sections_avg": 71.37
+		},
+		{
+			"sections_instructor": "berezowsky, craig m s",
+			"sections_avg": 72.78
+		},
+		{
+			"sections_instructor": "berezowsky, craig m s",
+			"sections_avg": 66.24
+		},
+		{
+			"sections_instructor": "berezowsky, craig m s",
+			"sections_avg": 74.66
+		},
+		{
+			"sections_instructor": "berger, iris",
+			"sections_avg": 83.42
+		},
+		{
+			"sections_instructor": "berger, iris",
+			"sections_avg": 77.12
+		},
+		{
+			"sections_instructor": "berger, james",
+			"sections_avg": 61.68
+		},
+		{
+			"sections_instructor": "berger, james",
+			"sections_avg": 70
+		},
+		{
+			"sections_instructor": "berger, james",
+			"sections_avg": 65.59
+		},
+		{
+			"sections_instructor": "berger, james",
+			"sections_avg": 67.53
+		},
+		{
+			"sections_instructor": "berger, james",
+			"sections_avg": 62.54
+		},
+		{
+			"sections_instructor": "berger, james",
+			"sections_avg": 64.33
+		},
+		{
+			"sections_instructor": "berger, james",
+			"sections_avg": 62.92
+		},
+		{
+			"sections_instructor": "beringer, alison;salumets, thomas",
+			"sections_avg": 83
+		},
+		{
+			"sections_instructor": "berkowitz, jonathan;ryan, chris",
+			"sections_avg": 67.39
+		},
+		{
+			"sections_instructor": "berlinguette, curtis",
+			"sections_avg": 73.74
+		},
+		{
+			"sections_instructor": "bernardet, ulysses",
+			"sections_avg": 75.8
+		},
+		{
+			"sections_instructor": "bevier, mary lou;smit, matthijs",
+			"sections_avg": 73.97
+		},
+		{
+			"sections_instructor": "biebricher, thomas",
+			"sections_avg": 74.58
+		},
+		{
+			"sections_instructor": "black, thomas andrew;christen, andreas",
+			"sections_avg": 69.38
+		},
+		{
+			"sections_instructor": "black, thomas andrew;christen, andreas",
+			"sections_avg": 73.11
+		},
+		{
+			"sections_instructor": "black, thomas andrew;christen, andreas",
+			"sections_avg": 75.03
+		},
+		{
+			"sections_instructor": "black, thomas andrew;christen, andreas",
+			"sections_avg": 68.64
+		},
+		{
+			"sections_instructor": "black, thomas andrew;christen, andreas",
+			"sections_avg": 67.04
+		},
+		{
+			"sections_instructor": "black, thomas andrew;christen, andreas",
+			"sections_avg": 72.56
+		},
+		{
+			"sections_instructor": "black, thomas andrew;christen, andreas",
+			"sections_avg": 73.44
+		},
+		{
+			"sections_instructor": "black, thomas andrew;christen, andreas",
+			"sections_avg": 69.84
+		},
+		{
+			"sections_instructor": "black, thomas andrew;christen, andreas",
+			"sections_avg": 69.63
+		},
+		{
+			"sections_instructor": "black, thomas andrew;christen, andreas",
+			"sections_avg": 67.48
+		},
+		{
+			"sections_instructor": "black, thomas andrew;christen, andreas",
+			"sections_avg": 65.89
+		},
+		{
+			"sections_instructor": "black, thomas andrew;christen, andreas",
+			"sections_avg": 74.6
+		},
+		{
+			"sections_instructor": "black, thomas andrew;christen, andreas",
+			"sections_avg": 72.24
+		},
+		{
+			"sections_instructor": "black, thomas andrew;christen, andreas",
+			"sections_avg": 71.88
+		},
+		{
+			"sections_instructor": "blackwell, bruce;mitchell, stephen jarvis",
+			"sections_avg": 80.39
+		},
+		{
+			"sections_instructor": "blackwell, bruce;mitchell, stephen jarvis",
+			"sections_avg": 76.39
+		},
+		{
+			"sections_instructor": "blasberg, jonathan s",
+			"sections_avg": 65.9
+		},
+		{
+			"sections_instructor": "blok, hendrik;doebeli, michael walter;evans, robert james",
+			"sections_avg": 81.66
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 74.86
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 75.15
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 76.16
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 74.38
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 78.3
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 75.59
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 71.86
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 70.32
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 64.41
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 71.72
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 66.59
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 70.12
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 66.18
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 72.61
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 71.92
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 72.06
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 69.3
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 74.29
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 72.3
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 71.68
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 74.76
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 74.53
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 71.74
+		},
+		{
+			"sections_instructor": "bodolec, jacques",
+			"sections_avg": 72.32
+		},
+		{
+			"sections_instructor": "bogershausen, johannes",
+			"sections_avg": 74.97
+		},
+		{
+			"sections_instructor": "bole, gregory michael;cooke, james",
+			"sections_avg": 71.23
+		},
+		{
+			"sections_instructor": "boschma, geertje;mcpherson, gladys",
+			"sections_avg": 81.13
+		},
+		{
+			"sections_instructor": "brander, james",
+			"sections_avg": 84.18
+		},
+		{
+			"sections_instructor": "brander, james",
+			"sections_avg": 74.39
+		},
+		{
+			"sections_instructor": "brander, james",
+			"sections_avg": 74.24
+		},
+		{
+			"sections_instructor": "brander, james",
+			"sections_avg": 73.52
+		},
+		{
+			"sections_instructor": "brander, james",
+			"sections_avg": 75.39
+		},
+		{
+			"sections_instructor": "brander, james",
+			"sections_avg": 76.45
+		},
+		{
+			"sections_instructor": "brander, james",
+			"sections_avg": 77.34
+		},
+		{
+			"sections_instructor": "brander, james",
+			"sections_avg": 73.85
+		},
+		{
+			"sections_instructor": "brander, james",
+			"sections_avg": 71.09
+		},
+		{
+			"sections_instructor": "brander, james",
+			"sections_avg": 75.33
+		},
+		{
+			"sections_instructor": "brander, james",
+			"sections_avg": 71.9
+		},
+		{
+			"sections_instructor": "brander, james",
+			"sections_avg": 78.33
+		},
+		{
+			"sections_instructor": "brander, james",
+			"sections_avg": 74.91
+		},
+		{
+			"sections_instructor": "brander, james",
+			"sections_avg": 74.1
+		},
+		{
+			"sections_instructor": "brewer, jess",
+			"sections_avg": 83.76
+		},
+		{
+			"sections_instructor": "brewer, jess",
+			"sections_avg": 75.6
+		},
+		{
+			"sections_instructor": "brown, carolyn janet;conibear, elizabeth;simpson, elizabeth;vilarino-guell, carles",
+			"sections_avg": 80.91
+		},
+		{
+			"sections_instructor": "brown, loch;christen, andreas",
+			"sections_avg": 73.93
+		},
+		{
+			"sections_instructor": "bryant, s",
+			"sections_avg": 83.75
+		},
+		{
+			"sections_instructor": "bryant, s",
+			"sections_avg": 84.75
+		},
+		{
+			"sections_instructor": "bryman, douglas",
+			"sections_avg": 69.63
+		},
+		{
+			"sections_instructor": "bryman, douglas",
+			"sections_avg": 68.3
+		},
+		{
+			"sections_instructor": "bryman, douglas",
+			"sections_avg": 68.63
+		},
+		{
+			"sections_instructor": "bryman, douglas",
+			"sections_avg": 65.62
+		},
+		{
+			"sections_instructor": "bryman, douglas",
+			"sections_avg": 70.66
+		},
+		{
+			"sections_instructor": "bryman, douglas",
+			"sections_avg": 71.67
+		},
+		{
+			"sections_instructor": "bull, gary;marshall, peter;nelson, john douglas",
+			"sections_avg": 80.56
+		},
+		{
+			"sections_instructor": "bull, gary;marshall, peter;nelson, john douglas",
+			"sections_avg": 80.79
+		},
+		{
+			"sections_instructor": "bull, gary;nelson, john douglas",
+			"sections_avg": 82.29
+		},
+		{
+			"sections_instructor": "bull, gary;nelson, john douglas",
+			"sections_avg": 85.3
+		},
+		{
+			"sections_instructor": "bull, gary;nelson, john douglas",
+			"sections_avg": 83.89
+		},
+		{
+			"sections_instructor": "butler, joy;mandigo, james",
+			"sections_avg": 82.68
+		},
+		{
+			"sections_instructor": "cadman, charles",
+			"sections_avg": 61.4
+		},
+		{
+			"sections_instructor": "cadman, charles",
+			"sections_avg": 67.87
+		},
+		{
+			"sections_instructor": "callison, candis",
+			"sections_avg": 86.27
+		},
+		{
+			"sections_instructor": "calvino-fraga, jesus",
+			"sections_avg": 89.68
+		},
+		{
+			"sections_instructor": "calvino-fraga, jesus",
+			"sections_avg": 85.35
+		},
+		{
+			"sections_instructor": "calvino-fraga, jesus",
+			"sections_avg": 67.89
+		},
+		{
+			"sections_instructor": "calvino-fraga, jesus",
+			"sections_avg": 80.1
+		},
+		{
+			"sections_instructor": "calvino-fraga, jesus",
+			"sections_avg": 81.44
+		},
+		{
+			"sections_instructor": "camacho, sarah;dunat, tatijana;mcpherson, gladys",
+			"sections_avg": 84.74
+		},
+		{
+			"sections_instructor": "camacho, sarah;dunat, tatijana;mcpherson, gladys",
+			"sections_avg": 85.2
+		},
+		{
+			"sections_instructor": "carroll, allan;de long, deborah;hamelin, richard;larson, bruce;lyons, charles;mitchell, stephen jarvis",
+			"sections_avg": 84.53
+		},
+		{
+			"sections_instructor": "chandler, frances",
+			"sections_avg": 84.18
+		},
+		{
+			"sections_instructor": "chang, thomas",
+			"sections_avg": 79.67
+		},
+		{
+			"sections_instructor": "chang, thomas",
+			"sections_avg": 82.13
+		},
+		{
+			"sections_instructor": "chang, thomas",
+			"sections_avg": 82.69
+		},
+		{
+			"sections_instructor": "chang, thomas",
+			"sections_avg": 83.74
+		},
+		{
+			"sections_instructor": "chang, thomas",
+			"sections_avg": 83.14
+		},
+		{
+			"sections_instructor": "chang, thomas",
+			"sections_avg": 81.7
+		},
+		{
+			"sections_instructor": "charbonneau, arthur;mattison, thomas",
+			"sections_avg": 74.11
+		},
+		{
+			"sections_instructor": "chen, frances",
+			"sections_avg": 64.7
+		},
+		{
+			"sections_instructor": "chen, frances",
+			"sections_avg": 66.8
+		},
+		{
+			"sections_instructor": "chen, frances",
+			"sections_avg": 63.93
+		},
+		{
+			"sections_instructor": "chen, frances",
+			"sections_avg": 68.57
+		},
+		{
+			"sections_instructor": "chen, frances",
+			"sections_avg": 67.84
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 76.92
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 76.69
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 79.03
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 78.42
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 77.82
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 77.81
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 78.74
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 78.76
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 77.8
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 78.63
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 77.89
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 78.15
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 78.57
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 77.13
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 77.23
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 77.86
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 77.51
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 78.25
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 78.63
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 77.85
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 78.38
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 78.61
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 77.93
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 78.78
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 77.74
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 78.11
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 77.66
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 78.66
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 77.48
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 77.38
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 75.31
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 75.39
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 75.1
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 76.87
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 75.74
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 73.39
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 77.18
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 74.22
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 76.02
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 74.31
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 75.63
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 74.35
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 75.26
+		},
+		{
+			"sections_instructor": "chen, robert s",
+			"sections_avg": 76.02
+		},
+		{
+			"sections_instructor": "cheng, man chuen;wetton, brian thomas",
+			"sections_avg": 67.97
+		},
+		{
+			"sections_instructor": "cheng, man chuen;wetton, brian thomas",
+			"sections_avg": 66.55
+		},
+		{
+			"sections_instructor": "christen, andreas",
+			"sections_avg": 72.56
+		},
+		{
+			"sections_instructor": "christen, andreas",
+			"sections_avg": 72.85
+		},
+		{
+			"sections_instructor": "christen, andreas",
+			"sections_avg": 70.79
+		},
+		{
+			"sections_instructor": "christen, andreas",
+			"sections_avg": 75.1
+		},
+		{
+			"sections_instructor": "christen, andreas",
+			"sections_avg": 72.32
+		},
+		{
+			"sections_instructor": "christen, andreas",
+			"sections_avg": 74.63
+		},
+		{
+			"sections_instructor": "christen, andreas",
+			"sections_avg": 71.09
+		},
+		{
+			"sections_instructor": "christen, andreas",
+			"sections_avg": 73.41
+		},
+		{
+			"sections_instructor": "christen, andreas",
+			"sections_avg": 69.84
+		},
+		{
+			"sections_instructor": "christen, andreas",
+			"sections_avg": 70.27
+		},
+		{
+			"sections_instructor": "christen, andreas",
+			"sections_avg": 72.63
+		},
+		{
+			"sections_instructor": "christen, andreas",
+			"sections_avg": 71.96
+		},
+		{
+			"sections_instructor": "christen, andreas",
+			"sections_avg": 72.48
+		},
+		{
+			"sections_instructor": "christie, brian;gorzalka, boris",
+			"sections_avg": 63.31
+		},
+		{
+			"sections_instructor": "christoff, kalina;gorzalka, boris",
+			"sections_avg": 71.5
+		},
+		{
+			"sections_instructor": "christoff, kalina;gorzalka, boris",
+			"sections_avg": 73.22
+		},
+		{
+			"sections_instructor": "chrostowski, lukas",
+			"sections_avg": 80.36
+		},
+		{
+			"sections_instructor": "chrostowski, lukas",
+			"sections_avg": 73.38
+		},
+		{
+			"sections_instructor": "chrostowski, lukas",
+			"sections_avg": 88.67
+		},
+		{
+			"sections_instructor": "clarkson, james",
+			"sections_avg": 62.3
+		},
+		{
+			"sections_instructor": "clarkson, james",
+			"sections_avg": 65.02
+		},
+		{
+			"sections_instructor": "clee, susanne michelle;kieffer, tim;kwok, yin nam kenny;lynn, francis",
+			"sections_avg": 84.91
+		},
+		{
+			"sections_instructor": "colliander, james",
+			"sections_avg": 77.33
+		},
+		{
+			"sections_instructor": "conibear, elizabeth;kay, robert;simpson, elizabeth;vilarino-guell, carles",
+			"sections_avg": 78.88
+		},
+		{
+			"sections_instructor": "conibear, elizabeth;simpson, elizabeth;vilarino-guell, carles",
+			"sections_avg": 80.61
+		},
+		{
+			"sections_instructor": "cooke, james",
+			"sections_avg": 75.8
+		},
+		{
+			"sections_instructor": "cooke, james",
+			"sections_avg": 78.54
+		},
+		{
+			"sections_instructor": "cooke, james",
+			"sections_avg": 67.74
+		},
+		{
+			"sections_instructor": "cooke, james",
+			"sections_avg": 78.28
+		},
+		{
+			"sections_instructor": "cooke, james",
+			"sections_avg": 76.83
+		},
+		{
+			"sections_instructor": "cooke, james",
+			"sections_avg": 72.56
+		},
+		{
+			"sections_instructor": "cooke, james",
+			"sections_avg": 73.41
+		},
+		{
+			"sections_instructor": "cooke, james",
+			"sections_avg": 77.29
+		},
+		{
+			"sections_instructor": "cooke, james",
+			"sections_avg": 71.13
+		},
+		{
+			"sections_instructor": "cooke, james",
+			"sections_avg": 69.81
+		},
+		{
+			"sections_instructor": "cooke, james;lacombe, agnes",
+			"sections_avg": 78.36
+		},
+		{
+			"sections_instructor": "cooke, james;lacombe, agnes",
+			"sections_avg": 74.98
+		},
+		{
+			"sections_instructor": "cooper, elisabeth;hikade, thomas",
+			"sections_avg": 71.88
+		},
+		{
+			"sections_instructor": "cooper, elisabeth;hikade, thomas",
+			"sections_avg": 71.02
+		},
+		{
+			"sections_instructor": "coops, nicholas charles",
+			"sections_avg": 80.9
+		},
+		{
+			"sections_instructor": "coops, nicholas charles",
+			"sections_avg": 79.67
+		},
+		{
+			"sections_instructor": "coops, nicholas charles",
+			"sections_avg": 80.35
+		},
+		{
+			"sections_instructor": "coops, nicholas charles",
+			"sections_avg": 72.11
+		},
+		{
+			"sections_instructor": "coops, nicholas charles",
+			"sections_avg": 76.39
+		},
+		{
+			"sections_instructor": "coops, nicholas charles",
+			"sections_avg": 80.43
+		},
+		{
+			"sections_instructor": "coops, nicholas charles",
+			"sections_avg": 77.72
+		},
+		{
+			"sections_instructor": "coops, nicholas charles",
+			"sections_avg": 81.15
+		},
+		{
+			"sections_instructor": "coops, nicholas charles",
+			"sections_avg": 80.11
+		},
+		{
+			"sections_instructor": "coops, nicholas charles",
+			"sections_avg": 84.66
+		},
+		{
+			"sections_instructor": "cox, geoffrey;lokman, kees",
+			"sections_avg": 81.86
+		},
+		{
+			"sections_instructor": "cronk, quentin charles",
+			"sections_avg": 91.21
+		},
+		{
+			"sections_instructor": "cronk, quentin charles",
+			"sections_avg": 84.41
+		},
+		{
+			"sections_instructor": "cronk, quentin charles",
+			"sections_avg": 78.8
+		},
+		{
+			"sections_instructor": "cronk, quentin charles",
+			"sections_avg": 78.55
+		},
+		{
+			"sections_instructor": "cronk, quentin charles",
+			"sections_avg": 76.25
+		},
+		{
+			"sections_instructor": "cronk, quentin charles",
+			"sections_avg": 77.28
+		},
+		{
+			"sections_instructor": "cronk, quentin charles",
+			"sections_avg": 86.14
+		},
+		{
+			"sections_instructor": "cronk, quentin charles",
+			"sections_avg": 75.5
+		},
+		{
+			"sections_instructor": "cronk, quentin charles",
+			"sections_avg": 77.9
+		},
+		{
+			"sections_instructor": "cronk, quentin charles",
+			"sections_avg": 72.78
+		},
+		{
+			"sections_instructor": "cronk, quentin charles",
+			"sections_avg": 78.2
+		},
+		{
+			"sections_instructor": "cubbon, paul;hellmann, thomas",
+			"sections_avg": 80.73
+		},
+		{
+			"sections_instructor": "cubbon, paul;hellmann, thomas",
+			"sections_avg": 79.77
+		},
+		{
+			"sections_instructor": "cubbon, paul;hellmann, thomas",
+			"sections_avg": 81.96
+		},
+		{
+			"sections_instructor": "cubbon, paul;hellmann, thomas",
+			"sections_avg": 84.26
+		},
+		{
+			"sections_instructor": "cubbon, paul;hellmann, thomas",
+			"sections_avg": 82.52
+		},
+		{
+			"sections_instructor": "cubbon, paul;hellmann, thomas",
+			"sections_avg": 78.33
+		},
+		{
+			"sections_instructor": "cubbon, paul;hodgson, antony;kruchten, philippe;simonite, james",
+			"sections_avg": 82.34
+		},
+		{
+			"sections_instructor": "cubbon, paul;hodgson, antony;kruchten, philippe;simonite, james",
+			"sections_avg": 80.29
+		},
+		{
+			"sections_instructor": "cubbon, paul;simonite, james",
+			"sections_avg": 81.33
+		},
+		{
+			"sections_instructor": "culham, thomas",
+			"sections_avg": 74.51
+		},
+		{
+			"sections_instructor": "culham, thomas",
+			"sections_avg": 73.96
+		},
+		{
+			"sections_instructor": "culham, thomas",
+			"sections_avg": 78.02
+		},
+		{
+			"sections_instructor": "culham, thomas",
+			"sections_avg": 75.37
+		},
+		{
+			"sections_instructor": "culham, thomas",
+			"sections_avg": 77.67
+		},
+		{
+			"sections_instructor": "culham, thomas",
+			"sections_avg": 76.74
+		},
+		{
+			"sections_instructor": "culham, thomas",
+			"sections_avg": 73.6
+		},
+		{
+			"sections_instructor": "culham, thomas",
+			"sections_avg": 76.22
+		},
+		{
+			"sections_instructor": "culham, thomas",
+			"sections_avg": 79.12
+		},
+		{
+			"sections_instructor": "culham, thomas",
+			"sections_avg": 77.63
+		},
+		{
+			"sections_instructor": "culham, thomas",
+			"sections_avg": 80.02
+		},
+		{
+			"sections_instructor": "culham, thomas",
+			"sections_avg": 80.48
+		},
+		{
+			"sections_instructor": "culham, thomas",
+			"sections_avg": 79.73
+		},
+		{
+			"sections_instructor": "culham, thomas",
+			"sections_avg": 82.16
+		},
+		{
+			"sections_instructor": "d'entremont, agnes",
+			"sections_avg": 86.67
+		},
+		{
+			"sections_instructor": "d'entremont, agnes",
+			"sections_avg": 83.25
+		},
+		{
+			"sections_instructor": "d'entremont, agnes",
+			"sections_avg": 75.6
+		},
+		{
+			"sections_instructor": "d'entremont, agnes",
+			"sections_avg": 61.8
+		},
+		{
+			"sections_instructor": "d'entremont, agnes",
+			"sections_avg": 79.43
+		},
+		{
+			"sections_instructor": "d'entremont, agnes",
+			"sections_avg": 80.19
+		},
+		{
+			"sections_instructor": "dangeli, miquel icesis",
+			"sections_avg": 80.1
+		},
+		{
+			"sections_instructor": "dangeli, miquel icesis",
+			"sections_avg": 74.26
+		},
+		{
+			"sections_instructor": "davidoff, thomas",
+			"sections_avg": 84.36
+		},
+		{
+			"sections_instructor": "davidoff, thomas",
+			"sections_avg": 82.59
+		},
+		{
+			"sections_instructor": "davidoff, thomas",
+			"sections_avg": 83.03
+		},
+		{
+			"sections_instructor": "davidoff, thomas",
+			"sections_avg": 83.45
+		},
+		{
+			"sections_instructor": "davidoff, thomas",
+			"sections_avg": 85.62
+		},
+		{
+			"sections_instructor": "davidoff, thomas",
+			"sections_avg": 82.29
+		},
+		{
+			"sections_instructor": "davidoff, thomas",
+			"sections_avg": 82.34
+		},
+		{
+			"sections_instructor": "davidoff, thomas",
+			"sections_avg": 80.82
+		},
+		{
+			"sections_instructor": "davidoff, thomas",
+			"sections_avg": 79.65
+		},
+		{
+			"sections_instructor": "davidoff, thomas",
+			"sections_avg": 82.2
+		},
+		{
+			"sections_instructor": "davidoff, thomas",
+			"sections_avg": 80.86
+		},
+		{
+			"sections_instructor": "davidoff, thomas",
+			"sections_avg": 79.23
+		},
+		{
+			"sections_instructor": "davidoff, thomas",
+			"sections_avg": 81.51
+		},
+		{
+			"sections_instructor": "davis, henry thomas",
+			"sections_avg": 85.43
+		},
+		{
+			"sections_instructor": "davis, henry thomas",
+			"sections_avg": 86
+		},
+		{
+			"sections_instructor": "davis, henry thomas",
+			"sections_avg": 84.38
+		},
+		{
+			"sections_instructor": "davis, henry thomas",
+			"sections_avg": 87.57
+		},
+		{
+			"sections_instructor": "davis, henry thomas",
+			"sections_avg": 84.4
+		},
+		{
+			"sections_instructor": "davis, henry thomas",
+			"sections_avg": 85.13
+		},
+		{
+			"sections_instructor": "davis, henry thomas",
+			"sections_avg": 84
+		},
+		{
+			"sections_instructor": "davis, henry thomas",
+			"sections_avg": 84.75
+		},
+		{
+			"sections_instructor": "davis, henry thomas",
+			"sections_avg": 79.79
+		},
+		{
+			"sections_instructor": "davis, henry thomas",
+			"sections_avg": 79.3
+		},
+		{
+			"sections_instructor": "davis, henry thomas",
+			"sections_avg": 70.02
+		},
+		{
+			"sections_instructor": "davis, henry thomas",
+			"sections_avg": 70.91
+		},
+		{
+			"sections_instructor": "davis, henry thomas",
+			"sections_avg": 67.64
+		},
+		{
+			"sections_instructor": "davis, henry thomas",
+			"sections_avg": 70.79
+		},
+		{
+			"sections_instructor": "davis, henry thomas",
+			"sections_avg": 71.7
+		},
+		{
+			"sections_instructor": "davis, henry thomas",
+			"sections_avg": 74.92
+		},
+		{
+			"sections_instructor": "de long, deborah;griess, verena;marshall, peter;mitchell, stephen jarvis",
+			"sections_avg": 83.25
+		},
+		{
+			"sections_instructor": "de long, deborah;griess, verena;marshall, peter;mitchell, stephen jarvis",
+			"sections_avg": 85.73
+		},
+		{
+			"sections_instructor": "de long, deborah;nelson, john douglas",
+			"sections_avg": 84.93
+		},
+		{
+			"sections_instructor": "de long, deborah;nelson, john douglas",
+			"sections_avg": 87.14
+		},
+		{
+			"sections_instructor": "de volder, kris",
+			"sections_avg": 74.75
+		},
+		{
+			"sections_instructor": "de volder, kris",
+			"sections_avg": 78.32
+		},
+		{
+			"sections_instructor": "de volder, kris",
+			"sections_avg": 74.06
+		},
+		{
+			"sections_instructor": "demers, charles",
+			"sections_avg": 73.02
+		},
+		{
+			"sections_instructor": "demers, charles",
+			"sections_avg": 72.94
+		},
+		{
+			"sections_instructor": "demers, charles",
+			"sections_avg": 76.47
+		},
+		{
+			"sections_instructor": "demers, charles",
+			"sections_avg": 80.83
+		},
+		{
+			"sections_instructor": "demers, charles",
+			"sections_avg": 73.53
+		},
+		{
+			"sections_instructor": "demers, charles",
+			"sections_avg": 75.48
+		},
+		{
+			"sections_instructor": "demers, charles",
+			"sections_avg": 73.63
+		},
+		{
+			"sections_instructor": "demers, charles",
+			"sections_avg": 75.82
+		},
+		{
+			"sections_instructor": "demers, charles",
+			"sections_avg": 74.96
+		},
+		{
+			"sections_instructor": "dunwoody, a bruce;romilly, douglas",
+			"sections_avg": 69.94
+		},
+		{
+			"sections_instructor": "dunwoody, a bruce;romilly, douglas",
+			"sections_avg": 69.98
+		},
+		{
+			"sections_instructor": "dunwoody, a bruce;romilly, douglas",
+			"sections_avg": 68.87
+		},
+		{
+			"sections_instructor": "eberle, robert francis",
+			"sections_avg": 81.76
+		},
+		{
+			"sections_instructor": "eberle, robert francis",
+			"sections_avg": 80.52
+		},
+		{
+			"sections_instructor": "eberle, robert francis",
+			"sections_avg": 79.78
+		},
+		{
+			"sections_instructor": "eltis, lindsay;thompson, charles",
+			"sections_avg": 88.25
+		},
+		{
+			"sections_instructor": "eltis, lindsay;thompson, charles",
+			"sections_avg": 83.86
+		},
+		{
+			"sections_instructor": "england, karin;justice, douglas",
+			"sections_avg": 78.48
+		},
+		{
+			"sections_instructor": "enns, james",
+			"sections_avg": 75.43
+		},
+		{
+			"sections_instructor": "enns, james",
+			"sections_avg": 77.93
+		},
+		{
+			"sections_instructor": "enns, james",
+			"sections_avg": 78.81
+		},
+		{
+			"sections_instructor": "enns, james",
+			"sections_avg": 77.57
+		},
+		{
+			"sections_instructor": "enns, james",
+			"sections_avg": 76.37
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 75.15
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 73.85
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 74.33
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 77.55
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 77.66
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 80.48
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 77.43
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 73.1
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 75.69
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 72.78
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 72.49
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 74.59
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 75.02
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 76.04
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 72.77
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 77.01
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 75.11
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 73.22
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 75.23
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 73.3
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 78.09
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 72.67
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 72.89
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 70.62
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 72.11
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 68.51
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 71.06
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 73.58
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 77.34
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 73.08
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 72.14
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 72.43
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 72.22
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 70.67
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 74.56
+		},
+		{
+			"sections_instructor": "erickson, chris",
+			"sections_avg": 75.49
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 80.62
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 78.55
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 77.67
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 79.3
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 75.56
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 81.56
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 67.19
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 73.13
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 71.14
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 67.45
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 67.16
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 72.5
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 72.88
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 72.86
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 69.2
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 76.2
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 74.97
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 69.55
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 72.32
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 68.62
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 70.22
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 75.16
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 73.94
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 75.9
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 72.61
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 68.08
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 70.29
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 74.4
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 71.84
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 73.96
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 71.83
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 74.49
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 68.44
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 73.28
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 75.38
+		},
+		{
+			"sections_instructor": "escuer riera, iris",
+			"sections_avg": 68.5
+		},
+		{
+			"sections_instructor": "evans, lois",
+			"sections_avg": 79.18
+		},
+		{
+			"sections_instructor": "evans, robert james",
+			"sections_avg": 90.44
+		},
+		{
+			"sections_instructor": "evenden, matthew dominic;glassman, james francis",
+			"sections_avg": 71.45
+		},
+		{
+			"sections_instructor": "evenden, matthew dominic;glassman, james francis",
+			"sections_avg": 68.66
+		},
+		{
+			"sections_instructor": "evenden, matthew dominic;glassman, james francis",
+			"sections_avg": 69.67
+		},
+		{
+			"sections_instructor": "evenden, matthew dominic;glassman, james francis",
+			"sections_avg": 70.43
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 90.89
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 92.79
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 95.33
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 86
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 90.29
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 92.84
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 91.36
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 93.08
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 92.22
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 94
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 92.35
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 93.64
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 85.71
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 90.77
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 88.5
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 89.86
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 92.71
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 90.55
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 89.45
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 90.71
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 91.81
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 84.65
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 89.78
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 94.29
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 88.19
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 88.71
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 90.14
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 90.95
+		},
+		{
+			"sections_instructor": "feng, francis",
+			"sections_avg": 93.7
+		},
+		{
+			"sections_instructor": "fengler, markus;klaptocz, voytek;mckesson, christopher;rogak, steven nicholas",
+			"sections_avg": 81.79
+		},
+		{
+			"sections_instructor": "fengler, markus;ollivier-gooch, carl;ostafichuk, peter;d'entremont, agnes",
+			"sections_avg": 72.64
+		},
+		{
+			"sections_instructor": "ferrer boix, carles",
+			"sections_avg": 77.48
+		},
+		{
+			"sections_instructor": "ferrer boix, carles",
+			"sections_avg": 69.6
+		},
+		{
+			"sections_instructor": "ferrer boix, carles",
+			"sections_avg": 67.59
+		},
+		{
+			"sections_instructor": "ferrer boix, carles",
+			"sections_avg": 70.22
+		},
+		{
+			"sections_instructor": "fortin, nicole;lemieux, thomas",
+			"sections_avg": 86.4
+		},
+		{
+			"sections_instructor": "fortin, nicole;lemieux, thomas",
+			"sections_avg": 86.25
+		},
+		{
+			"sections_instructor": "fox, joanne alison;han, andrea;lim, chinten james",
+			"sections_avg": 75.5
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 74.85
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 74.44
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 75.98
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 74.63
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 74.68
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 77.64
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 74.77
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 75.32
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 76.9
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 73.3
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 73.93
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 77
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 75.72
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 73.23
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 75.31
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 76.59
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 72.36
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 75.85
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 76
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 73.65
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 74.36
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 74.65
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 74.31
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 75.33
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 74.75
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 74.82
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 75.33
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 73.91
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 73.57
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 77.58
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 74.9
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 74.74
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 73.88
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 72.26
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 72.53
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 77.76
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 77.39
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 72.4
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 75.42
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 76.34
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 75.13
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 76.94
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 74.09
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 75.06
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 77.94
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 75.94
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 75.35
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 75.45
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 76.35
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 71.97
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 73.54
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 74.52
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 73.44
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 77.31
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 75.7
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 76.88
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 76.53
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 75.71
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 76.44
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 75.62
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 75.54
+		},
+		{
+			"sections_instructor": "fox, lorcan francis",
+			"sections_avg": 70.05
+		},
+		{
+			"sections_instructor": "fox, mikus",
+			"sections_avg": 81.94
+		},
+		{
+			"sections_instructor": "fox, mikus",
+			"sections_avg": 80.84
+		},
+		{
+			"sections_instructor": "fox, mikus",
+			"sections_avg": 81.43
+		},
+		{
+			"sections_instructor": "fox, mikus",
+			"sections_avg": 82.62
+		},
+		{
+			"sections_instructor": "fox, mikus",
+			"sections_avg": 83.4
+		},
+		{
+			"sections_instructor": "fox, mikus",
+			"sections_avg": 81.33
+		},
+		{
+			"sections_instructor": "fox, mikus",
+			"sections_avg": 84.63
+		},
+		{
+			"sections_instructor": "fox, mikus",
+			"sections_avg": 81.71
+		},
+		{
+			"sections_instructor": "fox, mikus",
+			"sections_avg": 80.29
+		},
+		{
+			"sections_instructor": "fox, mikus",
+			"sections_avg": 77.95
+		},
+		{
+			"sections_instructor": "fox, mikus",
+			"sections_avg": 76.63
+		},
+		{
+			"sections_instructor": "fox, mikus;lokman, kees",
+			"sections_avg": 82.44
+		},
+		{
+			"sections_instructor": "francois, roger;grey, melissa;mortensen, james",
+			"sections_avg": 74.13
+		},
+		{
+			"sections_instructor": "frankish, charles james",
+			"sections_avg": 92.75
+		},
+		{
+			"sections_instructor": "frankish, charles james",
+			"sections_avg": 92.36
+		},
+		{
+			"sections_instructor": "frankish, charles james",
+			"sections_avg": 93.94
+		},
+		{
+			"sections_instructor": "frankish, charles james",
+			"sections_avg": 92.5
+		},
+		{
+			"sections_instructor": "frankish, charles james",
+			"sections_avg": 93.58
+		},
+		{
+			"sections_instructor": "frankish, charles james",
+			"sections_avg": 95.09
+		},
+		{
+			"sections_instructor": "frankish, charles james",
+			"sections_avg": 92.86
+		},
+		{
+			"sections_instructor": "frankish, charles james",
+			"sections_avg": 94.5
+		},
+		{
+			"sections_instructor": "frankish, charles james",
+			"sections_avg": 93
+		},
+		{
+			"sections_instructor": "frankish, charles james",
+			"sections_avg": 94.1
+		},
+		{
+			"sections_instructor": "frankish, charles james",
+			"sections_avg": 93.92
+		},
+		{
+			"sections_instructor": "frankish, charles james",
+			"sections_avg": 94.38
+		},
+		{
+			"sections_instructor": "frankish, charles james",
+			"sections_avg": 96.96
+		},
+		{
+			"sections_instructor": "fritz, thomas",
+			"sections_avg": 75.57
+		},
+		{
+			"sections_instructor": "froese, thomas",
+			"sections_avg": 84
+		},
+		{
+			"sections_instructor": "froese, thomas",
+			"sections_avg": 84.51
+		},
+		{
+			"sections_instructor": "froese, thomas",
+			"sections_avg": 80.7
+		},
+		{
+			"sections_instructor": "froese, thomas",
+			"sections_avg": 83.98
+		},
+		{
+			"sections_instructor": "froese, thomas",
+			"sections_avg": 85.63
+		},
+		{
+			"sections_instructor": "froese, thomas",
+			"sections_avg": 82.65
+		},
+		{
+			"sections_instructor": "froese, thomas",
+			"sections_avg": 80.1
+		},
+		{
+			"sections_instructor": "froese, thomas",
+			"sections_avg": 83.14
+		},
+		{
+			"sections_instructor": "froese, thomas",
+			"sections_avg": 82.56
+		},
+		{
+			"sections_instructor": "froese, thomas",
+			"sections_avg": 82.89
+		},
+		{
+			"sections_instructor": "froese, thomas",
+			"sections_avg": 83.45
+		},
+		{
+			"sections_instructor": "fullerton, james",
+			"sections_avg": 76.16
+		},
+		{
+			"sections_instructor": "fullerton, james",
+			"sections_avg": 69.55
+		},
+		{
+			"sections_instructor": "gaa, charles",
+			"sections_avg": 78.47
+		},
+		{
+			"sections_instructor": "gaa, charles",
+			"sections_avg": 76.61
+		},
+		{
+			"sections_instructor": "gaitan, carlos",
+			"sections_avg": 67.94
+		},
+		{
+			"sections_instructor": "garcin, thomas",
+			"sections_avg": 80.17
+		},
+		{
+			"sections_instructor": "garcin, thomas",
+			"sections_avg": 70.7
+		},
+		{
+			"sections_instructor": "gauthier, james",
+			"sections_avg": 86.94
+		},
+		{
+			"sections_instructor": "gaynor, erin;thompson, charles",
+			"sections_avg": 77.97
+		},
+		{
+			"sections_instructor": "gaynor, erin;thompson, charles",
+			"sections_avg": 83.6
+		},
+		{
+			"sections_instructor": "gaynor, erin;thompson, charles",
+			"sections_avg": 86.06
+		},
+		{
+			"sections_instructor": "gaynor, erin;thompson, charles",
+			"sections_avg": 85.24
+		},
+		{
+			"sections_instructor": "gereke, thomas",
+			"sections_avg": 86.92
+		},
+		{
+			"sections_instructor": "gereke, thomas",
+			"sections_avg": 84.19
+		},
+		{
+			"sections_instructor": "gerschman, mats",
+			"sections_avg": 80.86
+		},
+		{
+			"sections_instructor": "gerschman, mats",
+			"sections_avg": 81.28
+		},
+		{
+			"sections_instructor": "gerschman, mats",
+			"sections_avg": 79.58
+		},
+		{
+			"sections_instructor": "ghioca, dragos",
+			"sections_avg": 91.75
+		},
+		{
+			"sections_instructor": "ghioca, dragos",
+			"sections_avg": 72.88
+		},
+		{
+			"sections_instructor": "ghioca, dragos",
+			"sections_avg": 74.09
+		},
+		{
+			"sections_instructor": "ghioca, dragos",
+			"sections_avg": 76.89
+		},
+		{
+			"sections_instructor": "ghioca, dragos",
+			"sections_avg": 63.79
+		},
+		{
+			"sections_instructor": "ghioca, dragos",
+			"sections_avg": 65.91
+		},
+		{
+			"sections_instructor": "ghioca, dragos",
+			"sections_avg": 65
+		},
+		{
+			"sections_instructor": "ghioca, dragos",
+			"sections_avg": 74.27
+		},
+		{
+			"sections_instructor": "ghioca, dragos",
+			"sections_avg": 69.8
+		},
+		{
+			"sections_instructor": "ghioca, dragos",
+			"sections_avg": 70.42
+		},
+		{
+			"sections_instructor": "ghioca, dragos",
+			"sections_avg": 74.75
+		},
+		{
+			"sections_instructor": "ghioca, dragos",
+			"sections_avg": 71.07
+		},
+		{
+			"sections_instructor": "ghioca, dragos",
+			"sections_avg": 71.84
+		},
+		{
+			"sections_instructor": "gilbert, thomas",
+			"sections_avg": 77.85
+		},
+		{
+			"sections_instructor": "gilbert, thomas",
+			"sections_avg": 78.4
+		},
+		{
+			"sections_instructor": "gilbert, thomas",
+			"sections_avg": 79.11
+		},
+		{
+			"sections_instructor": "gilbert, thomas",
+			"sections_avg": 79.43
+		},
+		{
+			"sections_instructor": "gilley, brett;kennedy, lori;porritt, lucy;russell, james kelly;sherman, sarah;smit, matthijs",
+			"sections_avg": 76.66
+		},
+		{
+			"sections_instructor": "girling, cynthia;paczkowski, nicholas",
+			"sections_avg": 85.84
+		},
+		{
+			"sections_instructor": "girling, cynthia;paczkowski, nicholas",
+			"sections_avg": 83.2
+		},
+		{
+			"sections_instructor": "glassman, james francis",
+			"sections_avg": 63.86
+		},
+		{
+			"sections_instructor": "glassman, james francis",
+			"sections_avg": 71.58
+		},
+		{
+			"sections_instructor": "glassman, james francis",
+			"sections_avg": 70.17
+		},
+		{
+			"sections_instructor": "glassman, james francis",
+			"sections_avg": 70.05
+		},
+		{
+			"sections_instructor": "glassman, james francis",
+			"sections_avg": 72.88
+		},
+		{
+			"sections_instructor": "glassman, james francis",
+			"sections_avg": 72.06
+		},
+		{
+			"sections_instructor": "glassman, james francis",
+			"sections_avg": 74.73
+		},
+		{
+			"sections_instructor": "glassman, james francis",
+			"sections_avg": 71.24
+		},
+		{
+			"sections_instructor": "glassman, james francis",
+			"sections_avg": 72.06
+		},
+		{
+			"sections_instructor": "glassman, james francis",
+			"sections_avg": 70.31
+		},
+		{
+			"sections_instructor": "glassman, james francis",
+			"sections_avg": 66.9
+		},
+		{
+			"sections_instructor": "glassman, james francis",
+			"sections_avg": 67.18
+		},
+		{
+			"sections_instructor": "glassman, james francis",
+			"sections_avg": 68.19
+		},
+		{
+			"sections_instructor": "glassman, james francis",
+			"sections_avg": 68.6
+		},
+		{
+			"sections_instructor": "glassman, james francis",
+			"sections_avg": 64.75
+		},
+		{
+			"sections_instructor": "gonzalez torres, luis",
+			"sections_avg": 79.13
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 67.83
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 66
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 65.82
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 69.24
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 66.12
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 65.67
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 69.5
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 61.36
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 66.63
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 70.17
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 66.42
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 61.53
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 67.2
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 65.77
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 73.17
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 73
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 73.04
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 70.9
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 72
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 67.47
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 67.4
+		},
+		{
+			"sections_instructor": "gorzalka, boris",
+			"sections_avg": 67.26
+		},
+		{
+			"sections_instructor": "grace, john ross",
+			"sections_avg": 67.17
+		},
+		{
+			"sections_instructor": "grace, john ross",
+			"sections_avg": 73.37
+		},
+		{
+			"sections_instructor": "grace, john ross",
+			"sections_avg": 65.07
+		},
+		{
+			"sections_instructor": "grace, john ross",
+			"sections_avg": 66.81
+		},
+		{
+			"sections_instructor": "grace, john ross",
+			"sections_avg": 81.31
+		},
+		{
+			"sections_instructor": "grace, john ross",
+			"sections_avg": 70.17
+		},
+		{
+			"sections_instructor": "grace, john ross",
+			"sections_avg": 79.69
+		},
+		{
+			"sections_instructor": "grace, john ross",
+			"sections_avg": 75.68
+		},
+		{
+			"sections_instructor": "grace, john ross",
+			"sections_avg": 74.74
+		},
+		{
+			"sections_instructor": "grace, john ross",
+			"sections_avg": 73.79
+		},
+		{
+			"sections_instructor": "grafton, frances",
+			"sections_avg": 75.92
+		},
+		{
+			"sections_instructor": "graves, jonathan lewis",
+			"sections_avg": 71.6
+		},
+		{
+			"sections_instructor": "green, sheldon;ostafichuk, peter;rogak, steven nicholas",
+			"sections_avg": 68.69
+		},
+		{
+			"sections_instructor": "greenberg, charles",
+			"sections_avg": 73.99
+		},
+		{
+			"sections_instructor": "greenberg, charles",
+			"sections_avg": 71.11
+		},
+		{
+			"sections_instructor": "greenberg, charles",
+			"sections_avg": 69.96
+		},
+		{
+			"sections_instructor": "greenberg, charles",
+			"sections_avg": 69.41
+		},
+		{
+			"sections_instructor": "greenberg, charles",
+			"sections_avg": 70.43
+		},
+		{
+			"sections_instructor": "greenberg, charles",
+			"sections_avg": 72.15
+		},
+		{
+			"sections_instructor": "greenberg, charles",
+			"sections_avg": 70.92
+		},
+		{
+			"sections_instructor": "greenberg, charles",
+			"sections_avg": 72.9
+		},
+		{
+			"sections_instructor": "greenberg, charles",
+			"sections_avg": 73.25
+		},
+		{
+			"sections_instructor": "guigue, alexis",
+			"sections_avg": 65.84
+		},
+		{
+			"sections_instructor": "guigue, alexis",
+			"sections_avg": 71.61
+		},
+		{
+			"sections_instructor": "gunson, aaron james",
+			"sections_avg": 73.07
+		},
+		{
+			"sections_instructor": "gunson, aaron james",
+			"sections_avg": 73.58
+		},
+		{
+			"sections_instructor": "gunson, aaron james",
+			"sections_avg": 70.89
+		},
+		{
+			"sections_instructor": "gunson, aaron james",
+			"sections_avg": 69.43
+		},
+		{
+			"sections_instructor": "gunson, aaron james",
+			"sections_avg": 72.37
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 91.71
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 85
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 83.2
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 80.5
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 77.5
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 74.69
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 77.83
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 77
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 77.55
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 70.43
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 74.5
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 77.33
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 68.89
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 71.71
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 68.64
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 68.73
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 68.4
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 74.53
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 75.22
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 72.17
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 82.63
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 79.32
+		},
+		{
+			"sections_instructor": "gustafson, stephen james",
+			"sections_avg": 70.25
+		},
+		{
+			"sections_instructor": "gyenge, elod lajos",
+			"sections_avg": 85.36
+		},
+		{
+			"sections_instructor": "gyenge, elod lajos",
+			"sections_avg": 82.2
+		},
+		{
+			"sections_instructor": "gyenge, elod lajos",
+			"sections_avg": 72.5
+		},
+		{
+			"sections_instructor": "gyenge, elod lajos",
+			"sections_avg": 75.5
+		},
+		{
+			"sections_instructor": "gyenge, elod lajos",
+			"sections_avg": 66.67
+		},
+		{
+			"sections_instructor": "gyenge, elod lajos",
+			"sections_avg": 83.05
+		},
+		{
+			"sections_instructor": "gyenge, elod lajos",
+			"sections_avg": 59.8
+		},
+		{
+			"sections_instructor": "gyenge, elod lajos",
+			"sections_avg": 71.15
+		},
+		{
+			"sections_instructor": "gyenge, elod lajos",
+			"sections_avg": 63.88
+		},
+		{
+			"sections_instructor": "gyenge, elod lajos",
+			"sections_avg": 42
+		},
+		{
+			"sections_instructor": "gyenge, elod lajos",
+			"sections_avg": 70.5
+		},
+		{
+			"sections_instructor": "gyenge, elod lajos",
+			"sections_avg": 59.35
+		},
+		{
+			"sections_instructor": "gyenge, elod lajos",
+			"sections_avg": 71.25
+		},
+		{
+			"sections_instructor": "gyenge, elod lajos",
+			"sections_avg": 72.88
+		},
+		{
+			"sections_instructor": "gyenge, elod lajos",
+			"sections_avg": 65.62
+		},
+		{
+			"sections_instructor": "haapasalo, markus",
+			"sections_avg": 83.14
+		},
+		{
+			"sections_instructor": "hafeli, urs",
+			"sections_avg": 87.4
+		},
+		{
+			"sections_instructor": "hafeli, urs",
+			"sections_avg": 93
+		},
+		{
+			"sections_instructor": "hafeli, urs",
+			"sections_avg": 82.89
+		},
+		{
+			"sections_instructor": "hafeli, urs",
+			"sections_avg": 90.43
+		},
+		{
+			"sections_instructor": "hall, nicholas",
+			"sections_avg": 55.27
+		},
+		{
+			"sections_instructor": "hall, nicholas",
+			"sections_avg": 76.52
+		},
+		{
+			"sections_instructor": "hall, nicholas",
+			"sections_avg": 70.56
+		},
+		{
+			"sections_instructor": "hall, nicholas",
+			"sections_avg": 70.26
+		},
+		{
+			"sections_instructor": "hall, nicholas",
+			"sections_avg": 64.83
+		},
+		{
+			"sections_instructor": "hall, nicholas",
+			"sections_avg": 72.57
+		},
+		{
+			"sections_instructor": "hall, nicholas",
+			"sections_avg": 70.81
+		},
+		{
+			"sections_instructor": "hall, nicholas",
+			"sections_avg": 76.84
+		},
+		{
+			"sections_instructor": "hall, nicholas",
+			"sections_avg": 66.64
+		},
+		{
+			"sections_instructor": "hall, nicholas",
+			"sections_avg": 69.08
+		},
+		{
+			"sections_instructor": "hall, nicholas",
+			"sections_avg": 72.34
+		},
+		{
+			"sections_instructor": "hallensleben, markus",
+			"sections_avg": 76.24
+		},
+		{
+			"sections_instructor": "hallensleben, markus",
+			"sections_avg": 78.6
+		},
+		{
+			"sections_instructor": "hallensleben, markus",
+			"sections_avg": 79.1
+		},
+		{
+			"sections_instructor": "hallensleben, markus",
+			"sections_avg": 82.78
+		},
+		{
+			"sections_instructor": "hallensleben, markus",
+			"sections_avg": 80.19
+		},
+		{
+			"sections_instructor": "hallensleben, markus",
+			"sections_avg": 74.86
+		},
+		{
+			"sections_instructor": "hallensleben, markus",
+			"sections_avg": 68.23
+		},
+		{
+			"sections_instructor": "halverson, matthew ;mcdonald, ian ross",
+			"sections_avg": 81
+		},
+		{
+			"sections_instructor": "hammond, geoffrey lewis",
+			"sections_avg": 83.63
+		},
+		{
+			"sections_instructor": "hammond, geoffrey lewis",
+			"sections_avg": 83.88
+		},
+		{
+			"sections_instructor": "hanks, travis",
+			"sections_avg": 84.1
+		},
+		{
+			"sections_instructor": "hanks, travis",
+			"sections_avg": 79.88
+		},
+		{
+			"sections_instructor": "hanks, travis",
+			"sections_avg": 82.47
+		},
+		{
+			"sections_instructor": "hanks, travis",
+			"sections_avg": 78.6
+		},
+		{
+			"sections_instructor": "hanks, travis",
+			"sections_avg": 83.77
+		},
+		{
+			"sections_instructor": "harker, chris",
+			"sections_avg": 72.41
+		},
+		{
+			"sections_instructor": "harland, nicholas",
+			"sections_avg": 68.53
+		},
+		{
+			"sections_instructor": "harland, nicholas",
+			"sections_avg": 70.33
+		},
+		{
+			"sections_instructor": "harland, nicholas",
+			"sections_avg": 70.76
+		},
+		{
+			"sections_instructor": "harrison, nicholas",
+			"sections_avg": 73.02
+		},
+		{
+			"sections_instructor": "harrison, nicholas",
+			"sections_avg": 79.82
+		},
+		{
+			"sections_instructor": "hart, craig;mortensen, james",
+			"sections_avg": 90.78
+		},
+		{
+			"sections_instructor": "hart, craig;mortensen, james",
+			"sections_avg": 90.5
+		},
+		{
+			"sections_instructor": "hart, craig;mortensen, james",
+			"sections_avg": 90.15
+		},
+		{
+			"sections_instructor": "hart, craig;mortensen, james",
+			"sections_avg": 86.07
+		},
+		{
+			"sections_instructor": "harvey, nicholas",
+			"sections_avg": 92.75
+		},
+		{
+			"sections_instructor": "harvey, nicholas",
+			"sections_avg": 76.24
+		},
+		{
+			"sections_instructor": "harvey, nicholas",
+			"sections_avg": 77.48
+		},
+		{
+			"sections_instructor": "harvey, nicholas",
+			"sections_avg": 85.87
+		},
+		{
+			"sections_instructor": "hatzikiriakos, savvas",
+			"sections_avg": 88.25
+		},
+		{
+			"sections_instructor": "hatzikiriakos, savvas",
+			"sections_avg": 84
+		},
+		{
+			"sections_instructor": "hatzikiriakos, savvas",
+			"sections_avg": 89.33
+		},
+		{
+			"sections_instructor": "hatzikiriakos, savvas",
+			"sections_avg": 89
+		},
+		{
+			"sections_instructor": "hatzikiriakos, savvas",
+			"sections_avg": 94.75
+		},
+		{
+			"sections_instructor": "hatzikiriakos, savvas",
+			"sections_avg": 65.16
+		},
+		{
+			"sections_instructor": "hatzikiriakos, savvas",
+			"sections_avg": 67.29
+		},
+		{
+			"sections_instructor": "hatzikiriakos, savvas",
+			"sections_avg": 68.42
+		},
+		{
+			"sections_instructor": "hatzikiriakos, savvas",
+			"sections_avg": 67.5
+		},
+		{
+			"sections_instructor": "hatzikiriakos, savvas",
+			"sections_avg": 70.34
+		},
+		{
+			"sections_instructor": "hatzikiriakos, savvas",
+			"sections_avg": 69.95
+		},
+		{
+			"sections_instructor": "hatzikiriakos, savvas",
+			"sections_avg": 63.19
+		},
+		{
+			"sections_instructor": "hatzikiriakos, savvas",
+			"sections_avg": 65.55
+		},
+		{
+			"sections_instructor": "hatzikiriakos, savvas",
+			"sections_avg": 72.87
+		},
+		{
+			"sections_instructor": "hatzikiriakos, savvas",
+			"sections_avg": 64.47
+		},
+		{
+			"sections_instructor": "hatzikiriakos, savvas",
+			"sections_avg": 64.67
+		},
+		{
+			"sections_instructor": "hatzikiriakos, savvas",
+			"sections_avg": 70.32
+		},
+		{
+			"sections_instructor": "haynes, charles",
+			"sections_avg": 90.33
+		},
+		{
+			"sections_instructor": "haynes, charles",
+			"sections_avg": 87.54
+		},
+		{
+			"sections_instructor": "haynes, charles",
+			"sections_avg": 68.63
+		},
+		{
+			"sections_instructor": "haynes, charles",
+			"sections_avg": 72.04
+		},
+		{
+			"sections_instructor": "haynes, charles",
+			"sections_avg": 75.14
+		},
+		{
+			"sections_instructor": "haynes, charles",
+			"sections_avg": 73.7
+		},
+		{
+			"sections_instructor": "haynes, charles",
+			"sections_avg": 74.28
+		},
+		{
+			"sections_instructor": "haynes, charles",
+			"sections_avg": 77.41
+		},
+		{
+			"sections_instructor": "haynes, charles",
+			"sections_avg": 77.11
+		},
+		{
+			"sections_instructor": "haynes, charles",
+			"sections_avg": 75.76
+		},
+		{
+			"sections_instructor": "heatley, stephen;mcgregor, chris",
+			"sections_avg": 85.46
+		},
+		{
+			"sections_instructor": "heatley, stephen;mcgregor, chris",
+			"sections_avg": 84.54
+		},
+		{
+			"sections_instructor": "heatley, stephen;mcgregor, chris",
+			"sections_avg": 84.33
+		},
+		{
+			"sections_instructor": "heatley, stephen;mcgregor, chris",
+			"sections_avg": 83.88
+		},
+		{
+			"sections_instructor": "heatley, stephen;mcgregor, chris",
+			"sections_avg": 83.36
+		},
+		{
+			"sections_instructor": "hellmann, thomas",
+			"sections_avg": 83.8
+		},
+		{
+			"sections_instructor": "hellmann, thomas",
+			"sections_avg": 82.04
+		},
+		{
+			"sections_instructor": "hellmann, thomas",
+			"sections_avg": 80.05
+		},
+		{
+			"sections_instructor": "hellmann, thomas",
+			"sections_avg": 82.84
+		},
+		{
+			"sections_instructor": "hickey, kenneth;kennedy, lori;russell, james kelly;scoates, james stewart;smit, matthijs",
+			"sections_avg": 80.36
+		},
+		{
+			"sections_instructor": "hikade, thomas",
+			"sections_avg": 80.61
+		},
+		{
+			"sections_instructor": "hikade, thomas",
+			"sections_avg": 83.5
+		},
+		{
+			"sections_instructor": "hikade, thomas",
+			"sections_avg": 81.29
+		},
+		{
+			"sections_instructor": "hikade, thomas",
+			"sections_avg": 77.52
+		},
+		{
+			"sections_instructor": "hill, nicholas",
+			"sections_avg": 67.72
+		},
+		{
+			"sections_instructor": "horwitz, marc;jean, francois",
+			"sections_avg": 89.4
+		},
+		{
+			"sections_instructor": "horwitz, marc;jean, francois",
+			"sections_avg": 89.27
+		},
+		{
+			"sections_instructor": "horwitz, marc;jean, francois",
+			"sections_avg": 89.95
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 80.23
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 75.57
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 79.48
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 77.07
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 78.25
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 77.38
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 79.06
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 79.54
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 77.85
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 78.09
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 74.97
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 79.41
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 75.69
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 71.99
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 74.16
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 73.16
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 72.47
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 72.21
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 73.92
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 71.08
+		},
+		{
+			"sections_instructor": "hudson, nicholas james",
+			"sections_avg": 75.98
+		},
+		{
+			"sections_instructor": "huemoeller, james",
+			"sections_avg": 89.25
+		},
+		{
+			"sections_instructor": "huemoeller, james",
+			"sections_avg": 80
+		},
+		{
+			"sections_instructor": "humphries, nicholas",
+			"sections_avg": 79.41
+		},
+		{
+			"sections_instructor": "hunt, dallas",
+			"sections_avg": 75.25
+		},
+		{
+			"sections_instructor": "hunter, thomas",
+			"sections_avg": 90.29
+		},
+		{
+			"sections_instructor": "hunter, thomas",
+			"sections_avg": 92.5
+		},
+		{
+			"sections_instructor": "hunter, thomas",
+			"sections_avg": 87.3
+		},
+		{
+			"sections_instructor": "hunter, thomas",
+			"sections_avg": 89.29
+		},
+		{
+			"sections_instructor": "hunter, thomas",
+			"sections_avg": 90
+		},
+		{
+			"sections_instructor": "hunter, thomas",
+			"sections_avg": 86.43
+		},
+		{
+			"sections_instructor": "hunter, thomas",
+			"sections_avg": 80.9
+		},
+		{
+			"sections_instructor": "hunter, thomas",
+			"sections_avg": 85.4
+		},
+		{
+			"sections_instructor": "hunter, thomas",
+			"sections_avg": 86.05
+		},
+		{
+			"sections_instructor": "hunter, thomas",
+			"sections_avg": 86.24
+		},
+		{
+			"sections_instructor": "hunter, thomas",
+			"sections_avg": 82.32
+		},
+		{
+			"sections_instructor": "hunter, thomas",
+			"sections_avg": 85.33
+		},
+		{
+			"sections_instructor": "hunter, thomas",
+			"sections_avg": 83.53
+		},
+		{
+			"sections_instructor": "huruguen, mathieu;wetton, brian thomas",
+			"sections_avg": 65.02
+		},
+		{
+			"sections_instructor": "hutton, thomas",
+			"sections_avg": 90.5
+		},
+		{
+			"sections_instructor": "hutton, thomas",
+			"sections_avg": 88.42
+		},
+		{
+			"sections_instructor": "hutton, thomas",
+			"sections_avg": 88.71
+		},
+		{
+			"sections_instructor": "hutton, thomas",
+			"sections_avg": 90.57
+		},
+		{
+			"sections_instructor": "hutton, thomas",
+			"sections_avg": 87
+		},
+		{
+			"sections_instructor": "hutton, thomas",
+			"sections_avg": 87.88
+		},
+		{
+			"sections_instructor": "hutton, thomas",
+			"sections_avg": 87.75
+		},
+		{
+			"sections_instructor": "hutton, thomas",
+			"sections_avg": 81
+		},
+		{
+			"sections_instructor": "hutton, thomas",
+			"sections_avg": 82.1
+		},
+		{
+			"sections_instructor": "hutton, thomas",
+			"sections_avg": 84.56
+		},
+		{
+			"sections_instructor": "huxol, tobias",
+			"sections_avg": 64.03
+		},
+		{
+			"sections_instructor": "hyman, james",
+			"sections_avg": 69.28
+		},
+		{
+			"sections_instructor": "hyman, james",
+			"sections_avg": 69.3
+		},
+		{
+			"sections_instructor": "hyman, james",
+			"sections_avg": 69.07
+		},
+		{
+			"sections_instructor": "hyman, james",
+			"sections_avg": 68.25
+		},
+		{
+			"sections_instructor": "hyman, james",
+			"sections_avg": 67.08
+		},
+		{
+			"sections_instructor": "ives, joss",
+			"sections_avg": 85.82
+		},
+		{
+			"sections_instructor": "ives, joss",
+			"sections_avg": 85.75
+		},
+		{
+			"sections_instructor": "ives, joss",
+			"sections_avg": 83.14
+		},
+		{
+			"sections_instructor": "ives, joss",
+			"sections_avg": 84
+		},
+		{
+			"sections_instructor": "ives, joss",
+			"sections_avg": 81.89
+		},
+		{
+			"sections_instructor": "ives, joss",
+			"sections_avg": 79.71
+		},
+		{
+			"sections_instructor": "ives, joss",
+			"sections_avg": 72.29
+		},
+		{
+			"sections_instructor": "ives, joss",
+			"sections_avg": 82.52
+		},
+		{
+			"sections_instructor": "ives, joss",
+			"sections_avg": 79.85
+		},
+		{
+			"sections_instructor": "ives, joss",
+			"sections_avg": 83.17
+		},
+		{
+			"sections_instructor": "ives, joss",
+			"sections_avg": 79.76
+		},
+		{
+			"sections_instructor": "ives, joss",
+			"sections_avg": 78.07
+		},
+		{
+			"sections_instructor": "ives, joss",
+			"sections_avg": 70.94
+		},
+		{
+			"sections_instructor": "jean, francois",
+			"sections_avg": 81.81
+		},
+		{
+			"sections_instructor": "jean, francois",
+			"sections_avg": 85.53
+		},
+		{
+			"sections_instructor": "jean, francois",
+			"sections_avg": 85.76
+		},
+		{
+			"sections_instructor": "jean, francois",
+			"sections_avg": 83.76
+		},
+		{
+			"sections_instructor": "jean, francois",
+			"sections_avg": 87.77
+		},
+		{
+			"sections_instructor": "johnson, catherine;mohit, surdas",
+			"sections_avg": 84.2
+		},
+		{
+			"sections_instructor": "johnson, james",
+			"sections_avg": 88.63
+		},
+		{
+			"sections_instructor": "johnson, james",
+			"sections_avg": 87.25
+		},
+		{
+			"sections_instructor": "johnson, james",
+			"sections_avg": 86.5
+		},
+		{
+			"sections_instructor": "johnson, james",
+			"sections_avg": 88
+		},
+		{
+			"sections_instructor": "johnson, phyllis",
+			"sections_avg": 82.44
+		},
+		{
+			"sections_instructor": "johnson, phyllis",
+			"sections_avg": 78.17
+		},
+		{
+			"sections_instructor": "johnson, phyllis",
+			"sections_avg": 74.59
+		},
+		{
+			"sections_instructor": "johnson, phyllis",
+			"sections_avg": 74.08
+		},
+		{
+			"sections_instructor": "johnson, phyllis",
+			"sections_avg": 72.72
+		},
+		{
+			"sections_instructor": "johnson, phyllis",
+			"sections_avg": 74.86
+		},
+		{
+			"sections_instructor": "johnson, phyllis",
+			"sections_avg": 73.52
+		},
+		{
+			"sections_instructor": "johnson, phyllis",
+			"sections_avg": 70.32
+		},
+		{
+			"sections_instructor": "johnson, phyllis",
+			"sections_avg": 78.19
+		},
+		{
+			"sections_instructor": "johnson, phyllis",
+			"sections_avg": 71.36
+		},
+		{
+			"sections_instructor": "johnson, phyllis",
+			"sections_avg": 72.05
+		},
+		{
+			"sections_instructor": "johnson, phyllis",
+			"sections_avg": 71.85
+		},
+		{
+			"sections_instructor": "johnson, phyllis",
+			"sections_avg": 72.97
+		},
+		{
+			"sections_instructor": "johnson, phyllis",
+			"sections_avg": 71.84
+		},
+		{
+			"sections_instructor": "johnson, phyllis",
+			"sections_avg": 72.28
+		},
+		{
+			"sections_instructor": "johnson, phyllis",
+			"sections_avg": 75.16
+		},
+		{
+			"sections_instructor": "justice, douglas",
+			"sections_avg": 84.36
+		},
+		{
+			"sections_instructor": "justice, douglas",
+			"sections_avg": 85.47
+		},
+		{
+			"sections_instructor": "justice, douglas",
+			"sections_avg": 81.63
+		},
+		{
+			"sections_instructor": "justice, douglas",
+			"sections_avg": 79.58
+		},
+		{
+			"sections_instructor": "justice, douglas",
+			"sections_avg": 86.17
+		},
+		{
+			"sections_instructor": "justice, douglas",
+			"sections_avg": 83.95
+		},
+		{
+			"sections_instructor": "justice, douglas",
+			"sections_avg": 78.32
+		},
+		{
+			"sections_instructor": "justice, douglas",
+			"sections_avg": 79
+		},
+		{
+			"sections_instructor": "justice, douglas",
+			"sections_avg": 83.44
+		},
+		{
+			"sections_instructor": "kelleher, james",
+			"sections_avg": 65
+		},
+		{
+			"sections_instructor": "kemple, thomas",
+			"sections_avg": 87.75
+		},
+		{
+			"sections_instructor": "king, sharman;littleford, james",
+			"sections_avg": 83.7
+		},
+		{
+			"sections_instructor": "kingstone, alan forbes",
+			"sections_avg": 70.39
+		},
+		{
+			"sections_instructor": "kingstone, alan forbes",
+			"sections_avg": 72.24
+		},
+		{
+			"sections_instructor": "kingstone, alan forbes",
+			"sections_avg": 69.19
+		},
+		{
+			"sections_instructor": "kion, tracy;sibley, jennifer;thompson, charles",
+			"sections_avg": 75.43
+		},
+		{
+			"sections_instructor": "kion, tracy;thompson, charles",
+			"sections_avg": 77.15
+		},
+		{
+			"sections_instructor": "kishchenko, svetlana;lovato, chris",
+			"sections_avg": 87.11
+		},
+		{
+			"sections_instructor": "kishchenko, svetlana;lovato, chris",
+			"sections_avg": 88.87
+		},
+		{
+			"sections_instructor": "kishchenko, svetlana;lovato, chris",
+			"sections_avg": 88.8
+		},
+		{
+			"sections_instructor": "kishchenko, svetlana;lovato, chris",
+			"sections_avg": 85.65
+		},
+		{
+			"sections_instructor": "knight, thomas",
+			"sections_avg": 75.64
+		},
+		{
+			"sections_instructor": "knight, thomas",
+			"sections_avg": 76.27
+		},
+		{
+			"sections_instructor": "knight, thomas",
+			"sections_avg": 75.84
+		},
+		{
+			"sections_instructor": "knight, thomas",
+			"sections_avg": 77.78
+		},
+		{
+			"sections_instructor": "knight, thomas",
+			"sections_avg": 80.7
+		},
+		{
+			"sections_instructor": "knight, thomas",
+			"sections_avg": 82.43
+		},
+		{
+			"sections_instructor": "knight, thomas",
+			"sections_avg": 78.47
+		},
+		{
+			"sections_instructor": "knight, thomas",
+			"sections_avg": 78.89
+		},
+		{
+			"sections_instructor": "knight, thomas",
+			"sections_avg": 78.08
+		},
+		{
+			"sections_instructor": "knight, thomas",
+			"sections_avg": 80.1
+		},
+		{
+			"sections_instructor": "knight, thomas",
+			"sections_avg": 80.31
+		},
+		{
+			"sections_instructor": "knight, thomas",
+			"sections_avg": 80.11
+		},
+		{
+			"sections_instructor": "koppensteiner, clemens",
+			"sections_avg": 88.75
+		},
+		{
+			"sections_instructor": "koppensteiner, clemens",
+			"sections_avg": 73.64
+		},
+		{
+			"sections_instructor": "kotthoff, lars",
+			"sections_avg": 72.53
+		},
+		{
+			"sections_instructor": "kraal, anders",
+			"sections_avg": 76.01
+		},
+		{
+			"sections_instructor": "krasic, charles",
+			"sections_avg": 90.11
+		},
+		{
+			"sections_instructor": "krasic, charles",
+			"sections_avg": 76.38
+		},
+		{
+			"sections_instructor": "krasic, charles",
+			"sections_avg": 72.79
+		},
+		{
+			"sections_instructor": "kronstad, james",
+			"sections_avg": 78.36
+		},
+		{
+			"sections_instructor": "kronstad, james",
+			"sections_avg": 77.3
+		},
+		{
+			"sections_instructor": "kronstad, james",
+			"sections_avg": 79.18
+		},
+		{
+			"sections_instructor": "kronstad, james",
+			"sections_avg": 82.44
+		},
+		{
+			"sections_instructor": "kronstad, james",
+			"sections_avg": 81.75
+		},
+		{
+			"sections_instructor": "kronstad, james",
+			"sections_avg": 73.33
+		},
+		{
+			"sections_instructor": "kronstad, james",
+			"sections_avg": 81
+		},
+		{
+			"sections_instructor": "kuehn, lars",
+			"sections_avg": 73.88
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 77.42
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 76.09
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 75.77
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 75.58
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 78.43
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 80.65
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 77.18
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 79.44
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 77.86
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 76.28
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 75.83
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 76.98
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 77.05
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 77.55
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 77.37
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 77.61
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 73.61
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 73.09
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 77.41
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 75.34
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 77.26
+		},
+		{
+			"sections_instructor": "lacombe, agnes",
+			"sections_avg": 80.4
+		},
+		{
+			"sections_instructor": "lagace, pierre-yves",
+			"sections_avg": 79.16
+		},
+		{
+			"sections_instructor": "lages wardil, lucas",
+			"sections_avg": 66.8
+		},
+		{
+			"sections_instructor": "lages wardil, lucas",
+			"sections_avg": 67.76
+		},
+		{
+			"sections_instructor": "lakshmanan, laks",
+			"sections_avg": 68.76
+		},
+		{
+			"sections_instructor": "lakshmanan, laks",
+			"sections_avg": 75.68
+		},
+		{
+			"sections_instructor": "lakshmanan, laks",
+			"sections_avg": 74.08
+		},
+		{
+			"sections_instructor": "lakshmanan, laks",
+			"sections_avg": 77.01
+		},
+		{
+			"sections_instructor": "lakshmanan, laks",
+			"sections_avg": 79.56
+		},
+		{
+			"sections_instructor": "lakshmanan, laks",
+			"sections_avg": 73.28
+		},
+		{
+			"sections_instructor": "lakshmanan, laks",
+			"sections_avg": 82.43
+		},
+		{
+			"sections_instructor": "lamm, tobias",
+			"sections_avg": 60.66
+		},
+		{
+			"sections_instructor": "lamprinakis, lampros",
+			"sections_avg": 78.13
+		},
+		{
+			"sections_instructor": "larson, bruce;mitchell, stephen jarvis",
+			"sections_avg": 76.43
+		},
+		{
+			"sections_instructor": "larson, bruce;mitchell, stephen jarvis",
+			"sections_avg": 75.47
+		},
+		{
+			"sections_instructor": "larson, bruce;mitchell, stephen jarvis",
+			"sections_avg": 75.85
+		},
+		{
+			"sections_instructor": "larson, bruce;mitchell, stephen jarvis",
+			"sections_avg": 76.81
+		},
+		{
+			"sections_instructor": "larson, bruce;mitchell, stephen jarvis",
+			"sections_avg": 78.79
+		},
+		{
+			"sections_instructor": "larson, bruce;mitchell, stephen jarvis",
+			"sections_avg": 78.82
+		},
+		{
+			"sections_instructor": "larson, bruce;mitchell, stephen jarvis",
+			"sections_avg": 77.43
+		},
+		{
+			"sections_instructor": "lemieux, thomas",
+			"sections_avg": 90
+		},
+		{
+			"sections_instructor": "lemieux, thomas",
+			"sections_avg": 90
+		},
+		{
+			"sections_instructor": "lemieux, thomas",
+			"sections_avg": 90
+		},
+		{
+			"sections_instructor": "lemieux, thomas",
+			"sections_avg": 91
+		},
+		{
+			"sections_instructor": "lennox, jeffers",
+			"sections_avg": 72.33
+		},
+		{
+			"sections_instructor": "lennox, jeffers",
+			"sections_avg": 72.76
+		},
+		{
+			"sections_instructor": "leung, cyril s",
+			"sections_avg": 79.25
+		},
+		{
+			"sections_instructor": "leung, cyril s",
+			"sections_avg": 77.68
+		},
+		{
+			"sections_instructor": "leung, cyril s",
+			"sections_avg": 78
+		},
+		{
+			"sections_instructor": "leung, cyril s",
+			"sections_avg": 79.67
+		},
+		{
+			"sections_instructor": "leung, cyril s",
+			"sections_avg": 82.2
+		},
+		{
+			"sections_instructor": "linares, luis",
+			"sections_avg": 66.04
+		},
+		{
+			"sections_instructor": "linares, luis",
+			"sections_avg": 74.27
+		},
+		{
+			"sections_instructor": "linares, luis",
+			"sections_avg": 65.67
+		},
+		{
+			"sections_instructor": "linares, luis",
+			"sections_avg": 72.6
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 75.73
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 73.78
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 80.11
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 76.27
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 76.67
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 75.5
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 74.5
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 78.43
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 71.75
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 79.78
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 76.44
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 80.25
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 76.71
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 74.5
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 76.24
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 76.31
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 74.98
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 76.24
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 75.48
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 81.29
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 74.57
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 76.83
+		},
+		{
+			"sections_instructor": "lindsey, charles",
+			"sections_avg": 74.41
+		},
+		{
+			"sections_instructor": "littleford, james",
+			"sections_avg": 82.26
+		},
+		{
+			"sections_instructor": "littleford, james",
+			"sections_avg": 87
+		},
+		{
+			"sections_instructor": "littleford, james",
+			"sections_avg": 83.92
+		},
+		{
+			"sections_instructor": "littleford, james",
+			"sections_avg": 83.52
+		},
+		{
+			"sections_instructor": "liu, keqin;rath, balazs",
+			"sections_avg": 63.51
+		},
+		{
+			"sections_instructor": "lokman, kees",
+			"sections_avg": 81.53
+		},
+		{
+			"sections_instructor": "lokman, kees",
+			"sections_avg": 82.58
+		},
+		{
+			"sections_instructor": "lovato, chris",
+			"sections_avg": 86.36
+		},
+		{
+			"sections_instructor": "lovato, chris",
+			"sections_avg": 92.2
+		},
+		{
+			"sections_instructor": "lovato, chris",
+			"sections_avg": 86.6
+		},
+		{
+			"sections_instructor": "lovato, chris",
+			"sections_avg": 84.5
+		},
+		{
+			"sections_instructor": "lovato, chris",
+			"sections_avg": 92.39
+		},
+		{
+			"sections_instructor": "lovato, chris",
+			"sections_avg": 89.29
+		},
+		{
+			"sections_instructor": "lovato, chris",
+			"sections_avg": 91.4
+		},
+		{
+			"sections_instructor": "lovato, chris",
+			"sections_avg": 89.08
+		},
+		{
+			"sections_instructor": "lovato, chris",
+			"sections_avg": 91.68
+		},
+		{
+			"sections_instructor": "lovato, chris",
+			"sections_avg": 86.59
+		},
+		{
+			"sections_instructor": "lynch, nicholas",
+			"sections_avg": 69.94
+		},
+		{
+			"sections_instructor": "lynch, nicholas",
+			"sections_avg": 71.38
+		},
+		{
+			"sections_instructor": "lynch, nicholas",
+			"sections_avg": 70.68
+		},
+		{
+			"sections_instructor": "lynch, nicholas",
+			"sections_avg": 75.4
+		},
+		{
+			"sections_instructor": "lynch, nicholas",
+			"sections_avg": 73.72
+		},
+		{
+			"sections_instructor": "lynch, nicholas",
+			"sections_avg": 74.54
+		},
+		{
+			"sections_instructor": "lynch, nicholas",
+			"sections_avg": 73.14
+		},
+		{
+			"sections_instructor": "lynch, nicholas",
+			"sections_avg": 70.91
+		},
+		{
+			"sections_instructor": "lynch, nicholas",
+			"sections_avg": 72.36
+		},
+		{
+			"sections_instructor": "lynch, nicholas",
+			"sections_avg": 73.5
+		},
+		{
+			"sections_instructor": "lynch, nicholas",
+			"sections_avg": 74.48
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 60.52
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 81.23
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 61.81
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 71.66
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 62.18
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 60.04
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 61.55
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 79.7
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 77.1
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 77.92
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 79.36
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 75.56
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 73.84
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 67.75
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 74.49
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 76.8
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 74.11
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 71.79
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 76
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 78.43
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 72
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 78.91
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 64
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 76.36
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 74.86
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 78.25
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 75.53
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 75.98
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 75.9
+		},
+		{
+			"sections_instructor": "lyons, charles",
+			"sections_avg": 80.51
+		},
+		{
+			"sections_instructor": "macbeth, tannis",
+			"sections_avg": 71.24
+		},
+		{
+			"sections_instructor": "macbeth, tannis",
+			"sections_avg": 70.34
+		},
+		{
+			"sections_instructor": "maciejewski, wes",
+			"sections_avg": 61.88
+		},
+		{
+			"sections_instructor": "maciejewski, wes",
+			"sections_avg": 73.27
+		},
+		{
+			"sections_instructor": "maciejewski, wes",
+			"sections_avg": 67.63
+		},
+		{
+			"sections_instructor": "maertens, thomas",
+			"sections_avg": 72.72
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 89.33
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 93.5
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 76.63
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 91.38
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 69.59
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 70.81
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 73.92
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 69.71
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 67.4
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 75.95
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 69.65
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 82.13
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 66.53
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 73.56
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 62.38
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 60.86
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 68.85
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 71.08
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 69.49
+		},
+		{
+			"sections_instructor": "magyar, akos",
+			"sections_avg": 75.37
+		},
+		{
+			"sections_instructor": "manchon, enrique;rodriguez, juan carlos",
+			"sections_avg": 68.64
+		},
+		{
+			"sections_instructor": "manchon, enrique;rodriguez, juan carlos",
+			"sections_avg": 69.86
+		},
+		{
+			"sections_instructor": "manchon, enrique;rodriguez, juan carlos",
+			"sections_avg": 62.68
+		},
+		{
+			"sections_instructor": "manchon, enrique;rodriguez, juan carlos",
+			"sections_avg": 68
+		},
+		{
+			"sections_instructor": "marchetti, domingos",
+			"sections_avg": 68.58
+		},
+		{
+			"sections_instructor": "martineau, charles",
+			"sections_avg": 82.34
+		},
+		{
+			"sections_instructor": "marzban, lucy;mccormack, james",
+			"sections_avg": 84.62
+		},
+		{
+			"sections_instructor": "mason, travis",
+			"sections_avg": 71.71
+		},
+		{
+			"sections_instructor": "mason, travis",
+			"sections_avg": 69.79
+		},
+		{
+			"sections_instructor": "mason, travis",
+			"sections_avg": 65
+		},
+		{
+			"sections_instructor": "mattison, thomas",
+			"sections_avg": 86.85
+		},
+		{
+			"sections_instructor": "mattison, thomas",
+			"sections_avg": 88.5
+		},
+		{
+			"sections_instructor": "mattison, thomas",
+			"sections_avg": 76.03
+		},
+		{
+			"sections_instructor": "mattison, thomas",
+			"sections_avg": 79.5
+		},
+		{
+			"sections_instructor": "mattison, thomas",
+			"sections_avg": 81.7
+		},
+		{
+			"sections_instructor": "mattison, thomas",
+			"sections_avg": 76.38
+		},
+		{
+			"sections_instructor": "mattison, thomas",
+			"sections_avg": 80.94
+		},
+		{
+			"sections_instructor": "mattison, thomas",
+			"sections_avg": 75.96
+		},
+		{
+			"sections_instructor": "mattison, thomas",
+			"sections_avg": 80.61
+		},
+		{
+			"sections_instructor": "mattison, thomas",
+			"sections_avg": 75.89
+		},
+		{
+			"sections_instructor": "mattison, thomas",
+			"sections_avg": 75.92
+		},
+		{
+			"sections_instructor": "mccormack, james",
+			"sections_avg": 84.78
+		},
+		{
+			"sections_instructor": "mccormack, james",
+			"sections_avg": 72.59
+		},
+		{
+			"sections_instructor": "mccormack, james",
+			"sections_avg": 72.17
+		},
+		{
+			"sections_instructor": "mccormack, james",
+			"sections_avg": 79.26
+		},
+		{
+			"sections_instructor": "mccormack, james",
+			"sections_avg": 72.94
+		},
+		{
+			"sections_instructor": "mccormack, james",
+			"sections_avg": 72.01
+		},
+		{
+			"sections_instructor": "mccormick, s thomas",
+			"sections_avg": 74.05
+		},
+		{
+			"sections_instructor": "mccormick, s thomas",
+			"sections_avg": 76.61
+		},
+		{
+			"sections_instructor": "mccormick, s thomas",
+			"sections_avg": 76.37
+		},
+		{
+			"sections_instructor": "mccormick, s thomas",
+			"sections_avg": 78.02
+		},
+		{
+			"sections_instructor": "mccormick, s thomas",
+			"sections_avg": 79.6
+		},
+		{
+			"sections_instructor": "mccormick, s thomas",
+			"sections_avg": 78.84
+		},
+		{
+			"sections_instructor": "mccormick, s thomas",
+			"sections_avg": 75.07
+		},
+		{
+			"sections_instructor": "mccormick, s thomas",
+			"sections_avg": 76.03
+		},
+		{
+			"sections_instructor": "mccormick, s thomas",
+			"sections_avg": 80.04
+		},
+		{
+			"sections_instructor": "mccormick, s thomas",
+			"sections_avg": 77.24
+		},
+		{
+			"sections_instructor": "mccormick, s thomas",
+			"sections_avg": 80.47
+		},
+		{
+			"sections_instructor": "mcdonald, ian ross",
+			"sections_avg": 80.54
+		},
+		{
+			"sections_instructor": "mcdonald, ian ross",
+			"sections_avg": 79.4
+		},
+		{
+			"sections_instructor": "mcdonald, ian ross",
+			"sections_avg": 81.03
+		},
+		{
+			"sections_instructor": "mcdonald, ian ross",
+			"sections_avg": 78.11
+		},
+		{
+			"sections_instructor": "mcdonald, ian ross",
+			"sections_avg": 79.15
+		},
+		{
+			"sections_instructor": "mcdonald, ian ross",
+			"sections_avg": 76.3
+		},
+		{
+			"sections_instructor": "mcdonald, ian ross",
+			"sections_avg": 80.46
+		},
+		{
+			"sections_instructor": "mcdonald, ian ross",
+			"sections_avg": 78.11
+		},
+		{
+			"sections_instructor": "mcgregor, chris",
+			"sections_avg": 87.4
+		},
+		{
+			"sections_instructor": "mcgregor, chris",
+			"sections_avg": 88
+		},
+		{
+			"sections_instructor": "mckenna, janis",
+			"sections_avg": 80.84
+		},
+		{
+			"sections_instructor": "mckenna, janis",
+			"sections_avg": 83.46
+		},
+		{
+			"sections_instructor": "mckenna, janis",
+			"sections_avg": 83.17
+		},
+		{
+			"sections_instructor": "mckenna, janis",
+			"sections_avg": 83.13
+		},
+		{
+			"sections_instructor": "mckenna, janis",
+			"sections_avg": 82.17
+		},
+		{
+			"sections_instructor": "mckenna, janis",
+			"sections_avg": 81.06
+		},
+		{
+			"sections_instructor": "mckenna, janis",
+			"sections_avg": 82.2
+		},
+		{
+			"sections_instructor": "mckenna, janis",
+			"sections_avg": 83.29
+		},
+		{
+			"sections_instructor": "mckenna, janis",
+			"sections_avg": 83.3
+		},
+		{
+			"sections_instructor": "mckenna, janis",
+			"sections_avg": 77.08
+		},
+		{
+			"sections_instructor": "mckenna, janis",
+			"sections_avg": 82.39
+		},
+		{
+			"sections_instructor": "mckenna, janis",
+			"sections_avg": 79.81
+		},
+		{
+			"sections_instructor": "mckenna, janis",
+			"sections_avg": 78.88
+		},
+		{
+			"sections_instructor": "mckenna, janis",
+			"sections_avg": 78.09
+		},
+		{
+			"sections_instructor": "mckenna, janis",
+			"sections_avg": 78.12
+		},
+		{
+			"sections_instructor": "mckenna, janis",
+			"sections_avg": 77.77
+		},
+		{
+			"sections_instructor": "mckenna, janis",
+			"sections_avg": 65.67
+		},
+		{
+			"sections_instructor": "mcpherson, gladys",
+			"sections_avg": 82.11
+		},
+		{
+			"sections_instructor": "mcpherson, gladys",
+			"sections_avg": 81.19
+		},
+		{
+			"sections_instructor": "mcpherson, gladys",
+			"sections_avg": 83.57
+		},
+		{
+			"sections_instructor": "mcpherson, gladys",
+			"sections_avg": 82.14
+		},
+		{
+			"sections_instructor": "mcpherson, gladys",
+			"sections_avg": 81.44
+		},
+		{
+			"sections_instructor": "mcpherson, gladys",
+			"sections_avg": 84.86
+		},
+		{
+			"sections_instructor": "mcpherson, gladys",
+			"sections_avg": 87.84
+		},
+		{
+			"sections_instructor": "mcpherson, gladys",
+			"sections_avg": 86
+		},
+		{
+			"sections_instructor": "mcpherson, gladys",
+			"sections_avg": 84
+		},
+		{
+			"sections_instructor": "mcpherson, gladys",
+			"sections_avg": 84.5
+		},
+		{
+			"sections_instructor": "menzies, charles",
+			"sections_avg": 86.5
+		},
+		{
+			"sections_instructor": "menzies, charles",
+			"sections_avg": 90.92
+		},
+		{
+			"sections_instructor": "menzies, charles",
+			"sections_avg": 87.9
+		},
+		{
+			"sections_instructor": "menzies, charles",
+			"sections_avg": 86.17
+		},
+		{
+			"sections_instructor": "menzies, charles",
+			"sections_avg": 73.55
+		},
+		{
+			"sections_instructor": "menzies, charles",
+			"sections_avg": 76
+		},
+		{
+			"sections_instructor": "menzies, charles",
+			"sections_avg": 84.67
+		},
+		{
+			"sections_instructor": "menzies, charles",
+			"sections_avg": 82.07
+		},
+		{
+			"sections_instructor": "migone, andreas",
+			"sections_avg": 88.45
+		},
+		{
+			"sections_instructor": "migone, andreas",
+			"sections_avg": 83.17
+		},
+		{
+			"sections_instructor": "militzer, matthias",
+			"sections_avg": 81
+		},
+		{
+			"sections_instructor": "militzer, matthias",
+			"sections_avg": 65.74
+		},
+		{
+			"sections_instructor": "militzer, matthias",
+			"sections_avg": 71.31
+		},
+		{
+			"sections_instructor": "militzer, matthias",
+			"sections_avg": 72.69
+		},
+		{
+			"sections_instructor": "militzer, matthias",
+			"sections_avg": 74.67
+		},
+		{
+			"sections_instructor": "militzer, matthias",
+			"sections_avg": 68.56
+		},
+		{
+			"sections_instructor": "militzer, matthias",
+			"sections_avg": 77.33
+		},
+		{
+			"sections_instructor": "militzer, matthias",
+			"sections_avg": 65.86
+		},
+		{
+			"sections_instructor": "militzer, matthias",
+			"sections_avg": 63.66
+		},
+		{
+			"sections_instructor": "militzer, matthias",
+			"sections_avg": 64.32
+		},
+		{
+			"sections_instructor": "militzer, matthias",
+			"sections_avg": 60.59
+		},
+		{
+			"sections_instructor": "militzer, matthias",
+			"sections_avg": 59.47
+		},
+		{
+			"sections_instructor": "militzer, matthias",
+			"sections_avg": 66.07
+		},
+		{
+			"sections_instructor": "militzer, matthias",
+			"sections_avg": 64.91
+		},
+		{
+			"sections_instructor": "militzer, matthias",
+			"sections_avg": 59.98
+		},
+		{
+			"sections_instructor": "mitchell, stephen jarvis",
+			"sections_avg": 87.5
+		},
+		{
+			"sections_instructor": "mitchell, stephen jarvis",
+			"sections_avg": 87.74
+		},
+		{
+			"sections_instructor": "mitchell, stephen jarvis",
+			"sections_avg": 83.32
+		},
+		{
+			"sections_instructor": "mitchell, stephen jarvis",
+			"sections_avg": 91.17
+		},
+		{
+			"sections_instructor": "mitchell, stephen jarvis",
+			"sections_avg": 90.6
+		},
+		{
+			"sections_instructor": "mitchell, stephen jarvis",
+			"sections_avg": 81
+		},
+		{
+			"sections_instructor": "mitchell, stephen jarvis",
+			"sections_avg": 87.95
+		},
+		{
+			"sections_instructor": "mitchell, stephen jarvis",
+			"sections_avg": 87.7
+		},
+		{
+			"sections_instructor": "mock, thomas",
+			"sections_avg": 82
+		},
+		{
+			"sections_instructor": "mohit, surdas",
+			"sections_avg": 68.45
+		},
+		{
+			"sections_instructor": "mohit, surdas",
+			"sections_avg": 74.83
+		},
+		{
+			"sections_instructor": "mollenhauer, douglas",
+			"sections_avg": 77.2
+		},
+		{
+			"sections_instructor": "mollenhauer, douglas",
+			"sections_avg": 76.23
+		},
+		{
+			"sections_instructor": "mollenhauer, douglas",
+			"sections_avg": 77.44
+		},
+		{
+			"sections_instructor": "mollenhauer, douglas",
+			"sections_avg": 77.79
+		},
+		{
+			"sections_instructor": "mollenhauer, douglas",
+			"sections_avg": 75.85
+		},
+		{
+			"sections_instructor": "mollenhauer, douglas",
+			"sections_avg": 75.36
+		},
+		{
+			"sections_instructor": "momeni, abbas",
+			"sections_avg": 69.88
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 81.7
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 86.35
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 82
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 85.95
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 79.85
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 83.29
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 84.3
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 76.98
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 84
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 81.02
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 73.43
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 83.89
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 78.14
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 84.82
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 89
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 81.33
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 83
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 83.33
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 80.46
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 87.48
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 89.27
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 86.89
+		},
+		{
+			"sections_instructor": "monrad, jens",
+			"sections_avg": 85.36
+		},
+		{
+			"sections_instructor": "moos, markus",
+			"sections_avg": 74.57
+		},
+		{
+			"sections_instructor": "moos, markus",
+			"sections_avg": 76.05
+		},
+		{
+			"sections_instructor": "morgan, tannis",
+			"sections_avg": 97.5
+		},
+		{
+			"sections_instructor": "mortensen, james",
+			"sections_avg": 92.5
+		},
+		{
+			"sections_instructor": "mortensen, james",
+			"sections_avg": 85.1
+		},
+		{
+			"sections_instructor": "mortensen, james",
+			"sections_avg": 74.69
+		},
+		{
+			"sections_instructor": "mortensen, james",
+			"sections_avg": 76.93
+		},
+		{
+			"sections_instructor": "mortensen, james",
+			"sections_avg": 81.9
+		},
+		{
+			"sections_instructor": "mortensen, james",
+			"sections_avg": 80.82
+		},
+		{
+			"sections_instructor": "mortensen, james",
+			"sections_avg": 83.29
+		},
+		{
+			"sections_instructor": "mortensen, james",
+			"sections_avg": 81.27
+		},
+		{
+			"sections_instructor": "mortensen, james",
+			"sections_avg": 80.81
+		},
+		{
+			"sections_instructor": "motl, thomas",
+			"sections_avg": 92.83
+		},
+		{
+			"sections_instructor": "motl, thomas",
+			"sections_avg": 92.83
+		},
+		{
+			"sections_instructor": "motl, thomas",
+			"sections_avg": 90.19
+		},
+		{
+			"sections_instructor": "motl, thomas",
+			"sections_avg": 91.5
+		},
+		{
+			"sections_instructor": "nasiopoulos, panos",
+			"sections_avg": 79.94
+		},
+		{
+			"sections_instructor": "nasiopoulos, panos",
+			"sections_avg": 84.13
+		},
+		{
+			"sections_instructor": "nasiopoulos, panos",
+			"sections_avg": 91
+		},
+		{
+			"sections_instructor": "nasiopoulos, panos",
+			"sections_avg": 83.08
+		},
+		{
+			"sections_instructor": "nasiopoulos, panos",
+			"sections_avg": 84.57
+		},
+		{
+			"sections_instructor": "nasiopoulos, panos",
+			"sections_avg": 87.88
+		},
+		{
+			"sections_instructor": "nelson, john douglas",
+			"sections_avg": 79.68
+		},
+		{
+			"sections_instructor": "nelson, john douglas",
+			"sections_avg": 79.75
+		},
+		{
+			"sections_instructor": "nelson, john douglas",
+			"sections_avg": 79.7
+		},
+		{
+			"sections_instructor": "nelson, john douglas",
+			"sections_avg": 76.36
+		},
+		{
+			"sections_instructor": "nelson, john douglas",
+			"sections_avg": 80.95
+		},
+		{
+			"sections_instructor": "nelson, john douglas",
+			"sections_avg": 77.81
+		},
+		{
+			"sections_instructor": "nelson, john douglas",
+			"sections_avg": 80.6
+		},
+		{
+			"sections_instructor": "nelson, john douglas",
+			"sections_avg": 83.12
+		},
+		{
+			"sections_instructor": "nelson, john douglas",
+			"sections_avg": 84.91
+		},
+		{
+			"sections_instructor": "nelson, john douglas",
+			"sections_avg": 80.04
+		},
+		{
+			"sections_instructor": "oldenburg, douglas",
+			"sections_avg": 73.73
+		},
+		{
+			"sections_instructor": "oldenburg, douglas",
+			"sections_avg": 80.44
+		},
+		{
+			"sections_instructor": "oldenburg, douglas",
+			"sections_avg": 77.02
+		},
+		{
+			"sections_instructor": "oldenburg, douglas",
+			"sections_avg": 76.38
+		},
+		{
+			"sections_instructor": "oldenburg, douglas",
+			"sections_avg": 75.28
+		},
+		{
+			"sections_instructor": "oldenburg, douglas",
+			"sections_avg": 75.54
+		},
+		{
+			"sections_instructor": "oldenburg, douglas",
+			"sections_avg": 77.39
+		},
+		{
+			"sections_instructor": "ollivier-gooch, carl;ostafichuk, peter;rogak, steven nicholas",
+			"sections_avg": 68.56
+		},
+		{
+			"sections_instructor": "ollivier-gooch, carl;rogak, steven nicholas",
+			"sections_avg": 74.89
+		},
+		{
+			"sections_instructor": "oxland, thomas",
+			"sections_avg": 74.33
+		},
+		{
+			"sections_instructor": "oxland, thomas",
+			"sections_avg": 85
+		},
+		{
+			"sections_instructor": "oxland, thomas",
+			"sections_avg": 81
+		},
+		{
+			"sections_instructor": "oxland, thomas",
+			"sections_avg": 80.71
+		},
+		{
+			"sections_instructor": "oxland, thomas",
+			"sections_avg": 77.6
+		},
+		{
+			"sections_instructor": "oxland, thomas",
+			"sections_avg": 79.29
+		},
+		{
+			"sections_instructor": "oxland, thomas",
+			"sections_avg": 77.13
+		},
+		{
+			"sections_instructor": "oxland, thomas",
+			"sections_avg": 75.73
+		},
+		{
+			"sections_instructor": "paczkowski, nicholas",
+			"sections_avg": 78.46
+		},
+		{
+			"sections_instructor": "paczkowski, nicholas",
+			"sections_avg": 79.51
+		},
+		{
+			"sections_instructor": "paczkowski, nicholas",
+			"sections_avg": 75.4
+		},
+		{
+			"sections_instructor": "paczkowski, nicholas",
+			"sections_avg": 76.38
+		},
+		{
+			"sections_instructor": "paczkowski, nicholas",
+			"sections_avg": 79.03
+		},
+		{
+			"sections_instructor": "paczkowski, nicholas",
+			"sections_avg": 73.08
+		},
+		{
+			"sections_instructor": "paczkowski, nicholas",
+			"sections_avg": 82.8
+		},
+		{
+			"sections_instructor": "palmer, james",
+			"sections_avg": 74.88
+		},
+		{
+			"sections_instructor": "palmer, james",
+			"sections_avg": 76.52
+		},
+		{
+			"sections_instructor": "park, james",
+			"sections_avg": 76.37
+		},
+		{
+			"sections_instructor": "park, james",
+			"sections_avg": 77.45
+		},
+		{
+			"sections_instructor": "park, james",
+			"sections_avg": 82.17
+		},
+		{
+			"sections_instructor": "park, james",
+			"sections_avg": 83.4
+		},
+		{
+			"sections_instructor": "park, james",
+			"sections_avg": 83.11
+		},
+		{
+			"sections_instructor": "peters, kurtis",
+			"sections_avg": 72.71
+		},
+		{
+			"sections_instructor": "peters, kurtis",
+			"sections_avg": 79.5
+		},
+		{
+			"sections_instructor": "peters, kurtis",
+			"sections_avg": 78
+		},
+		{
+			"sections_instructor": "peters, kurtis",
+			"sections_avg": 65.58
+		},
+		{
+			"sections_instructor": "peters, kurtis",
+			"sections_avg": 81.67
+		},
+		{
+			"sections_instructor": "pina, freddy;tannert, thomas",
+			"sections_avg": 74.78
+		},
+		{
+			"sections_instructor": "pina, freddy;tannert, thomas",
+			"sections_avg": 75.39
+		},
+		{
+			"sections_instructor": "piret, james",
+			"sections_avg": 84.2
+		},
+		{
+			"sections_instructor": "piret, james",
+			"sections_avg": 82.38
+		},
+		{
+			"sections_instructor": "piret, james",
+			"sections_avg": 84
+		},
+		{
+			"sections_instructor": "piret, james",
+			"sections_avg": 78
+		},
+		{
+			"sections_instructor": "piret, james",
+			"sections_avg": 84.25
+		},
+		{
+			"sections_instructor": "piret, james",
+			"sections_avg": 74.03
+		},
+		{
+			"sections_instructor": "piret, james",
+			"sections_avg": 70.56
+		},
+		{
+			"sections_instructor": "piret, james",
+			"sections_avg": 73.67
+		},
+		{
+			"sections_instructor": "piret, james",
+			"sections_avg": 74.53
+		},
+		{
+			"sections_instructor": "piret, james",
+			"sections_avg": 77.46
+		},
+		{
+			"sections_instructor": "piret, james",
+			"sections_avg": 72.14
+		},
+		{
+			"sections_instructor": "piret, james",
+			"sections_avg": 74.94
+		},
+		{
+			"sections_instructor": "piret, james",
+			"sections_avg": 73.47
+		},
+		{
+			"sections_instructor": "pudek, morris",
+			"sections_avg": 82.14
+		},
+		{
+			"sections_instructor": "pulleyblank, douglas",
+			"sections_avg": 85.22
+		},
+		{
+			"sections_instructor": "pulleyblank, douglas",
+			"sections_avg": 84.5
+		},
+		{
+			"sections_instructor": "pulleyblank, douglas",
+			"sections_avg": 84.43
+		},
+		{
+			"sections_instructor": "pulleyblank, douglas",
+			"sections_avg": 73.95
+		},
+		{
+			"sections_instructor": "pulleyblank, douglas",
+			"sections_avg": 73.15
+		},
+		{
+			"sections_instructor": "pulleyblank, douglas",
+			"sections_avg": 77.08
+		},
+		{
+			"sections_instructor": "pulleyblank, douglas",
+			"sections_avg": 76.29
+		},
+		{
+			"sections_instructor": "pulleyblank, douglas",
+			"sections_avg": 71.75
+		},
+		{
+			"sections_instructor": "pulleyblank, douglas",
+			"sections_avg": 76.36
+		},
+		{
+			"sections_instructor": "pulleyblank, douglas",
+			"sections_avg": 74.49
+		},
+		{
+			"sections_instructor": "pulleyblank, douglas",
+			"sections_avg": 71.2
+		},
+		{
+			"sections_instructor": "quigley, thomas",
+			"sections_avg": 86.09
+		},
+		{
+			"sections_instructor": "raftery, james",
+			"sections_avg": 92.67
+		},
+		{
+			"sections_instructor": "rath, balazs",
+			"sections_avg": 61.79
+		},
+		{
+			"sections_instructor": "rath, balazs",
+			"sections_avg": 67.77
+		},
+		{
+			"sections_instructor": "richardson, chris",
+			"sections_avg": 82.34
+		},
+		{
+			"sections_instructor": "richardson, chris",
+			"sections_avg": 83.27
+		},
+		{
+			"sections_instructor": "richardson, chris",
+			"sections_avg": 85.38
+		},
+		{
+			"sections_instructor": "rogak, steven nicholas",
+			"sections_avg": 90
+		},
+		{
+			"sections_instructor": "rogak, steven nicholas",
+			"sections_avg": 79.65
+		},
+		{
+			"sections_instructor": "rogak, steven nicholas",
+			"sections_avg": 79
+		},
+		{
+			"sections_instructor": "rogak, steven nicholas",
+			"sections_avg": 84.53
+		},
+		{
+			"sections_instructor": "rogak, steven nicholas",
+			"sections_avg": 79.67
+		},
+		{
+			"sections_instructor": "rogak, steven nicholas",
+			"sections_avg": 83.29
+		},
+		{
+			"sections_instructor": "rogak, steven nicholas",
+			"sections_avg": 70.96
+		},
+		{
+			"sections_instructor": "rogak, steven nicholas",
+			"sections_avg": 71.52
+		},
+		{
+			"sections_instructor": "rogak, steven nicholas",
+			"sections_avg": 80.67
+		},
+		{
+			"sections_instructor": "rogak, steven nicholas",
+			"sections_avg": 76.84
+		},
+		{
+			"sections_instructor": "rogak, steven nicholas",
+			"sections_avg": 78
+		},
+		{
+			"sections_instructor": "rogak, steven nicholas",
+			"sections_avg": 74.96
+		},
+		{
+			"sections_instructor": "rogak, steven nicholas",
+			"sections_avg": 77.04
+		},
+		{
+			"sections_instructor": "romilly, douglas",
+			"sections_avg": 76
+		},
+		{
+			"sections_instructor": "romilly, douglas",
+			"sections_avg": 69.75
+		},
+		{
+			"sections_instructor": "romilly, douglas",
+			"sections_avg": 73.03
+		},
+		{
+			"sections_instructor": "romilly, douglas",
+			"sections_avg": 70.39
+		},
+		{
+			"sections_instructor": "romilly, douglas",
+			"sections_avg": 76.88
+		},
+		{
+			"sections_instructor": "romilly, douglas",
+			"sections_avg": 72.13
+		},
+		{
+			"sections_instructor": "romilly, douglas",
+			"sections_avg": 69.16
+		},
+		{
+			"sections_instructor": "romilly, douglas",
+			"sections_avg": 70.3
+		},
+		{
+			"sections_instructor": "romilly, douglas",
+			"sections_avg": 73.73
+		},
+		{
+			"sections_instructor": "romilly, douglas",
+			"sections_avg": 68.3
+		},
+		{
+			"sections_instructor": "romilly, douglas",
+			"sections_avg": 71.04
+		},
+		{
+			"sections_instructor": "romilly, douglas",
+			"sections_avg": 74.21
+		},
+		{
+			"sections_instructor": "romilly, douglas",
+			"sections_avg": 73.31
+		},
+		{
+			"sections_instructor": "romilly, douglas",
+			"sections_avg": 70.04
+		},
+		{
+			"sections_instructor": "romilly, douglas",
+			"sections_avg": 72.74
+		},
+		{
+			"sections_instructor": "romilly, douglas",
+			"sections_avg": 69.47
+		},
+		{
+			"sections_instructor": "rosales duran, alirio de jesus",
+			"sections_avg": 71.17
+		},
+		{
+			"sections_instructor": "ross, thomas",
+			"sections_avg": 79.92
+		},
+		{
+			"sections_instructor": "ross, thomas",
+			"sections_avg": 79.94
+		},
+		{
+			"sections_instructor": "ross, thomas",
+			"sections_avg": 81.7
+		},
+		{
+			"sections_instructor": "ross, thomas",
+			"sections_avg": 74.84
+		},
+		{
+			"sections_instructor": "ross, thomas",
+			"sections_avg": 79
+		},
+		{
+			"sections_instructor": "ruf, thomas",
+			"sections_avg": 75.54
+		},
+		{
+			"sections_instructor": "salibian-barrera, matias",
+			"sections_avg": 79.67
+		},
+		{
+			"sections_instructor": "salibian-barrera, matias",
+			"sections_avg": 72.54
+		},
+		{
+			"sections_instructor": "salibian-barrera, matias",
+			"sections_avg": 76.3
+		},
+		{
+			"sections_instructor": "salumets, thomas",
+			"sections_avg": 77.56
+		},
+		{
+			"sections_instructor": "salumets, thomas",
+			"sections_avg": 76.55
+		},
+		{
+			"sections_instructor": "salumets, thomas",
+			"sections_avg": 80.6
+		},
+		{
+			"sections_instructor": "salumets, thomas",
+			"sections_avg": 81.8
+		},
+		{
+			"sections_instructor": "salumets, thomas",
+			"sections_avg": 77.19
+		},
+		{
+			"sections_instructor": "salumets, thomas",
+			"sections_avg": 84.13
+		},
+		{
+			"sections_instructor": "salumets, thomas",
+			"sections_avg": 81.9
+		},
+		{
+			"sections_instructor": "salumets, thomas",
+			"sections_avg": 80.08
+		},
+		{
+			"sections_instructor": "salumets, thomas",
+			"sections_avg": 79.23
+		},
+		{
+			"sections_instructor": "salumets, thomas",
+			"sections_avg": 80.68
+		},
+		{
+			"sections_instructor": "salumets, thomas",
+			"sections_avg": 81.35
+		},
+		{
+			"sections_instructor": "samuels, charles",
+			"sections_avg": 62.76
+		},
+		{
+			"sections_instructor": "samuels, charles",
+			"sections_avg": 67.05
+		},
+		{
+			"sections_instructor": "schneider, thomas",
+			"sections_avg": 67.86
+		},
+		{
+			"sections_instructor": "schneider, thomas",
+			"sections_avg": 69.56
+		},
+		{
+			"sections_instructor": "schneider, thomas",
+			"sections_avg": 87.5
+		},
+		{
+			"sections_instructor": "schneider, thomas",
+			"sections_avg": 73.75
+		},
+		{
+			"sections_instructor": "schneider, thomas",
+			"sections_avg": 71.68
+		},
+		{
+			"sections_instructor": "schneider, thomas",
+			"sections_avg": 72.72
+		},
+		{
+			"sections_instructor": "schneider, thomas",
+			"sections_avg": 66.55
+		},
+		{
+			"sections_instructor": "schneider, thomas",
+			"sections_avg": 68.67
+		},
+		{
+			"sections_instructor": "schneider, thomas",
+			"sections_avg": 68.69
+		},
+		{
+			"sections_instructor": "schneider, thomas",
+			"sections_avg": 70.82
+		},
+		{
+			"sections_instructor": "schneider, thomas",
+			"sections_avg": 69.28
+		},
+		{
+			"sections_instructor": "schneider, thomas",
+			"sections_avg": 70.87
+		},
+		{
+			"sections_instructor": "schneider, thomas",
+			"sections_avg": 70.59
+		},
+		{
+			"sections_instructor": "schneider, thomas",
+			"sections_avg": 70.57
+		},
+		{
+			"sections_instructor": "schulte, patricia;suttle, curtis",
+			"sections_avg": 89.1
+		},
+		{
+			"sections_instructor": "scoates, james stewart;smit, matthijs",
+			"sections_avg": 68.55
+		},
+		{
+			"sections_instructor": "scott, douglas",
+			"sections_avg": 73.31
+		},
+		{
+			"sections_instructor": "scott, douglas",
+			"sections_avg": 68.88
+		},
+		{
+			"sections_instructor": "scott, douglas",
+			"sections_avg": 72.79
+		},
+		{
+			"sections_instructor": "scott, douglas",
+			"sections_avg": 80.1
+		},
+		{
+			"sections_instructor": "scott, douglas",
+			"sections_avg": 76
+		},
+		{
+			"sections_instructor": "scott, douglas",
+			"sections_avg": 66.15
+		},
+		{
+			"sections_instructor": "seon, thomas",
+			"sections_avg": 67.27
+		},
+		{
+			"sections_instructor": "seon, thomas",
+			"sections_avg": 69.38
+		},
+		{
+			"sections_instructor": "sigurdson, kris",
+			"sections_avg": 86.6
+		},
+		{
+			"sections_instructor": "sigurdson, kris",
+			"sections_avg": 79.88
+		},
+		{
+			"sections_instructor": "sigurdson, kris",
+			"sections_avg": 74.45
+		},
+		{
+			"sections_instructor": "sigurdson, kris",
+			"sections_avg": 73.2
+		},
+		{
+			"sections_instructor": "sigurdson, kris",
+			"sections_avg": 77.48
+		},
+		{
+			"sections_instructor": "sigurdson, kris",
+			"sections_avg": 76.21
+		},
+		{
+			"sections_instructor": "sigurdson, kris",
+			"sections_avg": 73.91
+		},
+		{
+			"sections_instructor": "sigurdson, kris",
+			"sections_avg": 78.4
+		},
+		{
+			"sections_instructor": "simonite, james",
+			"sections_avg": 84.68
+		},
+		{
+			"sections_instructor": "simonite, james",
+			"sections_avg": 82.42
+		},
+		{
+			"sections_instructor": "simonite, james",
+			"sections_avg": 83.38
+		},
+		{
+			"sections_instructor": "simonite, james",
+			"sections_avg": 85.5
+		},
+		{
+			"sections_instructor": "simonite, james",
+			"sections_avg": 83.17
+		},
+		{
+			"sections_instructor": "simonite, james",
+			"sections_avg": 83.71
+		},
+		{
+			"sections_instructor": "simonite, james",
+			"sections_avg": 82.85
+		},
+		{
+			"sections_instructor": "simonite, james",
+			"sections_avg": 83.59
+		},
+		{
+			"sections_instructor": "skoulakis, georgios",
+			"sections_avg": 79.41
+		},
+		{
+			"sections_instructor": "skoulakis, georgios",
+			"sections_avg": 79.02
+		},
+		{
+			"sections_instructor": "skoulakis, georgios",
+			"sections_avg": 80.21
+		},
+		{
+			"sections_instructor": "skoulakis, georgios",
+			"sections_avg": 82.31
+		},
+		{
+			"sections_instructor": "skoulakis, georgios",
+			"sections_avg": 81.79
+		},
+		{
+			"sections_instructor": "skoulakis, georgios",
+			"sections_avg": 73.34
+		},
+		{
+			"sections_instructor": "skoulakis, georgios",
+			"sections_avg": 77.61
+		},
+		{
+			"sections_instructor": "skoulakis, georgios",
+			"sections_avg": 79.77
+		},
+		{
+			"sections_instructor": "sobolev, boris",
+			"sections_avg": 95.11
+		},
+		{
+			"sections_instructor": "sobolev, boris",
+			"sections_avg": 90.38
+		},
+		{
+			"sections_instructor": "sobolev, boris",
+			"sections_avg": 94.09
+		},
+		{
+			"sections_instructor": "southcott, james",
+			"sections_avg": 81.53
+		},
+		{
+			"sections_instructor": "southcott, james",
+			"sections_avg": 86.86
+		},
+		{
+			"sections_instructor": "southcott, james",
+			"sections_avg": 84.72
+		},
+		{
+			"sections_instructor": "stiemer, siegfried;tannert, thomas",
+			"sections_avg": 82.61
+		},
+		{
+			"sections_instructor": "stockman, james",
+			"sections_avg": 93.54
+		},
+		{
+			"sections_instructor": "stockman, james",
+			"sections_avg": 94.91
+		},
+		{
+			"sections_instructor": "stockman, james",
+			"sections_avg": 96.03
+		},
+		{
+			"sections_instructor": "stoeber, boris",
+			"sections_avg": 82.8
+		},
+		{
+			"sections_instructor": "stoeber, boris",
+			"sections_avg": 86.38
+		},
+		{
+			"sections_instructor": "stoeber, boris",
+			"sections_avg": 85.8
+		},
+		{
+			"sections_instructor": "stoeber, boris",
+			"sections_avg": 77.21
+		},
+		{
+			"sections_instructor": "stoeber, boris",
+			"sections_avg": 76.85
+		},
+		{
+			"sections_instructor": "stoeber, boris",
+			"sections_avg": 80.18
+		},
+		{
+			"sections_instructor": "stoeber, boris",
+			"sections_avg": 80.03
+		},
+		{
+			"sections_instructor": "stoeber, boris",
+			"sections_avg": 78.89
+		},
+		{
+			"sections_instructor": "stoeber, boris",
+			"sections_avg": 78.47
+		},
+		{
+			"sections_instructor": "stoeber, boris",
+			"sections_avg": 77.82
+		},
+		{
+			"sections_instructor": "stoeber, boris",
+			"sections_avg": 74.91
+		},
+		{
+			"sections_instructor": "stoeber, boris",
+			"sections_avg": 72.88
+		},
+		{
+			"sections_instructor": "suttle, curtis",
+			"sections_avg": 72.68
+		},
+		{
+			"sections_instructor": "suttle, curtis",
+			"sections_avg": 76.53
+		},
+		{
+			"sections_instructor": "suttle, curtis",
+			"sections_avg": 76.81
+		},
+		{
+			"sections_instructor": "suttle, curtis",
+			"sections_avg": 73.3
+		},
+		{
+			"sections_instructor": "suttle, curtis",
+			"sections_avg": 74.73
+		},
+		{
+			"sections_instructor": "suttle, curtis",
+			"sections_avg": 77.74
+		},
+		{
+			"sections_instructor": "tannert, thomas",
+			"sections_avg": 71.57
+		},
+		{
+			"sections_instructor": "tannert, thomas",
+			"sections_avg": 88.5
+		},
+		{
+			"sections_instructor": "tannert, thomas",
+			"sections_avg": 88.43
+		},
+		{
+			"sections_instructor": "tannert, thomas",
+			"sections_avg": 91.32
+		},
+		{
+			"sections_instructor": "tannert, thomas",
+			"sections_avg": 87.74
+		},
+		{
+			"sections_instructor": "tannert, thomas",
+			"sections_avg": 85
+		},
+		{
+			"sections_instructor": "tannert, thomas",
+			"sections_avg": 83.69
+		},
+		{
+			"sections_instructor": "tannert, thomas",
+			"sections_avg": 86.61
+		},
+		{
+			"sections_instructor": "tannert, thomas",
+			"sections_avg": 86.44
+		},
+		{
+			"sections_instructor": "tannert, thomas",
+			"sections_avg": 83.17
+		},
+		{
+			"sections_instructor": "tannert, thomas",
+			"sections_avg": 82
+		},
+		{
+			"sections_instructor": "tannert, thomas",
+			"sections_avg": 75
+		},
+		{
+			"sections_instructor": "tannert, thomas",
+			"sections_avg": 78.24
+		},
+		{
+			"sections_instructor": "tannert, thomas",
+			"sections_avg": 80.14
+		},
+		{
+			"sections_instructor": "tannert, thomas",
+			"sections_avg": 80.14
+		},
+		{
+			"sections_instructor": "tannert, thomas",
+			"sections_avg": 76.24
+		},
+		{
+			"sections_instructor": "tannert, thomas",
+			"sections_avg": 74.2
+		},
+		{
+			"sections_instructor": "tannert, thomas",
+			"sections_avg": 73.87
+		},
+		{
+			"sections_instructor": "thompson, charles",
+			"sections_avg": 89
+		},
+		{
+			"sections_instructor": "thompson, charles",
+			"sections_avg": 85
+		},
+		{
+			"sections_instructor": "thompson, charles",
+			"sections_avg": 71.02
+		},
+		{
+			"sections_instructor": "thompson, james",
+			"sections_avg": 71.78
+		},
+		{
+			"sections_instructor": "thompson, james",
+			"sections_avg": 65.15
+		},
+		{
+			"sections_instructor": "thompson, james",
+			"sections_avg": 70.51
+		},
+		{
+			"sections_instructor": "townsend, anne frances",
+			"sections_avg": 72.07
+		},
+		{
+			"sections_instructor": "townsend, anne frances",
+			"sections_avg": 70.58
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 92.5
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 90.25
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 93.38
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 80.77
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 81.82
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 77.95
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 76.77
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 75.57
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 72.77
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 72.77
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 79.56
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 74.29
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 77
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 78.4
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 85.5
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 81.8
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 78.75
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 82.05
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 88
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 82.99
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 86.34
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 70.42
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 73.07
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 78.88
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 79.98
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 76.61
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 79.46
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 81.76
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 77.06
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 82.63
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 79.83
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 77.22
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 82.2
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 76.43
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 77.2
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 80.64
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 87.37
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 89.68
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 88.52
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 88.68
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 76.39
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 78.7
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 83.54
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 81.73
+		},
+		{
+			"sections_instructor": "tsiknis, georgios",
+			"sections_avg": 76.88
+		},
+		{
+			"sections_instructor": "tuer, james",
+			"sections_avg": 82.82
+		},
+		{
+			"sections_instructor": "valdivieso contreras, ercos",
+			"sections_avg": 81.59
+		},
+		{
+			"sections_instructor": "valdivieso contreras, ercos",
+			"sections_avg": 78.76
+		},
+		{
+			"sections_instructor": "valdivieso contreras, ercos",
+			"sections_avg": 73.64
+		},
+		{
+			"sections_instructor": "valdivieso contreras, ercos",
+			"sections_avg": 74.06
+		},
+		{
+			"sections_instructor": "varhola troya, andres",
+			"sections_avg": 85.72
+		},
+		{
+			"sections_instructor": "varhola troya, andres",
+			"sections_avg": 68.7
+		},
+		{
+			"sections_instructor": "varhola troya, andres",
+			"sections_avg": 73.75
+		},
+		{
+			"sections_instructor": "varhola troya, andres",
+			"sections_avg": 73.73
+		},
+		{
+			"sections_instructor": "varhola troya, andres",
+			"sections_avg": 75.13
+		},
+		{
+			"sections_instructor": "varhola troya, andres",
+			"sections_avg": 74.34
+		},
+		{
+			"sections_instructor": "varhola troya, andres",
+			"sections_avg": 76.96
+		},
+		{
+			"sections_instructor": "varhola troya, andres",
+			"sections_avg": 76.27
+		},
+		{
+			"sections_instructor": "varhola troya, andres",
+			"sections_avg": 81.7
+		},
+		{
+			"sections_instructor": "varhola troya, andres",
+			"sections_avg": 79.44
+		},
+		{
+			"sections_instructor": "varhola troya, andres",
+			"sections_avg": 76.09
+		},
+		{
+			"sections_instructor": "varhola troya, andres",
+			"sections_avg": 74.28
+		},
+		{
+			"sections_instructor": "varhola troya, andres",
+			"sections_avg": 72.17
+		},
+		{
+			"sections_instructor": "varhola troya, andres",
+			"sections_avg": 76.7
+		},
+		{
+			"sections_instructor": "vercammen, james",
+			"sections_avg": 77.69
+		},
+		{
+			"sections_instructor": "vercammen, james",
+			"sections_avg": 80.18
+		},
+		{
+			"sections_instructor": "vercammen, james",
+			"sections_avg": 76.85
+		},
+		{
+			"sections_instructor": "vercammen, james",
+			"sections_avg": 72.72
+		},
+		{
+			"sections_instructor": "vercammen, james",
+			"sections_avg": 79.41
+		},
+		{
+			"sections_instructor": "vercammen, james",
+			"sections_avg": 77.33
+		},
+		{
+			"sections_instructor": "vertinsky, ilan boris",
+			"sections_avg": 84.32
+		},
+		{
+			"sections_instructor": "vertinsky, ilan boris",
+			"sections_avg": 84.41
+		},
+		{
+			"sections_instructor": "vertinsky, ilan boris",
+			"sections_avg": 84.9
+		},
+		{
+			"sections_instructor": "vertinsky, ilan boris",
+			"sections_avg": 84.5
+		},
+		{
+			"sections_instructor": "vertinsky, ilan boris",
+			"sections_avg": 84.44
+		},
+		{
+			"sections_instructor": "vertinsky, ilan boris",
+			"sections_avg": 82.85
+		},
+		{
+			"sections_instructor": "vertinsky, ilan boris",
+			"sections_avg": 84.21
+		},
+		{
+			"sections_instructor": "vertinsky, ilan boris",
+			"sections_avg": 83.19
+		},
+		{
+			"sections_instructor": "vertinsky, ilan boris",
+			"sections_avg": 84.32
+		},
+		{
+			"sections_instructor": "vertinsky, ilan boris",
+			"sections_avg": 84.16
+		},
+		{
+			"sections_instructor": "vertinsky, ilan boris",
+			"sections_avg": 84.08
+		},
+		{
+			"sections_instructor": "vertinsky, ilan boris",
+			"sections_avg": 83.85
+		},
+		{
+			"sections_instructor": "vertinsky, ilan boris",
+			"sections_avg": 84.21
+		},
+		{
+			"sections_instructor": "vertinsky, ilan boris",
+			"sections_avg": 85
+		},
+		{
+			"sections_instructor": "vertinsky, ilan boris",
+			"sections_avg": 84.32
+		},
+		{
+			"sections_instructor": "vertinsky, ilan boris",
+			"sections_avg": 83.43
+		},
+		{
+			"sections_instructor": "vertinsky, ilan boris",
+			"sections_avg": 82.83
+		},
+		{
+			"sections_instructor": "vertinsky, ilan boris",
+			"sections_avg": 82.47
+		},
+		{
+			"sections_instructor": "waissbluth, nicholas",
+			"sections_avg": 80.78
+		},
+		{
+			"sections_instructor": "waissbluth, nicholas",
+			"sections_avg": 80.25
+		},
+		{
+			"sections_instructor": "waterfield, john douglas",
+			"sections_avg": 86
+		},
+		{
+			"sections_instructor": "waterfield, john douglas",
+			"sections_avg": 86.5
+		},
+		{
+			"sections_instructor": "waterfield, john douglas",
+			"sections_avg": 85
+		},
+		{
+			"sections_instructor": "waterfield, john douglas",
+			"sections_avg": 83
+		},
+		{
+			"sections_instructor": "waterfield, john douglas",
+			"sections_avg": 82.8
+		},
+		{
+			"sections_instructor": "weber, ross",
+			"sections_avg": 81.94
+		},
+		{
+			"sections_instructor": "weinberg, charles",
+			"sections_avg": 84.63
+		},
+		{
+			"sections_instructor": "weinberg, charles",
+			"sections_avg": 85
+		},
+		{
+			"sections_instructor": "weinberg, charles",
+			"sections_avg": 81.25
+		},
+		{
+			"sections_instructor": "weinberg, charles",
+			"sections_avg": 79.27
+		},
+		{
+			"sections_instructor": "weinberg, charles",
+			"sections_avg": 76.95
+		},
+		{
+			"sections_instructor": "weinberg, charles",
+			"sections_avg": 77.13
+		},
+		{
+			"sections_instructor": "weinberg, charles",
+			"sections_avg": 76.53
+		},
+		{
+			"sections_instructor": "weinberg, charles",
+			"sections_avg": 77.75
+		},
+		{
+			"sections_instructor": "weinberg, charles",
+			"sections_avg": 76
+		},
+		{
+			"sections_instructor": "weinberg, charles",
+			"sections_avg": 78.82
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"sections_avg": 89.63
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"sections_avg": 88.36
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"sections_avg": 86.38
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"sections_avg": 79.22
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"sections_avg": 80.93
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"sections_avg": 75.27
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"sections_avg": 76.46
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"sections_avg": 73.97
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"sections_avg": 73.3
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"sections_avg": 73.22
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"sections_avg": 74.5
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"sections_avg": 73.48
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"sections_avg": 72.43
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"sections_avg": 68.06
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"sections_avg": 69.18
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"sections_avg": 63.26
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"sections_avg": 65.04
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"sections_avg": 67.19
+		},
+		{
+			"sections_instructor": "wetton, brian thomas",
+			"sections_avg": 67.03
+		},
+		{
+			"sections_instructor": "white, james",
+			"sections_avg": 88.7
+		},
+		{
+			"sections_instructor": "white, james",
+			"sections_avg": 88.25
+		},
+		{
+			"sections_instructor": "white, james",
+			"sections_avg": 88.38
+		},
+		{
+			"sections_instructor": "white, james",
+			"sections_avg": 87.88
+		},
+		{
+			"sections_instructor": "white, james",
+			"sections_avg": 88
+		},
+		{
+			"sections_instructor": "white, james",
+			"sections_avg": 71.59
+		},
+		{
+			"sections_instructor": "white, james",
+			"sections_avg": 70.35
+		},
+		{
+			"sections_instructor": "white, james",
+			"sections_avg": 72.52
+		},
+		{
+			"sections_instructor": "white, james",
+			"sections_avg": 73.72
+		},
+		{
+			"sections_instructor": "white, james",
+			"sections_avg": 71.12
+		},
+		{
+			"sections_instructor": "white, james",
+			"sections_avg": 69.53
+		},
+		{
+			"sections_instructor": "white, james",
+			"sections_avg": 70.08
+		},
+		{
+			"sections_instructor": "white, james",
+			"sections_avg": 72.12
+		},
+		{
+			"sections_instructor": "white, james",
+			"sections_avg": 71.49
+		},
+		{
+			"sections_instructor": "white, james",
+			"sections_avg": 70.02
+		},
+		{
+			"sections_instructor": "white, james",
+			"sections_avg": 68.47
+		},
+		{
+			"sections_instructor": "white, james",
+			"sections_avg": 70.07
+		},
+		{
+			"sections_instructor": "williams, thomas",
+			"sections_avg": 86
+		},
+		{
+			"sections_instructor": "williams, thomas",
+			"sections_avg": 83.25
+		},
+		{
+			"sections_instructor": "williams, thomas",
+			"sections_avg": 63.62
+		},
+		{
+			"sections_instructor": "williams, thomas",
+			"sections_avg": 70.61
+		},
+		{
+			"sections_instructor": "williams, thomas",
+			"sections_avg": 68.75
+		},
+		{
+			"sections_instructor": "williams, thomas",
+			"sections_avg": 70.8
+		},
+		{
+			"sections_instructor": "williams, thomas",
+			"sections_avg": 58.96
+		},
+		{
+			"sections_instructor": "zakiuddin, almas",
+			"sections_avg": 75.04
+		},
+		{
+			"sections_instructor": "zakiuddin, almas",
+			"sections_avg": 79.55
+		}
+	]
+}

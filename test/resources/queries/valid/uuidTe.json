@@ -1,0 +1,2625 @@
+{
+	"title": "uuidTe",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"sections_uuid": "*01"
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": ["sections_uuid", "sections_dept"],
+			"ORDER": "sections_uuid"
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_uuid": "10001",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "1001",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "101",
+			"sections_dept": "japn"
+		},
+		{
+			"sections_uuid": "10401",
+			"sections_dept": "phar"
+		},
+		{
+			"sections_uuid": "10501",
+			"sections_dept": "arch"
+		},
+		{
+			"sections_uuid": "10801",
+			"sections_dept": "civl"
+		},
+		{
+			"sections_uuid": "10901",
+			"sections_dept": "cogs"
+		},
+		{
+			"sections_uuid": "1101",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "11101",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "11501",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "11601",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "11701",
+			"sections_dept": "bafi"
+		},
+		{
+			"sections_uuid": "11801",
+			"sections_dept": "phth"
+		},
+		{
+			"sections_uuid": "11901",
+			"sections_dept": "audi"
+		},
+		{
+			"sections_uuid": "12001",
+			"sections_dept": "geog"
+		},
+		{
+			"sections_uuid": "12101",
+			"sections_dept": "lled"
+		},
+		{
+			"sections_uuid": "12301",
+			"sections_dept": "japn"
+		},
+		{
+			"sections_uuid": "12401",
+			"sections_dept": "micb"
+		},
+		{
+			"sections_uuid": "12601",
+			"sections_dept": "mine"
+		},
+		{
+			"sections_uuid": "12701",
+			"sections_dept": "obst"
+		},
+		{
+			"sections_uuid": "12801",
+			"sections_dept": "mech"
+		},
+		{
+			"sections_uuid": "13001",
+			"sections_dept": "chbe"
+		},
+		{
+			"sections_uuid": "1301",
+			"sections_dept": "cpsc"
+		},
+		{
+			"sections_uuid": "13101",
+			"sections_dept": "bafi"
+		},
+		{
+			"sections_uuid": "13301",
+			"sections_dept": "bama"
+		},
+		{
+			"sections_uuid": "13401",
+			"sections_dept": "path"
+		},
+		{
+			"sections_uuid": "13601",
+			"sections_dept": "hist"
+		},
+		{
+			"sections_uuid": "13701",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "13801",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "13901",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "14001",
+			"sections_dept": "fnh"
+		},
+		{
+			"sections_uuid": "1401",
+			"sections_dept": "libe"
+		},
+		{
+			"sections_uuid": "14101",
+			"sections_dept": "vant"
+		},
+		{
+			"sections_uuid": "14501",
+			"sections_dept": "geog"
+		},
+		{
+			"sections_uuid": "14701",
+			"sections_dept": "visa"
+		},
+		{
+			"sections_uuid": "14801",
+			"sections_dept": "basm"
+		},
+		{
+			"sections_uuid": "14901",
+			"sections_dept": "arth"
+		},
+		{
+			"sections_uuid": "15001",
+			"sections_dept": "fre"
+		},
+		{
+			"sections_uuid": "1501",
+			"sections_dept": "mine"
+		},
+		{
+			"sections_uuid": "15301",
+			"sections_dept": "nurs"
+		},
+		{
+			"sections_uuid": "15401",
+			"sections_dept": "arbc"
+		},
+		{
+			"sections_uuid": "15501",
+			"sections_dept": "fist"
+		},
+		{
+			"sections_uuid": "15701",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "15801",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "15901",
+			"sections_dept": "libr"
+		},
+		{
+			"sections_uuid": "16001",
+			"sections_dept": "chin"
+		},
+		{
+			"sections_uuid": "16401",
+			"sections_dept": "etec"
+		},
+		{
+			"sections_uuid": "16501",
+			"sections_dept": "ends"
+		},
+		{
+			"sections_uuid": "16601",
+			"sections_dept": "lfs"
+		},
+		{
+			"sections_uuid": "16801",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "16901",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "17001",
+			"sections_dept": "nrsc"
+		},
+		{
+			"sections_uuid": "1701",
+			"sections_dept": "germ"
+		},
+		{
+			"sections_uuid": "17101",
+			"sections_dept": "poli"
+		},
+		{
+			"sections_uuid": "17301",
+			"sections_dept": "atsc"
+		},
+		{
+			"sections_uuid": "17601",
+			"sections_dept": "hist"
+		},
+		{
+			"sections_uuid": "17701",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "17801",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "17901",
+			"sections_dept": "chem"
+		},
+		{
+			"sections_uuid": "18001",
+			"sections_dept": "germ"
+		},
+		{
+			"sections_uuid": "1801",
+			"sections_dept": "bahr"
+		},
+		{
+			"sections_uuid": "18201",
+			"sections_dept": "biol"
+		},
+		{
+			"sections_uuid": "18401",
+			"sections_dept": "eced"
+		},
+		{
+			"sections_uuid": "18501",
+			"sections_dept": "eece"
+		},
+		{
+			"sections_uuid": "18601",
+			"sections_dept": "clst"
+		},
+		{
+			"sections_uuid": "18701",
+			"sections_dept": "apsc"
+		},
+		{
+			"sections_uuid": "18901",
+			"sections_dept": "hist"
+		},
+		{
+			"sections_uuid": "1901",
+			"sections_dept": "mtrl"
+		},
+		{
+			"sections_uuid": "19401",
+			"sections_dept": "musc"
+		},
+		{
+			"sections_uuid": "19601",
+			"sections_dept": "biol"
+		},
+		{
+			"sections_uuid": "19701",
+			"sections_dept": "biol"
+		},
+		{
+			"sections_uuid": "19901",
+			"sections_dept": "stat"
+		},
+		{
+			"sections_uuid": "20001",
+			"sections_dept": "basm"
+		},
+		{
+			"sections_uuid": "20301",
+			"sections_dept": "cons"
+		},
+		{
+			"sections_uuid": "20601",
+			"sections_dept": "biol"
+		},
+		{
+			"sections_uuid": "2101",
+			"sections_dept": "chin"
+		},
+		{
+			"sections_uuid": "21401",
+			"sections_dept": "punj"
+		},
+		{
+			"sections_uuid": "21501",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "21601",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "21701",
+			"sections_dept": "edcp"
+		},
+		{
+			"sections_uuid": "21801",
+			"sections_dept": "rhsc"
+		},
+		{
+			"sections_uuid": "21901",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "22001",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "22201",
+			"sections_dept": "bahr"
+		},
+		{
+			"sections_uuid": "22301",
+			"sections_dept": "last"
+		},
+		{
+			"sections_uuid": "22401",
+			"sections_dept": "apsc"
+		},
+		{
+			"sections_uuid": "22801",
+			"sections_dept": "clst"
+		},
+		{
+			"sections_uuid": "22901",
+			"sections_dept": "pcth"
+		},
+		{
+			"sections_uuid": "2301",
+			"sections_dept": "cons"
+		},
+		{
+			"sections_uuid": "23101",
+			"sections_dept": "span"
+		},
+		{
+			"sections_uuid": "23201",
+			"sections_dept": "chin"
+		},
+		{
+			"sections_uuid": "23301",
+			"sections_dept": "chin"
+		},
+		{
+			"sections_uuid": "23601",
+			"sections_dept": "fnh"
+		},
+		{
+			"sections_uuid": "23701",
+			"sections_dept": "itst"
+		},
+		{
+			"sections_uuid": "24001",
+			"sections_dept": "mech"
+		},
+		{
+			"sections_uuid": "2401",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "24201",
+			"sections_dept": "mtrl"
+		},
+		{
+			"sections_uuid": "24401",
+			"sections_dept": "geob"
+		},
+		{
+			"sections_uuid": "24601",
+			"sections_dept": "larc"
+		},
+		{
+			"sections_uuid": "24701",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "24801",
+			"sections_dept": "larc"
+		},
+		{
+			"sections_uuid": "2501",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "25201",
+			"sections_dept": "anth"
+		},
+		{
+			"sections_uuid": "25301",
+			"sections_dept": "cnps"
+		},
+		{
+			"sections_uuid": "25401",
+			"sections_dept": "arch"
+		},
+		{
+			"sections_uuid": "25601",
+			"sections_dept": "psyc"
+		},
+		{
+			"sections_uuid": "25901",
+			"sections_dept": "libr"
+		},
+		{
+			"sections_uuid": "26001",
+			"sections_dept": "asia"
+		},
+		{
+			"sections_uuid": "2601",
+			"sections_dept": "mtrl"
+		},
+		{
+			"sections_uuid": "26101",
+			"sections_dept": "fipr"
+		},
+		{
+			"sections_uuid": "26301",
+			"sections_dept": "arst"
+		},
+		{
+			"sections_uuid": "26401",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "26501",
+			"sections_dept": "asia"
+		},
+		{
+			"sections_uuid": "26601",
+			"sections_dept": "astr"
+		},
+		{
+			"sections_uuid": "26701",
+			"sections_dept": "basc"
+		},
+		{
+			"sections_uuid": "26801",
+			"sections_dept": "frst"
+		},
+		{
+			"sections_uuid": "26901",
+			"sections_dept": "japn"
+		},
+		{
+			"sections_uuid": "27001",
+			"sections_dept": "fren"
+		},
+		{
+			"sections_uuid": "2701",
+			"sections_dept": "etec"
+		},
+		{
+			"sections_uuid": "27201",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "27301",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "27401",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "27501",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "27601",
+			"sections_dept": "libe"
+		},
+		{
+			"sections_uuid": "27701",
+			"sections_dept": "sowk"
+		},
+		{
+			"sections_uuid": "27801",
+			"sections_dept": "psyc"
+		},
+		{
+			"sections_uuid": "27901",
+			"sections_dept": "psyc"
+		},
+		{
+			"sections_uuid": "2801",
+			"sections_dept": "civl"
+		},
+		{
+			"sections_uuid": "28101",
+			"sections_dept": "spph"
+		},
+		{
+			"sections_uuid": "28201",
+			"sections_dept": "biol"
+		},
+		{
+			"sections_uuid": "28301",
+			"sections_dept": "geog"
+		},
+		{
+			"sections_uuid": "28401",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "28501",
+			"sections_dept": "arch"
+		},
+		{
+			"sections_uuid": "28601",
+			"sections_dept": "geog"
+		},
+		{
+			"sections_uuid": "28901",
+			"sections_dept": "enph"
+		},
+		{
+			"sections_uuid": "29101",
+			"sections_dept": "geog"
+		},
+		{
+			"sections_uuid": "29201",
+			"sections_dept": "geog"
+		},
+		{
+			"sections_uuid": "29401",
+			"sections_dept": "audi"
+		},
+		{
+			"sections_uuid": "29601",
+			"sections_dept": "hist"
+		},
+		{
+			"sections_uuid": "29701",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "29801",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "29901",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "3001",
+			"sections_dept": "kin"
+		},
+		{
+			"sections_uuid": "30101",
+			"sections_dept": "astr"
+		},
+		{
+			"sections_uuid": "30201",
+			"sections_dept": "chbe"
+		},
+		{
+			"sections_uuid": "30301",
+			"sections_dept": "lled"
+		},
+		{
+			"sections_uuid": "30501",
+			"sections_dept": "phar"
+		},
+		{
+			"sections_uuid": "30701",
+			"sections_dept": "sowk"
+		},
+		{
+			"sections_uuid": "30801",
+			"sections_dept": "chin"
+		},
+		{
+			"sections_uuid": "30901",
+			"sections_dept": "elec"
+		},
+		{
+			"sections_uuid": "3101",
+			"sections_dept": "kin"
+		},
+		{
+			"sections_uuid": "31201",
+			"sections_dept": "chem"
+		},
+		{
+			"sections_uuid": "31301",
+			"sections_dept": "chem"
+		},
+		{
+			"sections_uuid": "31401",
+			"sections_dept": "psyc"
+		},
+		{
+			"sections_uuid": "31501",
+			"sections_dept": "psyc"
+		},
+		{
+			"sections_uuid": "31601",
+			"sections_dept": "psyc"
+		},
+		{
+			"sections_uuid": "31701",
+			"sections_dept": "cogs"
+		},
+		{
+			"sections_uuid": "31801",
+			"sections_dept": "germ"
+		},
+		{
+			"sections_uuid": "31901",
+			"sections_dept": "eced"
+		},
+		{
+			"sections_uuid": "3201",
+			"sections_dept": "epse"
+		},
+		{
+			"sections_uuid": "32101",
+			"sections_dept": "bafi"
+		},
+		{
+			"sections_uuid": "32601",
+			"sections_dept": "bioc"
+		},
+		{
+			"sections_uuid": "32801",
+			"sections_dept": "dhyg"
+		},
+		{
+			"sections_uuid": "33001",
+			"sections_dept": "midw"
+		},
+		{
+			"sections_uuid": "3301",
+			"sections_dept": "dhyg"
+		},
+		{
+			"sections_uuid": "33401",
+			"sections_dept": "germ"
+		},
+		{
+			"sections_uuid": "33501",
+			"sections_dept": "rsot"
+		},
+		{
+			"sections_uuid": "33701",
+			"sections_dept": "audi"
+		},
+		{
+			"sections_uuid": "33801",
+			"sections_dept": "epse"
+		},
+		{
+			"sections_uuid": "33901",
+			"sections_dept": "fnis"
+		},
+		{
+			"sections_uuid": "34001",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "3401",
+			"sections_dept": "cpsc"
+		},
+		{
+			"sections_uuid": "34101",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "34201",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "34301",
+			"sections_dept": "biol"
+		},
+		{
+			"sections_uuid": "34401",
+			"sections_dept": "biol"
+		},
+		{
+			"sections_uuid": "34601",
+			"sections_dept": "law"
+		},
+		{
+			"sections_uuid": "34701",
+			"sections_dept": "law"
+		},
+		{
+			"sections_uuid": "34801",
+			"sections_dept": "law"
+		},
+		{
+			"sections_uuid": "34901",
+			"sections_dept": "frst"
+		},
+		{
+			"sections_uuid": "35001",
+			"sections_dept": "basc"
+		},
+		{
+			"sections_uuid": "3501",
+			"sections_dept": "geog"
+		},
+		{
+			"sections_uuid": "35401",
+			"sections_dept": "relg"
+		},
+		{
+			"sections_uuid": "35501",
+			"sections_dept": "ling"
+		},
+		{
+			"sections_uuid": "35701",
+			"sections_dept": "hebr"
+		},
+		{
+			"sections_uuid": "36101",
+			"sections_dept": "law"
+		},
+		{
+			"sections_uuid": "36301",
+			"sections_dept": "law"
+		},
+		{
+			"sections_uuid": "36401",
+			"sections_dept": "law"
+		},
+		{
+			"sections_uuid": "36501",
+			"sections_dept": "spha"
+		},
+		{
+			"sections_uuid": "36601",
+			"sections_dept": "apsc"
+		},
+		{
+			"sections_uuid": "36801",
+			"sections_dept": "arch"
+		},
+		{
+			"sections_uuid": "37001",
+			"sections_dept": "medg"
+		},
+		{
+			"sections_uuid": "3701",
+			"sections_dept": "etec"
+		},
+		{
+			"sections_uuid": "37101",
+			"sections_dept": "chbe"
+		},
+		{
+			"sections_uuid": "37201",
+			"sections_dept": "engl"
+		},
+		{
+			"sections_uuid": "37301",
+			"sections_dept": "engl"
+		},
+		{
+			"sections_uuid": "37601",
+			"sections_dept": "civl"
+		},
+		{
+			"sections_uuid": "37801",
+			"sections_dept": "cons"
+		},
+		{
+			"sections_uuid": "3801",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "38201",
+			"sections_dept": "epse"
+		},
+		{
+			"sections_uuid": "38301",
+			"sections_dept": "hist"
+		},
+		{
+			"sections_uuid": "38401",
+			"sections_dept": "hist"
+		},
+		{
+			"sections_uuid": "38501",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "38601",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "38701",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "38801",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "38901",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "39001",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "3901",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "39101",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "39401",
+			"sections_dept": "asia"
+		},
+		{
+			"sections_uuid": "39501",
+			"sections_dept": "asia"
+		},
+		{
+			"sections_uuid": "39701",
+			"sections_dept": "bama"
+		},
+		{
+			"sections_uuid": "39801",
+			"sections_dept": "arst"
+		},
+		{
+			"sections_uuid": "39901",
+			"sections_dept": "basc"
+		},
+		{
+			"sections_uuid": "401",
+			"sections_dept": "phys"
+		},
+		{
+			"sections_uuid": "40101",
+			"sections_dept": "mtrl"
+		},
+		{
+			"sections_uuid": "40201",
+			"sections_dept": "asia"
+		},
+		{
+			"sections_uuid": "40401",
+			"sections_dept": "libr"
+		},
+		{
+			"sections_uuid": "40701",
+			"sections_dept": "nurs"
+		},
+		{
+			"sections_uuid": "40801",
+			"sections_dept": "ling"
+		},
+		{
+			"sections_uuid": "40901",
+			"sections_dept": "musc"
+		},
+		{
+			"sections_uuid": "41201",
+			"sections_dept": "phys"
+		},
+		{
+			"sections_uuid": "41301",
+			"sections_dept": "phys"
+		},
+		{
+			"sections_uuid": "41401",
+			"sections_dept": "engl"
+		},
+		{
+			"sections_uuid": "41501",
+			"sections_dept": "engl"
+		},
+		{
+			"sections_uuid": "41901",
+			"sections_dept": "fmst"
+		},
+		{
+			"sections_uuid": "42001",
+			"sections_dept": "japn"
+		},
+		{
+			"sections_uuid": "42201",
+			"sections_dept": "biol"
+		},
+		{
+			"sections_uuid": "42301",
+			"sections_dept": "biol"
+		},
+		{
+			"sections_uuid": "42501",
+			"sections_dept": "chem"
+		},
+		{
+			"sections_uuid": "42601",
+			"sections_dept": "chem"
+		},
+		{
+			"sections_uuid": "42701",
+			"sections_dept": "cons"
+		},
+		{
+			"sections_uuid": "42801",
+			"sections_dept": "engl"
+		},
+		{
+			"sections_uuid": "42901",
+			"sections_dept": "engl"
+		},
+		{
+			"sections_uuid": "4301",
+			"sections_dept": "wood"
+		},
+		{
+			"sections_uuid": "43101",
+			"sections_dept": "engl"
+		},
+		{
+			"sections_uuid": "43201",
+			"sections_dept": "cpsc"
+		},
+		{
+			"sections_uuid": "43301",
+			"sections_dept": "sowk"
+		},
+		{
+			"sections_uuid": "43401",
+			"sections_dept": "bafi"
+		},
+		{
+			"sections_uuid": "43501",
+			"sections_dept": "bmeg"
+		},
+		{
+			"sections_uuid": "43701",
+			"sections_dept": "phil"
+		},
+		{
+			"sections_uuid": "43901",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "44001",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "44101",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "44201",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "44301",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "44401",
+			"sections_dept": "epse"
+		},
+		{
+			"sections_uuid": "44501",
+			"sections_dept": "asia"
+		},
+		{
+			"sections_uuid": "44601",
+			"sections_dept": "fre"
+		},
+		{
+			"sections_uuid": "44701",
+			"sections_dept": "nurs"
+		},
+		{
+			"sections_uuid": "44801",
+			"sections_dept": "epse"
+		},
+		{
+			"sections_uuid": "44901",
+			"sections_dept": "mtrl"
+		},
+		{
+			"sections_uuid": "45001",
+			"sections_dept": "baul"
+		},
+		{
+			"sections_uuid": "4501",
+			"sections_dept": "asia"
+		},
+		{
+			"sections_uuid": "45101",
+			"sections_dept": "civl"
+		},
+		{
+			"sections_uuid": "45201",
+			"sections_dept": "mech"
+		},
+		{
+			"sections_uuid": "45301",
+			"sections_dept": "mech"
+		},
+		{
+			"sections_uuid": "45501",
+			"sections_dept": "wood"
+		},
+		{
+			"sections_uuid": "45601",
+			"sections_dept": "libr"
+		},
+		{
+			"sections_uuid": "45701",
+			"sections_dept": "chbe"
+		},
+		{
+			"sections_uuid": "45801",
+			"sections_dept": "apsc"
+		},
+		{
+			"sections_uuid": "45901",
+			"sections_dept": "etec"
+		},
+		{
+			"sections_uuid": "46001",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "46101",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "46201",
+			"sections_dept": "mtrl"
+		},
+		{
+			"sections_uuid": "46301",
+			"sections_dept": "crwr"
+		},
+		{
+			"sections_uuid": "46701",
+			"sections_dept": "cpsc"
+		},
+		{
+			"sections_uuid": "46901",
+			"sections_dept": "span"
+		},
+		{
+			"sections_uuid": "47001",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "4701",
+			"sections_dept": "phar"
+		},
+		{
+			"sections_uuid": "47101",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "47201",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "47301",
+			"sections_dept": "apsc"
+		},
+		{
+			"sections_uuid": "47401",
+			"sections_dept": "nurs"
+		},
+		{
+			"sections_uuid": "47501",
+			"sections_dept": "japn"
+		},
+		{
+			"sections_uuid": "47601",
+			"sections_dept": "civl"
+		},
+		{
+			"sections_uuid": "47801",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "47901",
+			"sections_dept": "civl"
+		},
+		{
+			"sections_uuid": "48001",
+			"sections_dept": "civl"
+		},
+		{
+			"sections_uuid": "48101",
+			"sections_dept": "bafi"
+		},
+		{
+			"sections_uuid": "48301",
+			"sections_dept": "engl"
+		},
+		{
+			"sections_uuid": "48401",
+			"sections_dept": "engl"
+		},
+		{
+			"sections_uuid": "48801",
+			"sections_dept": "hist"
+		},
+		{
+			"sections_uuid": "48901",
+			"sections_dept": "span"
+		},
+		{
+			"sections_uuid": "49001",
+			"sections_dept": "path"
+		},
+		{
+			"sections_uuid": "4901",
+			"sections_dept": "dhyg"
+		},
+		{
+			"sections_uuid": "49101",
+			"sections_dept": "chbe"
+		},
+		{
+			"sections_uuid": "49501",
+			"sections_dept": "mech"
+		},
+		{
+			"sections_uuid": "49701",
+			"sections_dept": "mtrl"
+		},
+		{
+			"sections_uuid": "49801",
+			"sections_dept": "wood"
+		},
+		{
+			"sections_uuid": "49901",
+			"sections_dept": "cpsc"
+		},
+		{
+			"sections_uuid": "50001",
+			"sections_dept": "cpsc"
+		},
+		{
+			"sections_uuid": "5001",
+			"sections_dept": "arch"
+		},
+		{
+			"sections_uuid": "501",
+			"sections_dept": "phys"
+		},
+		{
+			"sections_uuid": "50201",
+			"sections_dept": "phys"
+		},
+		{
+			"sections_uuid": "50301",
+			"sections_dept": "phys"
+		},
+		{
+			"sections_uuid": "50501",
+			"sections_dept": "educ"
+		},
+		{
+			"sections_uuid": "50601",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "50701",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "50801",
+			"sections_dept": "path"
+		},
+		{
+			"sections_uuid": "50901",
+			"sections_dept": "thtr"
+		},
+		{
+			"sections_uuid": "5101",
+			"sections_dept": "ital"
+		},
+		{
+			"sections_uuid": "51101",
+			"sections_dept": "geob"
+		},
+		{
+			"sections_uuid": "51501",
+			"sections_dept": "path"
+		},
+		{
+			"sections_uuid": "51601",
+			"sections_dept": "fnh"
+		},
+		{
+			"sections_uuid": "51801",
+			"sections_dept": "lled"
+		},
+		{
+			"sections_uuid": "51901",
+			"sections_dept": "mtrl"
+		},
+		{
+			"sections_uuid": "52001",
+			"sections_dept": "cpsc"
+		},
+		{
+			"sections_uuid": "5201",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "52201",
+			"sections_dept": "hgse"
+		},
+		{
+			"sections_uuid": "52301",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "52401",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "52501",
+			"sections_dept": "visa"
+		},
+		{
+			"sections_uuid": "52601",
+			"sections_dept": "lled"
+		},
+		{
+			"sections_uuid": "52701",
+			"sections_dept": "soci"
+		},
+		{
+			"sections_uuid": "52801",
+			"sections_dept": "soci"
+		},
+		{
+			"sections_uuid": "52901",
+			"sections_dept": "fren"
+		},
+		{
+			"sections_uuid": "53001",
+			"sections_dept": "fren"
+		},
+		{
+			"sections_uuid": "5301",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "53101",
+			"sections_dept": "germ"
+		},
+		{
+			"sections_uuid": "53301",
+			"sections_dept": "civl"
+		},
+		{
+			"sections_uuid": "53501",
+			"sections_dept": "law"
+		},
+		{
+			"sections_uuid": "53601",
+			"sections_dept": "law"
+		},
+		{
+			"sections_uuid": "53801",
+			"sections_dept": "poli"
+		},
+		{
+			"sections_uuid": "53901",
+			"sections_dept": "rsot"
+		},
+		{
+			"sections_uuid": "54001",
+			"sections_dept": "biol"
+		},
+		{
+			"sections_uuid": "54201",
+			"sections_dept": "biol"
+		},
+		{
+			"sections_uuid": "54401",
+			"sections_dept": "wood"
+		},
+		{
+			"sections_uuid": "54501",
+			"sections_dept": "chem"
+		},
+		{
+			"sections_uuid": "54601",
+			"sections_dept": "chem"
+		},
+		{
+			"sections_uuid": "54701",
+			"sections_dept": "psyc"
+		},
+		{
+			"sections_uuid": "54901",
+			"sections_dept": "frst"
+		},
+		{
+			"sections_uuid": "55001",
+			"sections_dept": "frst"
+		},
+		{
+			"sections_uuid": "55101",
+			"sections_dept": "biol"
+		},
+		{
+			"sections_uuid": "55201",
+			"sections_dept": "biol"
+		},
+		{
+			"sections_uuid": "55301",
+			"sections_dept": "gsat"
+		},
+		{
+			"sections_uuid": "55401",
+			"sections_dept": "path"
+		},
+		{
+			"sections_uuid": "55701",
+			"sections_dept": "eece"
+		},
+		{
+			"sections_uuid": "55801",
+			"sections_dept": "engl"
+		},
+		{
+			"sections_uuid": "56001",
+			"sections_dept": "mine"
+		},
+		{
+			"sections_uuid": "5601",
+			"sections_dept": "cons"
+		},
+		{
+			"sections_uuid": "56301",
+			"sections_dept": "arch"
+		},
+		{
+			"sections_uuid": "56401",
+			"sections_dept": "arch"
+		},
+		{
+			"sections_uuid": "56701",
+			"sections_dept": "mine"
+		},
+		{
+			"sections_uuid": "5701",
+			"sections_dept": "cnps"
+		},
+		{
+			"sections_uuid": "57101",
+			"sections_dept": "engl"
+		},
+		{
+			"sections_uuid": "57301",
+			"sections_dept": "engl"
+		},
+		{
+			"sections_uuid": "57401",
+			"sections_dept": "ling"
+		},
+		{
+			"sections_uuid": "57501",
+			"sections_dept": "plan"
+		},
+		{
+			"sections_uuid": "57601",
+			"sections_dept": "ling"
+		},
+		{
+			"sections_uuid": "57701",
+			"sections_dept": "germ"
+		},
+		{
+			"sections_uuid": "57801",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "57901",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "58001",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "5801",
+			"sections_dept": "medg"
+		},
+		{
+			"sections_uuid": "58101",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "58201",
+			"sections_dept": "fren"
+		},
+		{
+			"sections_uuid": "58401",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "58601",
+			"sections_dept": "chbe"
+		},
+		{
+			"sections_uuid": "58801",
+			"sections_dept": "fren"
+		},
+		{
+			"sections_uuid": "58901",
+			"sections_dept": "fren"
+		},
+		{
+			"sections_uuid": "59301",
+			"sections_dept": "arch"
+		},
+		{
+			"sections_uuid": "59401",
+			"sections_dept": "kin"
+		},
+		{
+			"sections_uuid": "59601",
+			"sections_dept": "larc"
+		},
+		{
+			"sections_uuid": "59701",
+			"sections_dept": "frst"
+		},
+		{
+			"sections_uuid": "59901",
+			"sections_dept": "japn"
+		},
+		{
+			"sections_uuid": "60001",
+			"sections_dept": "anth"
+		},
+		{
+			"sections_uuid": "6001",
+			"sections_dept": "phys"
+		},
+		{
+			"sections_uuid": "601",
+			"sections_dept": "spph"
+		},
+		{
+			"sections_uuid": "60101",
+			"sections_dept": "bafi"
+		},
+		{
+			"sections_uuid": "60201",
+			"sections_dept": "visa"
+		},
+		{
+			"sections_uuid": "60301",
+			"sections_dept": "scie"
+		},
+		{
+			"sections_uuid": "60401",
+			"sections_dept": "bama"
+		},
+		{
+			"sections_uuid": "60501",
+			"sections_dept": "plan"
+		},
+		{
+			"sections_uuid": "60601",
+			"sections_dept": "germ"
+		},
+		{
+			"sections_uuid": "60701",
+			"sections_dept": "fist"
+		},
+		{
+			"sections_uuid": "60901",
+			"sections_dept": "japn"
+		},
+		{
+			"sections_uuid": "61101",
+			"sections_dept": "cpsc"
+		},
+		{
+			"sections_uuid": "61201",
+			"sections_dept": "cpsc"
+		},
+		{
+			"sections_uuid": "61301",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "61501",
+			"sections_dept": "appp"
+		},
+		{
+			"sections_uuid": "61601",
+			"sections_dept": "audi"
+		},
+		{
+			"sections_uuid": "61801",
+			"sections_dept": "hist"
+		},
+		{
+			"sections_uuid": "62301",
+			"sections_dept": "micb"
+		},
+		{
+			"sections_uuid": "62401",
+			"sections_dept": "cpsc"
+		},
+		{
+			"sections_uuid": "62501",
+			"sections_dept": "medi"
+		},
+		{
+			"sections_uuid": "62701",
+			"sections_dept": "mtrl"
+		},
+		{
+			"sections_uuid": "62901",
+			"sections_dept": "relg"
+		},
+		{
+			"sections_uuid": "6301",
+			"sections_dept": "epse"
+		},
+		{
+			"sections_uuid": "63201",
+			"sections_dept": "engl"
+		},
+		{
+			"sections_uuid": "63301",
+			"sections_dept": "dent"
+		},
+		{
+			"sections_uuid": "63401",
+			"sections_dept": "thtr"
+		},
+		{
+			"sections_uuid": "63501",
+			"sections_dept": "ling"
+		},
+		{
+			"sections_uuid": "63601",
+			"sections_dept": "chbe"
+		},
+		{
+			"sections_uuid": "63701",
+			"sections_dept": "ital"
+		},
+		{
+			"sections_uuid": "64001",
+			"sections_dept": "law"
+		},
+		{
+			"sections_uuid": "6401",
+			"sections_dept": "epse"
+		},
+		{
+			"sections_uuid": "64301",
+			"sections_dept": "engl"
+		},
+		{
+			"sections_uuid": "64801",
+			"sections_dept": "chem"
+		},
+		{
+			"sections_uuid": "64901",
+			"sections_dept": "chem"
+		},
+		{
+			"sections_uuid": "65001",
+			"sections_dept": "fnh"
+		},
+		{
+			"sections_uuid": "65101",
+			"sections_dept": "spph"
+		},
+		{
+			"sections_uuid": "65201",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "65301",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "65601",
+			"sections_dept": "law"
+		},
+		{
+			"sections_uuid": "65801",
+			"sections_dept": "arch"
+		},
+		{
+			"sections_uuid": "65901",
+			"sections_dept": "musc"
+		},
+		{
+			"sections_uuid": "66001",
+			"sections_dept": "musc"
+		},
+		{
+			"sections_uuid": "6601",
+			"sections_dept": "fnh"
+		},
+		{
+			"sections_uuid": "66201",
+			"sections_dept": "geob"
+		},
+		{
+			"sections_uuid": "66301",
+			"sections_dept": "chin"
+		},
+		{
+			"sections_uuid": "66501",
+			"sections_dept": "psyc"
+		},
+		{
+			"sections_uuid": "66701",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "66801",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "66901",
+			"sections_dept": "japn"
+		},
+		{
+			"sections_uuid": "67001",
+			"sections_dept": "poli"
+		},
+		{
+			"sections_uuid": "6701",
+			"sections_dept": "edst"
+		},
+		{
+			"sections_uuid": "67201",
+			"sections_dept": "arth"
+		},
+		{
+			"sections_uuid": "67301",
+			"sections_dept": "cpsc"
+		},
+		{
+			"sections_uuid": "67401",
+			"sections_dept": "span"
+		},
+		{
+			"sections_uuid": "67501",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "67601",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "67701",
+			"sections_dept": "igen"
+		},
+		{
+			"sections_uuid": "67901",
+			"sections_dept": "psyc"
+		},
+		{
+			"sections_uuid": "68001",
+			"sections_dept": "audi"
+		},
+		{
+			"sections_uuid": "6801",
+			"sections_dept": "fopr"
+		},
+		{
+			"sections_uuid": "68401",
+			"sections_dept": "fnh"
+		},
+		{
+			"sections_uuid": "68701",
+			"sections_dept": "stat"
+		},
+		{
+			"sections_uuid": "68801",
+			"sections_dept": "fnh"
+		},
+		{
+			"sections_uuid": "68901",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "69001",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "6901",
+			"sections_dept": "scie"
+		},
+		{
+			"sections_uuid": "69201",
+			"sections_dept": "cnps"
+		},
+		{
+			"sections_uuid": "69401",
+			"sections_dept": "phar"
+		},
+		{
+			"sections_uuid": "69501",
+			"sections_dept": "poli"
+		},
+		{
+			"sections_uuid": "69601",
+			"sections_dept": "stat"
+		},
+		{
+			"sections_uuid": "69801",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "69901",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "7001",
+			"sections_dept": "germ"
+		},
+		{
+			"sections_uuid": "701",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "70101",
+			"sections_dept": "chem"
+		},
+		{
+			"sections_uuid": "70201",
+			"sections_dept": "chem"
+		},
+		{
+			"sections_uuid": "70501",
+			"sections_dept": "etec"
+		},
+		{
+			"sections_uuid": "70601",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "70701",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "70901",
+			"sections_dept": "spha"
+		},
+		{
+			"sections_uuid": "71001",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "7101",
+			"sections_dept": "musc"
+		},
+		{
+			"sections_uuid": "71201",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "71301",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "71401",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "71601",
+			"sections_dept": "rhsc"
+		},
+		{
+			"sections_uuid": "71701",
+			"sections_dept": "sowk"
+		},
+		{
+			"sections_uuid": "71901",
+			"sections_dept": "bahr"
+		},
+		{
+			"sections_uuid": "72001",
+			"sections_dept": "dent"
+		},
+		{
+			"sections_uuid": "7201",
+			"sections_dept": "musc"
+		},
+		{
+			"sections_uuid": "72101",
+			"sections_dept": "biol"
+		},
+		{
+			"sections_uuid": "72201",
+			"sections_dept": "biol"
+		},
+		{
+			"sections_uuid": "72501",
+			"sections_dept": "dent"
+		},
+		{
+			"sections_uuid": "72601",
+			"sections_dept": "kin"
+		},
+		{
+			"sections_uuid": "72701",
+			"sections_dept": "kin"
+		},
+		{
+			"sections_uuid": "72801",
+			"sections_dept": "phar"
+		},
+		{
+			"sections_uuid": "72901",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "73001",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "73301",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "73401",
+			"sections_dept": "chin"
+		},
+		{
+			"sections_uuid": "73501",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "73601",
+			"sections_dept": "nurs"
+		},
+		{
+			"sections_uuid": "73801",
+			"sections_dept": "stat"
+		},
+		{
+			"sections_uuid": "73901",
+			"sections_dept": "span"
+		},
+		{
+			"sections_uuid": "74201",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "74301",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "74401",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "74601",
+			"sections_dept": "asia"
+		},
+		{
+			"sections_uuid": "74901",
+			"sections_dept": "eece"
+		},
+		{
+			"sections_uuid": "7501",
+			"sections_dept": "geog"
+		},
+		{
+			"sections_uuid": "75301",
+			"sections_dept": "phys"
+		},
+		{
+			"sections_uuid": "75401",
+			"sections_dept": "phys"
+		},
+		{
+			"sections_uuid": "75601",
+			"sections_dept": "cpsc"
+		},
+		{
+			"sections_uuid": "75701",
+			"sections_dept": "fnh"
+		},
+		{
+			"sections_uuid": "75801",
+			"sections_dept": "cohr"
+		},
+		{
+			"sections_uuid": "76001",
+			"sections_dept": "dent"
+		},
+		{
+			"sections_uuid": "7601",
+			"sections_dept": "libr"
+		},
+		{
+			"sections_uuid": "76101",
+			"sections_dept": "apbi"
+		},
+		{
+			"sections_uuid": "76201",
+			"sections_dept": "ba"
+		},
+		{
+			"sections_uuid": "76301",
+			"sections_dept": "epse"
+		},
+		{
+			"sections_uuid": "76401",
+			"sections_dept": "edst"
+		},
+		{
+			"sections_uuid": "76501",
+			"sections_dept": "rhsc"
+		},
+		{
+			"sections_uuid": "76901",
+			"sections_dept": "chbe"
+		},
+		{
+			"sections_uuid": "7701",
+			"sections_dept": "rmes"
+		},
+		{
+			"sections_uuid": "77101",
+			"sections_dept": "law"
+		},
+		{
+			"sections_uuid": "77301",
+			"sections_dept": "libr"
+		},
+		{
+			"sections_uuid": "77401",
+			"sections_dept": "mech"
+		},
+		{
+			"sections_uuid": "77601",
+			"sections_dept": "basm"
+		},
+		{
+			"sections_uuid": "77801",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "7801",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "78101",
+			"sections_dept": "psyc"
+		},
+		{
+			"sections_uuid": "78301",
+			"sections_dept": "eece"
+		},
+		{
+			"sections_uuid": "78401",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "78501",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "78601",
+			"sections_dept": "psyc"
+		},
+		{
+			"sections_uuid": "78701",
+			"sections_dept": "nurs"
+		},
+		{
+			"sections_uuid": "78801",
+			"sections_dept": "nest"
+		},
+		{
+			"sections_uuid": "79001",
+			"sections_dept": "ends"
+		},
+		{
+			"sections_uuid": "7901",
+			"sections_dept": "chbe"
+		},
+		{
+			"sections_uuid": "79101",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "79201",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "79501",
+			"sections_dept": "bahr"
+		},
+		{
+			"sections_uuid": "79601",
+			"sections_dept": "civl"
+		},
+		{
+			"sections_uuid": "79701",
+			"sections_dept": "cogs"
+		},
+		{
+			"sections_uuid": "79801",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "79901",
+			"sections_dept": "libr"
+		},
+		{
+			"sections_uuid": "80001",
+			"sections_dept": "phys"
+		},
+		{
+			"sections_uuid": "801",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "80101",
+			"sections_dept": "mine"
+		},
+		{
+			"sections_uuid": "80301",
+			"sections_dept": "germ"
+		},
+		{
+			"sections_uuid": "80501",
+			"sections_dept": "psyc"
+		},
+		{
+			"sections_uuid": "80601",
+			"sections_dept": "phys"
+		},
+		{
+			"sections_uuid": "80701",
+			"sections_dept": "cnps"
+		},
+		{
+			"sections_uuid": "80801",
+			"sections_dept": "ba"
+		},
+		{
+			"sections_uuid": "80901",
+			"sections_dept": "psyc"
+		},
+		{
+			"sections_uuid": "81001",
+			"sections_dept": "psyc"
+		},
+		{
+			"sections_uuid": "81201",
+			"sections_dept": "wrds"
+		},
+		{
+			"sections_uuid": "81301",
+			"sections_dept": "pcth"
+		},
+		{
+			"sections_uuid": "81401",
+			"sections_dept": "fren"
+		},
+		{
+			"sections_uuid": "81501",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "81601",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "81701",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "81801",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "81901",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "82001",
+			"sections_dept": "libr"
+		},
+		{
+			"sections_uuid": "82101",
+			"sections_dept": "chem"
+		},
+		{
+			"sections_uuid": "82201",
+			"sections_dept": "chem"
+		},
+		{
+			"sections_uuid": "82301",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "82401",
+			"sections_dept": "cnps"
+		},
+		{
+			"sections_uuid": "82501",
+			"sections_dept": "japn"
+		},
+		{
+			"sections_uuid": "82701",
+			"sections_dept": "geog"
+		},
+		{
+			"sections_uuid": "82901",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "8301",
+			"sections_dept": "apsc"
+		},
+		{
+			"sections_uuid": "83101",
+			"sections_dept": "phar"
+		},
+		{
+			"sections_uuid": "83301",
+			"sections_dept": "visa"
+		},
+		{
+			"sections_uuid": "83601",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "83701",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "83801",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "83901",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "84001",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "84201",
+			"sections_dept": "mech"
+		},
+		{
+			"sections_uuid": "84301",
+			"sections_dept": "mech"
+		},
+		{
+			"sections_uuid": "84401",
+			"sections_dept": "frst"
+		},
+		{
+			"sections_uuid": "84501",
+			"sections_dept": "itst"
+		},
+		{
+			"sections_uuid": "84601",
+			"sections_dept": "thtr"
+		},
+		{
+			"sections_uuid": "84801",
+			"sections_dept": "civl"
+		},
+		{
+			"sections_uuid": "84901",
+			"sections_dept": "civl"
+		},
+		{
+			"sections_uuid": "85101",
+			"sections_dept": "poli"
+		},
+		{
+			"sections_uuid": "85201",
+			"sections_dept": "bmeg"
+		},
+		{
+			"sections_uuid": "85301",
+			"sections_dept": "fist"
+		},
+		{
+			"sections_uuid": "85401",
+			"sections_dept": "hist"
+		},
+		{
+			"sections_uuid": "85501",
+			"sections_dept": "hist"
+		},
+		{
+			"sections_uuid": "85601",
+			"sections_dept": "astr"
+		},
+		{
+			"sections_uuid": "85701",
+			"sections_dept": "libr"
+		},
+		{
+			"sections_uuid": "85801",
+			"sections_dept": "stat"
+		},
+		{
+			"sections_uuid": "85901",
+			"sections_dept": "spph"
+		},
+		{
+			"sections_uuid": "86001",
+			"sections_dept": "sowk"
+		},
+		{
+			"sections_uuid": "8601",
+			"sections_dept": "arth"
+		},
+		{
+			"sections_uuid": "86101",
+			"sections_dept": "larc"
+		},
+		{
+			"sections_uuid": "86301",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "86401",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "86601",
+			"sections_dept": "frst"
+		},
+		{
+			"sections_uuid": "86701",
+			"sections_dept": "kin"
+		},
+		{
+			"sections_uuid": "86901",
+			"sections_dept": "epse"
+		},
+		{
+			"sections_uuid": "87001",
+			"sections_dept": "geog"
+		},
+		{
+			"sections_uuid": "87301",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "87401",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "87501",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "87601",
+			"sections_dept": "edcp"
+		},
+		{
+			"sections_uuid": "8801",
+			"sections_dept": "apsc"
+		},
+		{
+			"sections_uuid": "88101",
+			"sections_dept": "nurs"
+		},
+		{
+			"sections_uuid": "88401",
+			"sections_dept": "law"
+		},
+		{
+			"sections_uuid": "88801",
+			"sections_dept": "sowk"
+		},
+		{
+			"sections_uuid": "89001",
+			"sections_dept": "biol"
+		},
+		{
+			"sections_uuid": "8901",
+			"sections_dept": "poli"
+		},
+		{
+			"sections_uuid": "89101",
+			"sections_dept": "biol"
+		},
+		{
+			"sections_uuid": "89201",
+			"sections_dept": "ends"
+		},
+		{
+			"sections_uuid": "89301",
+			"sections_dept": "chem"
+		},
+		{
+			"sections_uuid": "89401",
+			"sections_dept": "chem"
+		},
+		{
+			"sections_uuid": "89501",
+			"sections_dept": "mine"
+		},
+		{
+			"sections_uuid": "89701",
+			"sections_dept": "psyc"
+		},
+		{
+			"sections_uuid": "89801",
+			"sections_dept": "psyc"
+		},
+		{
+			"sections_uuid": "89901",
+			"sections_dept": "spph"
+		},
+		{
+			"sections_uuid": "90001",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "90101",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "90201",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "90601",
+			"sections_dept": "cpsc"
+		},
+		{
+			"sections_uuid": "90701",
+			"sections_dept": "fren"
+		},
+		{
+			"sections_uuid": "90901",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "91001",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "9101",
+			"sections_dept": "mech"
+		},
+		{
+			"sections_uuid": "91101",
+			"sections_dept": "econ"
+		},
+		{
+			"sections_uuid": "91401",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "91601",
+			"sections_dept": "astu"
+		},
+		{
+			"sections_uuid": "92001",
+			"sections_dept": "mech"
+		},
+		{
+			"sections_uuid": "9201",
+			"sections_dept": "fist"
+		},
+		{
+			"sections_uuid": "92101",
+			"sections_dept": "apsc"
+		},
+		{
+			"sections_uuid": "92301",
+			"sections_dept": "thtr"
+		},
+		{
+			"sections_uuid": "92601",
+			"sections_dept": "wrds"
+		},
+		{
+			"sections_uuid": "92701",
+			"sections_dept": "lled"
+		},
+		{
+			"sections_uuid": "92801",
+			"sections_dept": "clst"
+		},
+		{
+			"sections_uuid": "92901",
+			"sections_dept": "sowk"
+		},
+		{
+			"sections_uuid": "93001",
+			"sections_dept": "thtr"
+		},
+		{
+			"sections_uuid": "93101",
+			"sections_dept": "nurs"
+		},
+		{
+			"sections_uuid": "93201",
+			"sections_dept": "musc"
+		},
+		{
+			"sections_uuid": "93301",
+			"sections_dept": "musc"
+		},
+		{
+			"sections_uuid": "93501",
+			"sections_dept": "onco"
+		},
+		{
+			"sections_uuid": "93701",
+			"sections_dept": "micb"
+		},
+		{
+			"sections_uuid": "94001",
+			"sections_dept": "fist"
+		},
+		{
+			"sections_uuid": "9401",
+			"sections_dept": "chin"
+		},
+		{
+			"sections_uuid": "94301",
+			"sections_dept": "fren"
+		},
+		{
+			"sections_uuid": "94501",
+			"sections_dept": "libr"
+		},
+		{
+			"sections_uuid": "94601",
+			"sections_dept": "asia"
+		},
+		{
+			"sections_uuid": "94701",
+			"sections_dept": "phth"
+		},
+		{
+			"sections_uuid": "94901",
+			"sections_dept": "psyc"
+		},
+		{
+			"sections_uuid": "95001",
+			"sections_dept": "edst"
+		},
+		{
+			"sections_uuid": "9501",
+			"sections_dept": "chin"
+		},
+		{
+			"sections_uuid": "95101",
+			"sections_dept": "arst"
+		},
+		{
+			"sections_uuid": "95201",
+			"sections_dept": "engl"
+		},
+		{
+			"sections_uuid": "95601",
+			"sections_dept": "busi"
+		},
+		{
+			"sections_uuid": "96001",
+			"sections_dept": "hist"
+		},
+		{
+			"sections_uuid": "96101",
+			"sections_dept": "hist"
+		},
+		{
+			"sections_uuid": "96201",
+			"sections_dept": "nurs"
+		},
+		{
+			"sections_uuid": "96301",
+			"sections_dept": "cons"
+		},
+		{
+			"sections_uuid": "96401",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "96501",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "96601",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "96701",
+			"sections_dept": "comm"
+		},
+		{
+			"sections_uuid": "96801",
+			"sections_dept": "arch"
+		},
+		{
+			"sections_uuid": "97001",
+			"sections_dept": "math"
+		},
+		{
+			"sections_uuid": "9701",
+			"sections_dept": "micb"
+		},
+		{
+			"sections_uuid": "97101",
+			"sections_dept": "geog"
+		},
+		{
+			"sections_uuid": "97201",
+			"sections_dept": "geog"
+		},
+		{
+			"sections_uuid": "97301",
+			"sections_dept": "frst"
+		},
+		{
+			"sections_uuid": "97401",
+			"sections_dept": "engl"
+		},
+		{
+			"sections_uuid": "97501",
+			"sections_dept": "engl"
+		},
+		{
+			"sections_uuid": "97901",
+			"sections_dept": "apsc"
+		},
+		{
+			"sections_uuid": "9801",
+			"sections_dept": "mech"
+		},
+		{
+			"sections_uuid": "98101",
+			"sections_dept": "japn"
+		},
+		{
+			"sections_uuid": "98201",
+			"sections_dept": "eosc"
+		},
+		{
+			"sections_uuid": "98401",
+			"sections_dept": "arth"
+		},
+		{
+			"sections_uuid": "98501",
+			"sections_dept": "bmeg"
+		},
+		{
+			"sections_uuid": "98601",
+			"sections_dept": "span"
+		},
+		{
+			"sections_uuid": "98701",
+			"sections_dept": "phys"
+		},
+		{
+			"sections_uuid": "98801",
+			"sections_dept": "phys"
+		}
+	]
+}
